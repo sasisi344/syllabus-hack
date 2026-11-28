@@ -89,6 +89,8 @@ const MIN_TAG_POSTS_FOR_SITEMAP = 10;
 function sitemapFilter(page: string): boolean {
   const pathname = new URL(page).pathname;
   if (SITEMAP_EXCLUDED_PREFIXES.some((prefix) => pathname.startsWith(prefix))) return false;
+  // noindex のページ（ブログ一覧の2ページ目以降・検索）はサイトマップに入れない（SH:T-07）
+  if (pathname === '/search/' || /^\/blog\/\d+\/$/.test(pathname)) return false;
   const tagMatch = pathname.match(/^\/tag\/([^/]+)\//);
   if (tagMatch) {
     return (tagCountMap.get(tagMatch[1]) ?? 0) >= MIN_TAG_POSTS_FOR_SITEMAP;
