@@ -1,0 +1,103 @@
+﻿verdict,url,expected_target,http_status,location_or_refresh,robots,in_sitemap,insp_verdict,coverage,last_crawl,google_canonical
+強化,/method/cbt-2026-syllabus-complete-guide/,,200,,,yes,PASS,送信して登録されました,2026-11-25,https://syllabushack.com/method/cbt-2026-syllabus-complete-guide/
+強化,/method/ap-discard-strategy/,,200,,,yes,PASS,送信して登録されました,2026-11-21,https://syllabushack.com/method/ap-discard-strategy/
+強化,/method/nw-mermaid-hack/,,200,,,yes,PASS,送信して登録されました,2026-11-19,https://syllabushack.com/method/nw-mermaid-hack/
+強化,/theory/bcm-bcp-business-continuity/,,200,,,yes,PASS,送信して登録されました,2026-11-13,https://syllabushack.com/theory/bcm-bcp-business-continuity/
+強化,/trend/ccna-vs-aws-saa/,,200,,,yes,PASS,送信して登録されました,2026-11-20,https://syllabushack.com/trend/ccna-vs-aws-saa/
+強化,/trend/ipa-2026-cbt-schedule-guide/,,200,,,yes,PASS,送信して登録されました,2026-11-27,https://syllabushack.com/trend/ipa-2026-cbt-schedule-guide/
+強化,/career/kougyou-koukou-shikaku-ichiran/,,200,,,yes,PASS,送信して登録されました,2026-11-18,https://syllabushack.com/career/kougyou-koukou-shikaku-ichiran/
+強化,/method/reitoukikai-3shu-iranai/,,200,,,yes,PASS,送信して登録されました,2026-11-21,https://syllabushack.com/method/reitoukikai-3shu-iranai/
+強化,/method/doboku-sekou-hub/,,200,,,yes,PASS,送信して登録されました,2026-11-27,https://syllabushack.com/method/doboku-sekou-hub/
+強化,/method/new-ipa-exam-study-strategy/,,200,,,yes,PASS,送信して登録されました,2026-11-16,https://syllabushack.com/method/new-ipa-exam-study-strategy/
+強化,/trend/mos-vs-itp-job-hunting/,,200,,,yes,PASS,送信して登録されました,2026-11-26,https://syllabushack.com/trend/mos-vs-itp-job-hunting/
+強化,/theory/labor-standards-act-36-agreement/,,200,,,yes,PASS,送信して登録されました,2026-11-27,https://syllabushack.com/theory/labor-standards-act-36-agreement/
+統合,/method/chatgpt-cert-complete/,/method/gemini-cert-complete/,200,0;url=/method/gemini-cert-complete/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-27,https://syllabushack.com/method/chatgpt-cert-complete/
+統合,/trend/it-passport-syllabus-genai-update/,/trend/syllabus-ai-knowledge-introduction/,200,0;url=/trend/syllabus-ai-knowledge-introduction/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-22,https://syllabushack.com/trend/it-passport-syllabus-genai-update/
+統合,/trend/genai-syllabus-integration/,/trend/syllabus-ai-knowledge-introduction/,200,0;url=/trend/syllabus-ai-knowledge-introduction/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-27,https://syllabushack.com/trend/genai-syllabus-integration/
+統合,/career/secretarial-exam-multiwork-freelance/,/method/secretarial-cost-time-knowledge/,200,0;url=/method/secretarial-cost-time-knowledge/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-28,https://syllabushack.com/method/secretarial-cost-time-knowledge/
+統合,/method/secretarial-ai-efficiency-hack/,/method/secretarial-cost-time-knowledge/,200,0;url=/method/secretarial-cost-time-knowledge/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-25,https://syllabushack.com/method/secretarial-ai-efficiency-hack/
+統合,/trend/fp-reskilling-fit-check/,/method/fp-hub/,200,0;url=/method/fp-hub/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-09,https://syllabushack.com/trend/fp-reskilling-fit-check/
+統合,/method/ai-new-terms-explanation/,/theory/generative-ai-terms-basics/,200,0;url=/theory/generative-ai-terms-basics/,,no,PASS,送信して登録されました,2026-09-03,https://syllabushack.com/method/ai-new-terms-explanation/
+統合,/method/essay-trainer-script/,/method/ap-grader-blackbox-hack/,200,0;url=/method/ap-grader-blackbox-hack/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-27,https://syllabushack.com/method/ap-grader-blackbox-hack/
+統合,/method/pomodoro-anki-technique/,/method/ai-dj-pomodoro/,200,0;url=/method/ai-dj-pomodoro/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-04,https://syllabushack.com/method/ai-dj-pomodoro/
+統合,/trend/reskilling-subsidy-it-certification/,/career/kyouiku-kunren-kyuufu-bareru/,200,0;url=/career/kyouiku-kunren-kyuufu-bareru/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-03-21,https://syllabushack.com/trend/reskilling-subsidy-it-certification/
+統合,/career/ap-salary-impact/,/career/ipa-certification-salary-impact/,200,0;url=/career/ipa-certification-salary-impact/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/career/eisei-kanrisha-sennin-kotowaru/,/career/eisei-kanrisha-kaisha-kara-torasareru/,200,0;url=/career/eisei-kanrisha-kaisha-kara-torasareru/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/career/fp-side-business-reality/,/method/fp-hub/,200,0;url=/method/fp-hub/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-10-22,https://syllabushack.com/career/fp-side-business-reality/
+統合,/career/ipa-career-value-job-change/,/career/ipa-certification-salary-impact/,200,0;url=/career/ipa-certification-salary-impact/,,no,PASS,送信して登録されました,2026-10-18,https://syllabushack.com/career/ipa-career-value-job-change/
+統合,/career/ipa-certification-income/,/career/ipa-certification-salary-impact/,200,0;url=/career/ipa-certification-salary-impact/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/career/mos-back-office-expert-independence/,/method/mos-hub/,200,0;url=/method/mos-hub/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-10-22,https://syllabushack.com/career/mos-back-office-expert-independence/
+統合,/career/mos-freelance-haken-reality/,/method/mos-hub/,200,0;url=/method/mos-hub/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-10-22,https://syllabushack.com/career/mos-freelance-haken-reality/
+統合,/career/mos-instructor-school-path/,/method/mos-hub/,200,0;url=/method/mos-hub/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-10-23,https://syllabushack.com/career/mos-instructor-school-path/
+統合,/career/secretarial-career-up-effect/,/method/secretarial-cost-time-knowledge/,200,0;url=/method/secretarial-cost-time-knowledge/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/career/shikaku-iji-hi-ichiran/,/career/shikaku-toroku-hiyou-ichiran/,200,0;url=/career/shikaku-toroku-hiyou-ichiran/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/method/aws-personalized-roadmap-hack/,/method/aws-hub/,200,0;url=/method/aws-hub/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-27,https://syllabushack.com/method/aws-hub/
+統合,/method/denken-bunkei-shakaijin-hack/,/method/denken-hub/,200,0;url=/method/denken-hub/,,no,NEUTRAL,noindex タグによって除外されました,2026-11-24,https://syllabushack.com/method/denken-hub/
+統合,/method/fast-track-roadmap-20h-pass/,/course/ip/,200,0;url=/course/ip/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-28,https://syllabushack.com/method/fast-track-roadmap-20h-pass/
+統合,/method/region-hack-osaka/,/career/regional-it-career-hub/,200,0;url=/career/regional-it-career-hub/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/method/vision-to-mermaid-hack/,/method/nw-mermaid-hack/,200,0;url=/method/nw-mermaid-hack/,,no,NEUTRAL,URL が Google に認識されていません,,
+統合,/theory/labor-dispatch-act-ses/,/theory/it-legal-basics-ip-subcontract-contracts/,200,0;url=/theory/it-legal-basics-ip-subcontract-contracts/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-07-02,https://syllabushack.com/theory/labor-dispatch-act-ses/
+統合,/theory/prompt-engineering-basics/,/theory/generative-ai-terms-basics/,200,0;url=/theory/generative-ai-terms-basics/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-12,https://syllabushack.com/theory/prompt-engineering-basics/
+統合,/theory/text-mining-nlp/,/theory/data-warehouse-mining-regression-basics/,200,0;url=/theory/data-warehouse-mining-regression-basics/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-25,https://syllabushack.com/theory/text-mining-nlp/
+統合,/trend/secretarial-why-bosses-recommend/,/method/secretarial-cost-time-knowledge/,200,0;url=/method/secretarial-cost-time-knowledge/,,no,PASS,送信して登録されました,2026-09-03,https://syllabushack.com/trend/secretarial-why-bosses-recommend/
+統合,/trend/syllabus-ver9-update/,/trend/syllabus-ai-knowledge-introduction/,200,0;url=/trend/syllabus-ai-knowledge-introduction/,,no,NEUTRAL,クロール済み - インデックス未登録,2026-06-16,https://syllabushack.com/trend/syllabus-ver9-update/
+公開停止,/method/nissho-pc-kentei-ai-hack/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-31,https://syllabushack.com/method/nissho-pc-kentei-ai-hack/
+公開停止,/career/itp-shameful-career-hack/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-09,https://syllabushack.com/career/itp-shameful-career-hack/
+公開停止,/career/tsukanshi-shikaku-dake-tenshoku/,,404,,,no,PASS,送信して登録されました,2026-08-12,https://syllabushack.com/career/tsukanshi-shikaku-dake-tenshoku/
+公開停止,/career/unko-kanrisha-tenshoku-mikeiken/,,404,,,no,PASS,送信して登録されました,2026-09-18,https://syllabushack.com/career/unko-kanrisha-tenshoku-mikeiken/
+公開停止,/method/ai-rubber-ducking/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-28,https://syllabushack.com/method/ai-rubber-ducking/
+公開停止,/trend/sakura-ai-certification-syllabus/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/method/ai-era-book-reading-value/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/method/logical-memory-linkage-hack/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/method/miro-diagram-thinking/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/trend/anthropic-ai-academy-start/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/trend/latest-ai-future-of-exams/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-23,
+公開停止,/app/dev-doc-structure-astro/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-19,
+公開停止,/app/dev-story-ai-engine/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/app/dev-story-data/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-07-02,https://syllabushack.com/app/dev-story-data/
+公開停止,/app/dev-story-ui/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/app/gemini-cli-quiz-maker/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-10-05,https://syllabushack.com/app/gemini-cli-quiz-maker/
+公開停止,/app/pdf-to-text/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-10-31,
+公開停止,/career/50dai-mikeiken-shikaku-osoi/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/career/fe-resume-liar-hack/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-01,https://syllabushack.com/career/fe-resume-liar-hack/
+公開停止,/career/itp-high-school-resume-hack/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-14,
+公開停止,/career/kensetsugyou-keirishi-keishin-katen/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-26,https://syllabushack.com/career/kensetsugyou-keirishi-keishin-katen/
+公開停止,/career/liberal-arts-it-strategy/,,404,,,no,NEUTRAL,見つかりませんでした（404）,2026-11-28,
+公開停止,/method/chatgpt-prompt-collection/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/method/genai-self-made-app-hack/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-07-04,https://syllabushack.com/method/genai-self-made-app-hack/
+公開停止,/method/generative-memory-palace/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-27,https://syllabushack.com/method/generative-memory-palace/
+公開停止,/method/itp-name-change-marriage-hack/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/method/mental-hack-20h-marathon/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-06-29,https://syllabushack.com/method/mental-hack-20h-marathon/
+公開停止,/method/pc-selection-guide/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/method/reskilling-strategy-while-working/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-08-27,https://syllabushack.com/method/reskilling-strategy-while-working/
+公開停止,/method/sleep-skill-learning-efficiency/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-09-07,https://syllabushack.com/method/sleep-skill-learning-efficiency/
+公開停止,/trend/entrance-exam-information-1-impact/,,404,,,no,PASS,送信して登録されました,2026-10-22,https://syllabushack.com/trend/entrance-exam-information-1-impact/
+公開停止,/trend/professional-occupations-it-literacy-demand/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
+公開停止,/trend/typing-speed-60wpa/,,404,,,no,NEUTRAL,クロール済み - インデックス未登録,2026-06-29,https://syllabushack.com/trend/typing-speed-60wpa/
+新規,/blog/35/,,200,,,yes,NEUTRAL,noindex タグによって除外されました,2026-04-15,
+新規,/course/genai-pass/,,200,,,yes,PASS,送信して登録されました,2026-11-14,https://syllabushack.com/course/genai-pass/
+新規,/course/genai-pass/01-ai-basics-history/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/genai-pass/02-genai-mechanism/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/genai-pass/03-llm-models-modalities/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/genai-pass/04-ai-agent-rag/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/genai-pass/05-mcp-agent-risk/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/genai-pass/05-mcp-agent-risk/
+新規,/course/genai-pass/06-risk-prevention/,,200,,,yes,PASS,送信して登録されました,2026-11-17,https://syllabushack.com/course/genai-pass/06-risk-prevention/
+新規,/course/genai-pass/07-rights-ethics-governance/,,200,,,yes,PASS,送信して登録されました,2026-11-16,https://syllabushack.com/course/genai-pass/07-rights-ethics-governance/
+新規,/course/genai-pass/08-practice-use-cases/,,200,,,yes,PASS,送信して登録されました,2026-11-16,https://syllabushack.com/course/genai-pass/08-practice-use-cases/
+新規,/course/pd-d/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/pd-d/
+新規,/course/pd-d/01-data-management-governance/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/pd-d/01-data-management-governance/
+新規,/course/pd-d/02-data-quality-metadata-architecture/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/pd-d/03-data-platform-cloud/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/pd-d/04-statistics-data-analysis/,,200,,,yes,NEUTRAL,URL が Google に認識されていません,,
+新規,/course/pd-d/05-database-sql-algorithm/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/course/pd-d/06-machine-learning-deep-learning/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/pd-d/06-machine-learning-deep-learning/
+新規,/course/pd-d/07-genai-agent-ai-utilization/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/pd-d/07-genai-agent-ai-utilization/
+新規,/course/pd-d/08-practice-casestudy/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/course/pd-d/08-practice-casestudy/
+新規,/method/ipa-2027-new-exam-hub/,,200,,,yes,PASS,送信して登録されました,2026-11-27,https://syllabushack.com/method/ipa-2027-new-exam-hub/
+新規,/search/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+新規,/tag/sheng1-cheng2-ai/11/,,200,,,yes,PASS,送信して登録されました,2026-11-15,https://syllabushack.com/tag/sheng1-cheng2-ai/11/
+新規,/tag/sheng1-cheng2-ai/12/,,200,,,yes,PASS,送信して登録されました,2026-11-27,https://syllabushack.com/tag/sheng1-cheng2-ai/12/
+新規,/tag/ying1-yong4-qing2-bao4-ji4-shu4-zhe3/3/,,200,,,yes,NEUTRAL,検出 - インデックス未登録,,
+サイトマップから消えた,/tag/claude/,,200,,,no,NEUTRAL,URL が Google に認識されていません,,
+サイトマップから消えた,/tag/claude/2/,,200,,,no,NEUTRAL,URL が Google に認識されていません,,
+サイトマップから消えた,/tag/gemini/3/,,404,,,no,NEUTRAL,URL が Google に認識されていません,,
