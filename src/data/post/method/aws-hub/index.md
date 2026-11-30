@@ -115,8 +115,6 @@ CCNA知識をAWS VPCに応用する観点で整理してください。
 対応関係の論理を先に理解したいです。
 ```
 
-<!-- AI_EXAMPLE: 使うAI=Gemini / プロンプト=本文のオンプレミスからAWS VPCへの対応整理 / 見せたいこと=共通する経路選択とAWS固有の設定単位を分ける回答 -->
-
 対応表を受け取ったら、共通点だけでなく相違点も聞きます。AWSではセキュリティグループはリソース単位、ネットワークACLはサブネット単位で作用します。単純に同じACLだと覚えないでください。[AWSのVPCセキュリティ](https://docs.aws.amazon.com/vpc/latest/userguide/VPC_Security.html)
 
 > [!think]
