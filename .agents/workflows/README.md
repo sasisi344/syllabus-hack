@@ -14,7 +14,6 @@ description: シラバスハックの作業の流れ（A 記事執筆／B クイ
 3. ナレッジ参照: .workspace/data-set/ から関連データを Read（横展開資格は cert-keyword-db/ を優先）
 4. ターゲットKW・読者確定: post_writer.md「Step 0」と reader_segments.md に従い、ロングテールKWを1つ決め、TARGET_KW / READER / ANSWER / TAKEAWAY とタイトルを確定
 5. 下書き作成: .workspace/draft/ に Write（「学習体験の共有ルール」に従い、callout を反映して本文を書く）
-5.5 筆者記入: 筆者が LEARNER_NOTE を callout で記入または削除（未処理のまま本番移行しない）
 6. 本番移行: .agents/workflows/post-complete.md の手順を実行
 ```
 
@@ -54,7 +53,7 @@ description: シラバスハックの作業の流れ（A 記事執筆／B クイ
 2. 画像パスを ~/data/post/{category}/{slug}/cover.jpg 形式に正規化
 3. draft: false にセット
 4. lastmod を今日の日付に更新
-5. callout 確認: [!forAI] を削除、LEARNER_NOTE の未処理なし、exp/question/think と本文が矛盾しないこと
+5. callout 確認: [!forAI] を削除、LEARNER_NOTE・AI_EXAMPLE のマーカーが残っていたら消す、exp/question/think と本文が矛盾しないこと
 6. src/data/post/{category}/{slug}/index.md に配置
 7. `.task-management/task.md` の該当タスクを完了にする（完了したら `records/` へ。手順は `.task-management/CLAUDE.md` §6）
 ```
