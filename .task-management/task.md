@@ -51,6 +51,7 @@
 | T-64 | 完了 | 1 | M | 2027年度 IPA 新試験の対策一覧 hub 記事（11/14 に検収・公開、2f4f709。残りは AI_EXAMPLE 2個） | ユーザー | 11/30 | 11/30 マーカーを消して完了（T-14） | ユーザー | T-63 |
 | T-65 | 完了 | 1 | S | コースTOP 2本を GSC の URL 検査で「インデックス登録をリクエスト」（`/course/pd-d/`・`/course/genai-pass/`。TOP だけ） | Claude | 11/15 | 11/15 リクエスト済み・IndexNow 送信済み | ユーザー | T-63・T-25 |
 | T-66 | 完了 | 1 | M | `trend/ipa-2027-restructuring` を新試験制度の最新情報にリライト（8区分の扱い・数字を IPA で確認、コースへの導線、FE はコース準備中と明記） | Codex | 11/16 | 11/15 公開（373a94e）・本番確認・IndexNow 送信済み | ユーザー | T-64・T-26 |
+| T-76 | データ待ち | 1 | M | 審査結果の後に、12/05 に作った draft（記事7本・マーケティング講座 第5〜8章）を公開する | Claude | 審査結果後 | 再開 T-08 の結果 | ユーザー（12/05） | T-08・T-49・T-67・T-73〜T-75 |
 
 ## 本文
 
@@ -68,6 +69,27 @@
 - 結果（合格／不合格と理由）を `records/` に記録し、hq の `adsense-redesign.md` §4 と `kpi.md` を更新
 - 合格: 広告の配置を決める（別タスク）。新コースの公開（T-25、マーケティング基礎講座）へ
 - 不合格: 理由を見て次の申請までの間隔と直す点を決める。リライトの効果は12月以降に出るので、すぐには再申請しない
+- 結果が出たら T-76（12/05 に作った draft の公開と、その前にやること）へ
+
+### T-76 審査後に行うこと（12/05 の draft の公開）
+
+- 2026-12-05 ユーザー指示「審査後に行うことを記録しておいて」。T-08 で結果が出たら着手する。合格でも不合格でも、公開するかと時期はユーザーと決める（不合格なら記事を足すことが次の申請の材料になるかを T-08 で判断）
+- 公開の手順は `.agents/workflows/post-complete.md`。`draft: false` にし、`lastmod` を公開日にする。`publishDate` は 2026-12-05 のまま（決まり）。deploy が走るので、ルート `CLAUDE.md` の承認の表を出してから main へ
+- 対象と、それぞれ公開の前にやること:
+
+| 記事 | 公開の前にやること | 出どころ |
+|---|---|---|
+| `method/genai-input-check-practice`（T-73） | 受けるリンク3か所を足す: `trend/genai-risk-cases-explained`（入力の系統の防ぎ方の段落）、`method/ai-skill-rules-setup`（社内規定の段落）、生成AIパスポート第6章の `relatedPosts` | admin-review/2026-12-05-T-73.md |
+| `method/shikaku-fugoukaku-minaoshi`（T-74） | 再受験の節（2026年12月5日時点）を IPA で確かめ直す。12/28 からの休止・1月中旬の申込み再開・1月下旬の試験再開が過ぎていれば、節の時点と表を直す（FAQ の2問目も）。受けるリンク3か所: `method/shikaku-benkyou-akirameru-timing`・`method/itp-hub`・`app/ip-field-drill`（アウトライン §6） | admin-review/2026-12-05-T-74.md |
+| `career/skill-goal-questions`（T-75） | `career/company-certification-support` を同時に公開しないなら、そこへのリンク（演習の節末）を外す。受けるリンク3か所: `company-certification-support`・`theory/reskilling-basics`・`method/self-loop-ai-learning`（アウトライン §6） | admin-review/2026-12-05-T-75.md |
+| `career/company-certification-support`（T-67） | T-75 と同時か先に出す。T-75 からのリンクを受ける | admin-review/2026-12-05-T-67.md |
+| `career/genai-passport-hiring-assignment`（T-67） | 読者が採用担当でサイトの読者から外れるので、公開するかをユーザーと決める（12/05 ユーザー決定「審査結果の後に決める」）。出すなら `method/genai-cert-study-plan` から受けるリンク | admin-review/2026-12-05-T-67.md |
+| `method/secretary-scheduling-practice`（T-67） | `method/secretarial-cost-time-knowledge` から受けるリンク | admin-review/2026-12-05-T-67.md |
+| `method/prompt-writing-practice-problems`（T-67） | — | admin-review/2026-12-05-T-67.md |
+| マーケティング基礎講座 第5〜8章・TOP・問題（T-49） | コース全体の公開は T-25 の流れで。`/theory/swot-analysis/`・`/theory/product-life-cycle/`・`/theory/balanced-scorecard/` から受けるリンクを検討。筆者が通しで学習して think・exp を足すかはユーザー次第 | admin-review/2026-12-05-T-49.md |
+
+- 共通: 審査の前は置かなかったアフィリエイト・広告は、T-34 と広告の配置のタスクで決めてから足す（T-74 のアウトライン §4 に、参考書を置く場所の案がある）
+- 完了条件: 上の表の公開すると決めたものが本番にあり、受けるリンクを足し終え、records に公開日と URL がある
 
 ### T-13 全面リライト ウェーブC
 
