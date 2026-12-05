@@ -51,8 +51,6 @@
 | T-64 | 完了 | 1 | M | 2027年度 IPA 新試験の対策一覧 hub 記事（11/14 に検収・公開、2f4f709。残りは AI_EXAMPLE 2個） | ユーザー | 11/30 | 11/30 マーカーを消して完了（T-14） | ユーザー | T-63 |
 | T-65 | 完了 | 1 | S | コースTOP 2本を GSC の URL 検査で「インデックス登録をリクエスト」（`/course/pd-d/`・`/course/genai-pass/`。TOP だけ） | Claude | 11/15 | 11/15 リクエスト済み・IndexNow 送信済み | ユーザー | T-63・T-25 |
 | T-66 | 完了 | 1 | M | `trend/ipa-2027-restructuring` を新試験制度の最新情報にリライト（8区分の扱い・数字を IPA で確認、コースへの導線、FE はコース準備中と明記） | Codex | 11/16 | 11/15 公開（373a94e）・本番確認・IndexNow 送信済み | ユーザー | T-64・T-26 |
-| T-74 | 着手可 | 2 | M | 新規記事「資格試験に落ちたら何を見直す？次の模試で弱点を切り分ける」（T-67 の候補04、method） | Claude | 12/19 | — | ユーザー（T-67） | 候補一覧 04 |
-| T-75 | 着手可 | 2 | M | 新規記事「必要なスキルが示されないとき、何を学ぶか決める3つの質問」（T-67 の候補08、career） | Claude | 12/19 | — | ユーザー（T-67） | 候補一覧 08 |
 
 ## 本文
 
@@ -311,11 +309,3 @@
 - 指示書: `.workspace/codex/orders/2026-11-14-T-66-restructuring.md`
 - 2026-11-15: Codex がリライト、CC が検収（`.workspace/admin-review/2026-11-15-T-66.md`。IPA と15件照合で全件一致、冒頭の余分な横線を削除）。ユーザー承認のうえ公開（373a94e、deploy 43661549520 成功）。本番: 200・noindex なし・canonical 正・新タイトル。IndexNow 200。筆者メモは削除されていたため使っていない
 - 完了条件: CC が検収し、ユーザーの承認後に main へ取り込む（deploy が走る）
-
-### T-74〜T-75 T-67 の候補から起票した新規記事（2026-12-05 起票）
-
-- 2026-12-05 ユーザー決定（CC の推奨どおり）: 候補23件（`.workspace/codex/outlines/2026-11-27-inbox-article-candidates.md`、競合 `2026-11-27-inbox-competitor-review.md`）から 03・04・08 を起票。06・11・17 は既存記事（`career/google-prompting-essentials-resume`・`trend/e-shikaku`・`career/50dai-mikeiken-shikaku-osoi`）と重なるので起票しない。残り17件は保留
-- 進め方: 候補の TARGET_KW・H2 案・出典は材料。CC が KW 実査（`CLAUDE.md`「KWリサーチルール」）と一次情報の確認をしてアウトラインを作り、書き手が draft で書く。公開は審査結果の後
-- 申し送り: 03 はデルの調査の 20.2％ の分母を原表で確かめる。生成AIパスポート第6章へ送る。04 はマイナビの連載を着想元にとどめ、漫画・人物の体験を使わない。08 は JILPT の企業設問と労働者設問の母数を分ける。費用と時間の話は `career/company-certification-support` へ送る
-- 完了条件: 3本とも検収を終え、draft で `src/data/post/` にある
-- 2026-12-05: T-73（候補03）は完了（records `2026-12-05-T-73-genai-input-check.md`）。同じ流れ（hb-collect → hb-research → CC が確定・指示書 → hb-write → CC が検収 → Codex がカバー）で T-74・T-75 も進める

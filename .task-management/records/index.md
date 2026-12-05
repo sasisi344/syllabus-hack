@@ -6,6 +6,8 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-74 | 2026-12-05 | 施策 | 資格勉強, 不合格, 新規記事 | /method/shikaku-fugoukaku-minaoshi/（draft） | 誤答の記録表と7日後の計画表つきの記事をdraftで作成 | .workspace/admin-review/2026-12-05-T-74.md | [2026-12-05-T-74-retake-error-analysis.md](2026-12-05-T-74-retake-error-analysis.md) |
+| T-75 | 2026-12-05 | 施策 | リスキリング, 学習目標, 新規記事 | /career/skill-goal-questions/（draft） | 3つの質問と学習目標の1行の演習つきの記事をdraftで作成 | .workspace/admin-review/2026-12-05-T-75.md | [2026-12-05-T-75-skill-goal-questions.md](2026-12-05-T-75-skill-goal-questions.md) |
 | T-73 | 2026-12-05 | 施策 | 生成AI, 情報の入力, 新規記事 | /method/genai-input-check-practice/（draft） | 架空の社内資料6つを仕分ける演習つきの記事をdraftで作成 | .workspace/admin-review/2026-12-05-T-73.md | [2026-12-05-T-73-genai-input-check.md](2026-12-05-T-73-genai-input-check.md) |
 | T-49 | 2026-12-05 | 施策 | マーケティング, 基礎講座, 下書き | /course/marketing/ 第5〜8章・TOP | 第5〜8章・TOP・事前チェック・総復習をdraftで仕上げ、全8章がそろった | .workspace/admin-review/2026-12-05-T-49.md | [2026-12-05-T-49-marketing-course-ch5-8.md](2026-12-05-T-49-marketing-course-ch5-8.md) |
 | T-67 | 2026-12-05 | 施策 | 新規記事, 下書き, Codex | career/genai-passport-hiring-assignment ほか3本（draft） | 完成稿4本を検収してdraftでsrcへ移し、候補23件から3件を起票（T-73〜T-75） | .workspace/admin-review/2026-12-05-T-67.md | [2026-12-05-T-67-codex-direct-drafts.md](2026-12-05-T-67-codex-direct-drafts.md) |
