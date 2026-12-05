@@ -15,7 +15,7 @@
 | T-13 | 完了 | 1 | L | 全面リライト ウェーブC: 10/19〜25 に刷新した109本（C01〜C11 すべて公開済み。C09〜C11 の29本は 11/27 に検収・公開、記録 `admin-review/2026-11-26-T-13-C09-C11-T-18-gk1.md`） | Codex | 11/29 | — | hq:H-28 | 2026-11-01-T-11-rewrite-wave-a.md・2026-11-02-T-12-rewrite-wave-b.md |
 | T-14 | 完了 | 2 | M | リライトで置いた AI_EXAMPLE のプロンプトを実行し、回答・画面を用意する（随時） | ユーザー | 11/30 | 11/15 ユーザー決定で実行例は載せない。11/30 に残りのマーカー135個を全記事・コースから消した | hq:H-28 | T-11〜T-13 |
 | T-15 | 完了 | 2 | M | LEARNER_NOTE の候補を callout で記入するか削除する（記事・コース、随時） | ユーザー | 11/30 | 11/30 ユーザー決定で LEARNER_NOTE を廃止。未記入のマーカー122個を全記事・コースから消した（記入済みは反映済み） | hq:H-28 | `.workspace/projects/learner-notes/learner-notes-sheet.md` |
-| T-16 | ユーザー待ち | 3 | L | 画像の段階B: 検収済みの記事のサムネイル・説明画像をまとめて作る（生成にはユーザーの指示が要る） | Codex | 2026-12 | — | hq:H-28 | — |
+| T-16 | ユーザー待ち | 3 | L | 画像の段階B: 検収済みの記事のサムネイル・説明画像をまとめて作る（生成にはユーザーの指示が要る。T-67 の draft 3本 `career/genai-passport-hiring-assignment`・`career/company-certification-support`・`method/secretary-scheduling-practice` のカバーを含む、12/05） | Codex | 2026-12 | — | hq:H-28 | — |
 | T-17 | データ待ち | 2 | M | 保留136本（リライト済み97・C08〜C11 39）を m11 のデータで残す／外すに再判定する | Claude | m11取得後 | 変更 11/20（C07 まで） | 旧TODO | T-13 |
 | T-18 | 完了 | 1 | L | 既存コースの全面リライト（11月分: ip・sg・g-kentei すべて公開済み。gk1・gk2 は 11/27 に検収・公開、記録 `admin-review/2026-11-27-T-18-gk2.md`） | Codex | 11/30 | 11/27 公開 | hq:H-29 | 2026-10-31-T-53-diagnosis-routing.md |
 | T-19 | 時期待ち | 2 | L | 既存コースの全面リライト（12月分: sc → dm → pd-s → pd-m → ai-work） | Codex | 12/20 | 再開 2026-12 | hq:H-29 | T-18 |
@@ -52,7 +52,9 @@
 | T-64 | 完了 | 1 | M | 2027年度 IPA 新試験の対策一覧 hub 記事（11/14 に検収・公開、2f4f709。残りは AI_EXAMPLE 2個） | ユーザー | 11/30 | 11/30 マーカーを消して完了（T-14） | ユーザー | T-63 |
 | T-65 | 完了 | 1 | S | コースTOP 2本を GSC の URL 検査で「インデックス登録をリクエスト」（`/course/pd-d/`・`/course/genai-pass/`。TOP だけ） | Claude | 11/15 | 11/15 リクエスト済み・IndexNow 送信済み | ユーザー | T-63・T-25 |
 | T-66 | 完了 | 1 | M | `trend/ipa-2027-restructuring` を新試験制度の最新情報にリライト（8区分の扱い・数字を IPA で確認、コースへの導線、FE はコース準備中と明記） | Codex | 11/16 | 11/15 公開（373a94e）・本番確認・IndexNow 送信済み | ユーザー | T-64・T-26 |
-| T-67 | ユーザー待ち | 2 | M | 11/27 にユーザーが Codex へ直接頼んだ下書きの検収。完成稿4本は 12/05 に検収し `src/data/post/` へ移した（draft、記録 `admin-review/2026-12-05-T-67.md`）。残り: 候補23件のどれを起票するかをユーザーと決める。公開は審査結果の後（カバー3枚が残る） | 両方 | 12/12 | 変更 12/05 | ユーザー | — |
+| T-73 | 着手可 | 2 | M | 新規記事「生成AIに入力していい情報は？社内資料を使う前の確認」（T-67 の候補03、method）。CC がリサーチとアウトライン、書き手が draft で書く | Claude | 12/19 | — | ユーザー（T-67） | 候補一覧 03 |
+| T-74 | 着手可 | 2 | M | 新規記事「資格試験に落ちたら何を見直す？次の模試で弱点を切り分ける」（T-67 の候補04、method） | Claude | 12/19 | — | ユーザー（T-67） | 候補一覧 04 |
+| T-75 | 着手可 | 2 | M | 新規記事「必要なスキルが示されないとき、何を学ぶか決める3つの質問」（T-67 の候補08、career） | Claude | 12/19 | — | ユーザー（T-67） | 候補一覧 08 |
 
 ## 本文
 
@@ -312,9 +314,9 @@
 - 2026-11-15: Codex がリライト、CC が検収（`.workspace/admin-review/2026-11-15-T-66.md`。IPA と15件照合で全件一致、冒頭の余分な横線を削除）。ユーザー承認のうえ公開（373a94e、deploy 43661549520 成功）。本番: 200・noindex なし・canonical 正・新タイトル。IndexNow 200。筆者メモは削除されていたため使っていない
 - 完了条件: CC が検収し、ユーザーの承認後に main へ取り込む（deploy が走る）
 
-### T-67 11/27 の Codex 直接依頼の下書き（2026-11-27 起票）
+### T-73〜T-75 T-67 の候補から起票した新規記事（2026-12-05 起票）
 
-- ユーザーが hq を通さず Codex に頼んだ作業。報告書: `.workspace/codex/reports/2026-11-27-inbox-article-candidates.md`（アウトライン候補23件 `.workspace/codex/outlines/2026-11-27-inbox-article-candidates.md`、競合の確認 `2026-11-27-inbox-competitor-review.md`）、`2026-11-27-inbox-draft-manuscripts.md`（完成稿3本）、`2026-11-27-prompt-practice-manuscript.md`（プロンプト練習問題。筆者が課題を AI で実行して確かめる LEARNER_NOTE 2つが残る。cover は `src/data/post/method/prompt-writing-practice-problems/cover.jpg`）
-- 検収: site-admin の手順で事実・規約・4観点を見て、公開可なら `src/data/post/` へ移す（draft のまま）。候補23件はどれを起票するかをユーザーと決める
-- 2026-12-05 検収（`.workspace/admin-review/2026-12-05-T-67.md`）: 完成稿4本は直して公開可。`career/genai-passport-hiring-assignment`・`career/company-certification-support`・`method/secretary-scheduling-practice`・`method/prompt-writing-practice-problems` に移した（draft のまま）。直した点は人事白書の選択肢の名前・GUGA と PEP の言い回し・秘書の事例の時刻・LEARNER_NOTE 2つ。公開前にカバー3枚（プロンプト以外）を Codex の画像の指示書で作る。候補23件の CC の推奨は記録の末尾
-- 同じ日に、画像生成の標準手段を Codex の組み込み `image_gen` に改めた（ユーザーの依頼。`CLAUDE.md`・`AGENTS.md`・`.agents/image_rules.md`・`image-style.md`、報告 `2026-11-27-imagegen-rule-update.md`）。API スクリプトはユーザーが明示したときだけ
+- 2026-12-05 ユーザー決定（CC の推奨どおり）: 候補23件（`.workspace/codex/outlines/2026-11-27-inbox-article-candidates.md`、競合 `2026-11-27-inbox-competitor-review.md`）から 03・04・08 を起票。06・11・17 は既存記事（`career/google-prompting-essentials-resume`・`trend/e-shikaku`・`career/50dai-mikeiken-shikaku-osoi`）と重なるので起票しない。残り17件は保留
+- 進め方: 候補の TARGET_KW・H2 案・出典は材料。CC が KW 実査（`CLAUDE.md`「KWリサーチルール」）と一次情報の確認をしてアウトラインを作り、書き手が draft で書く。公開は審査結果の後
+- 申し送り: 03 はデルの調査の 20.2％ の分母を原表で確かめる。生成AIパスポート第6章へ送る。04 はマイナビの連載を着想元にとどめ、漫画・人物の体験を使わない。08 は JILPT の企業設問と労働者設問の母数を分ける。費用と時間の話は `career/company-certification-support` へ送る
+- 完了条件: 3本とも検収を終え、draft で `src/data/post/` にある
