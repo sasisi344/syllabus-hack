@@ -3,6 +3,7 @@ publishDate: 2026-11-27T00:00:00Z
 lastmod: 2026-12-05
 title: '生成AIパスポート保有者に何を任せる？採用・配属の15分課題'
 excerpt: '生成AIパスポートの保有者にどの仕事を任せるか。試験で確認する知識を整理し、架空の社内文書を使った15分の共通課題と、配属後のレビュー範囲を決める表を紹介します。'
+image: '~/data/post/career/genai-passport-hiring-assignment/cover.jpg'
 category: 'career'
 tags: ['生成AIパスポート', '生成AI', '採用', 'AIリテラシー']
 draft: true
@@ -20,6 +21,8 @@ metadata:
 <!-- READER: S5-業務判断-検討前 / 検索 ｜ 資格を持つ人に任せる仕事を決めたい採用・配属担当者 -->
 <!-- ANSWER: 試験で確認する基礎知識を踏まえ、共通課題で見えた作業と配属先のレビュー体制から、最初に任せる範囲を決める。 -->
 <!-- TAKEAWAY: 試験の評価範囲と職務の対応／15分課題の採点方法／配属後の確認担当と権限の決め方 -->
+
+<!-- IMAGE_PROMPT: Use case: infographic-diagram. Asset type: Syllabus Hack blog cover about a fifteen-minute hiring assessment for generative AI. Primary request: show only approved information from an internal document reaching a generative AI system. Subject: a white folded-corner document, a check-mark gate, a white neural-network pictogram, a small unnumbered hourglass indicating a fifteen-minute limit, and a small scorecard clipboard with a few checkboxes. Composition/framing: a clear left-to-right document-to-gate-to-network flow. The green approved route passes through the gate and ends at the network. A separate white branch splits off before the gate and ends at a closed tray below the intake, clearly isolated from the network. Put the hourglass and clipboard as small supporting symbols above the flow, with ample deep navy outer space. Style/medium: minimalist pictogram, flat design, white icon on dark solid background, vector style, simple shapes, 16:9 aspect ratio. Bold, uniform, rounded white strokes. Lighting/mood: crisp, calm and digital, with no lighting effects. Color palette: solid deep navy #050D40, white #FFFFFF, restrained Terminal Green #2DF15C accents. Text (verbatim): none. Constraints: all symbols fully inside the central safe area with clear margins for a 16:9 crop and title overlay. Avoid: text, letters, words, numerals, realistic photo, complex details, gradient overkill, human faces, logos, watermark, shadows and texture. -->
 
 履歴書に「生成AIパスポート」と書いてある人に、社内文書の下書きや、顧客に送るメールまで任せてよいのでしょうか。
 

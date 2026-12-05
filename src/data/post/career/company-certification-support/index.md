@@ -3,6 +3,7 @@ publishDate: 2026-11-27T00:00:00Z
 lastmod: 2026-12-05
 title: '会社の資格取得支援はどう聞く？費用・学習時間・実務の相談文'
 excerpt: '会社の資格取得支援を使う前に聞きたいのは、受講料・受験料、学習時間、学んだ後に試せる仕事です。上司や人事に送れる相談文と、回答別に学習の一歩を決める表を紹介します。'
+image: '~/data/post/career/company-certification-support/cover.jpg'
 category: 'career'
 tags: ['リスキリング', '資格取得', '社会人']
 draft: true
@@ -20,6 +21,8 @@ metadata:
 <!-- READER: S3-業務改善-検討前 / 検索 ｜ 学びたい講座や資格があり、申し込む前に会社に相談したい在職者 -->
 <!-- ANSWER: 費用の対象と承認の順番は人事に、学習時間と試せる仕事は上司に確認すると、申込みの判断ができる。 -->
 <!-- TAKEAWAY: 費用・時間・実務を聞く相談文／社内規程が見つからないときの聞き方／回答別の最初の学習 -->
+
+<!-- IMAGE_PROMPT: Use case: stylized-concept. Asset type: Syllabus Hack blog cover about asking an employer for qualification support. Primary request: illustrate a conversation between an employee and a company contact about costs, study time and work. Subject: two white speech bubbles with inward-pointing tails, with three separate pictograms between them in this order: a simple stack of blank coins, an analog clock with hands and no numerals, and a folded-corner work document. Give one bubble a short abstract dash and give the other a small green check mark. Composition/framing: one balanced horizontal row, with the two speech bubbles as larger bookends and the three equally sized topic icons centered between them. Use generous spacing and solid navy margins. Style/medium: minimalist pictogram, flat design, white icon on dark solid background, vector style, simple shapes, 16:9 aspect ratio. Bold, uniform, rounded white strokes. Lighting/mood: crisp, calm and digital, with no lighting effects. Color palette: solid deep navy #050D40, white #FFFFFF, restrained Terminal Green #2DF15C accents. Text (verbatim): none. Constraints: all symbols fully inside the central safe area with clear margins for a 16:9 crop and title overlay. Avoid: text, letters, words, numerals, realistic photo, complex details, gradient overkill, human faces, logos, watermark, shadows and texture. -->
 
 業務に役立ちそうな講座を見つけたものの、会社が受講料を出してくれるか、申し込む前に誰に聞けばよいか。資格取得支援を使いたいときは、費用に加えて、学習に使える時間と、学んだことを試せる仕事まで聞いておくと計画が立てやすくなります。
 

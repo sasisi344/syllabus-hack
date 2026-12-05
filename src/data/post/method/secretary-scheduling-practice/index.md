@@ -3,6 +3,7 @@ publishDate: 2026-11-27T00:00:00Z
 lastmod: 2026-12-05
 title: '秘書の仕事は何をする？日程調整と来客対応から学ぶ20時間'
 excerpt: '会議が延び、来客と面談が重なったらどうするか。日程変更案、来客メモ、確認メールを一つのケースで作り、秘書検定の5領域と20時間の練習につなげます。'
+image: '~/data/post/method/secretary-scheduling-practice/cover.jpg'
 category: 'method'
 tags: ['秘書検定', 'ビジネスマナー', '日程調整', '20時間学習法']
 draft: true
@@ -20,6 +21,8 @@ metadata:
 <!-- READER: S1-就職準備-検討前 / 検索 ｜ 秘書の仕事に関心があり、日程調整や来客対応で何を判断するか知りたい人 -->
 <!-- ANSWER: 秘書は予定の制約と相手に伝えるべき情報を整理し、必要な承認を取ってから日程・来客・文書を調整する。 -->
 <!-- TAKEAWAY: 日程変更案・来客メモ・確認メールを作る／秘書検定の5領域と場面を結び付ける／20時間の練習順を決める -->
+
+<!-- IMAGE_PROMPT: Use case: infographic-diagram. Asset type: Syllabus Hack blog cover about rescheduling afternoon appointments and receiving a visitor. Primary request: show overlapping appointments being moved into separate time slots. Subject: two short horizontal timelines with unlabeled tick marks, appointment blocks, a green rearrangement arrow, a simple reception room door and an envelope. A small sun descending at the left suggests afternoon. Composition/framing: stack the two timelines in the middle-left. On the top timeline show two appointment blocks visibly overlapping in time and slightly offset vertically, using a white outline and a green outline. A green bent arrow points down to the lower timeline, where the corresponding blocks sit end to end with a small gap. Place a clean white reception-room door and a sealed envelope side by side to the right as supporting symbols. Style/medium: minimalist pictogram, flat design, white icon on dark solid background, vector style, simple shapes, 16:9 aspect ratio. Bold, uniform, rounded white strokes. Lighting/mood: crisp, calm and digital, with no lighting effects. Color palette: solid deep navy #050D40, white #FFFFFF, restrained Terminal Green #2DF15C accents. Text (verbatim): none. Constraints: all symbols fully inside the central safe area with clear margins for a 16:9 crop and title overlay. Avoid: text, letters, words, numerals, realistic photo, complex details, gradient overkill, human faces, logos, watermark, shadows and texture. -->
 
 午後の会議が延びそうです。14時30分には取引先が来社し、その後には社内面談があります。もし予定表を任されたら、どちらの予定を動かし、誰に先に伝えるでしょうか。
 

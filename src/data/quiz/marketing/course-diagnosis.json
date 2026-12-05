@@ -1,1 +1,386 @@
-[]
+[
+  {
+    "id": "marketing-course-diagnosis-1",
+    "chapterOrder": 1,
+    "text": "ニーズとウォンツの違いとして適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "ニーズは具体的な商品や手段への欲求で、ウォンツは満たされていない状態そのもの"
+      },
+      {
+        "label": "イ",
+        "text": "ニーズは商品の特徴の説明で、ウォンツはその特徴が客にもたらす良いこと"
+      },
+      {
+        "label": "ウ",
+        "text": "ニーズは満たされていない状態、ウォンツはそれを満たす具体的な手段への欲求"
+      },
+      {
+        "label": "エ",
+        "text": "ニーズは年齢や性別で決まる欲求で、ウォンツは好みだけで決まる欲求"
+      }
+    ],
+    "correctLabel": "ウ"
+  },
+  {
+    "id": "marketing-course-diagnosis-2",
+    "chapterOrder": 1,
+    "text": "3C分析で、市場を見る三つの方向の組合せとして適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "顧客（Customer）・競合（Competitor）・自社（Company）"
+      },
+      {
+        "label": "イ",
+        "text": "顧客（Customer）・競合（Competitor）・価格（Cost）を並べた組合せ"
+      },
+      {
+        "label": "ウ",
+        "text": "顧客（Customer）・自社（Company）・流通（Channel）を並べた組合せ"
+      },
+      {
+        "label": "エ",
+        "text": "自社（Company）・競合（Competitor）・価格（Cost）を並べた組合せ"
+      }
+    ],
+    "correctLabel": "ア"
+  },
+  {
+    "id": "marketing-course-diagnosis-3",
+    "chapterOrder": 2,
+    "text": "「ペットボトル茶を毎日買うか」という分け方は、セグメンテーションのどの切り口にあたるか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "地理：住む場所や、行動する場所の違い"
+      },
+      {
+        "label": "イ",
+        "text": "人口統計：年齢などの属性の違いで分けた切り口"
+      },
+      {
+        "label": "ウ",
+        "text": "心理：大切にすることや好みの違いで分けた切り口"
+      },
+      {
+        "label": "エ",
+        "text": "行動：使い方や頻度、今選ぶものの違い"
+      }
+    ],
+    "correctLabel": "エ"
+  },
+  {
+    "id": "marketing-course-diagnosis-4",
+    "chapterOrder": 2,
+    "text": "ターゲティングで、今は優先しない層の扱いとして適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "理由は書かず、売れそうにない層として外す"
+      },
+      {
+        "label": "イ",
+        "text": "理由をつけて、今は優先しないと決める"
+      },
+      {
+        "label": "ウ",
+        "text": "客として存在しない層と考え、調べずに外す"
+      },
+      {
+        "label": "エ",
+        "text": "好みが自分と違う層なので、優先しないと決める"
+      }
+    ],
+    "correctLabel": "イ"
+  },
+  {
+    "id": "marketing-course-diagnosis-5",
+    "chapterOrder": 3,
+    "text": "AISASにあって、AIDMAにない段階の組合せはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "検索（Search）と共有（Share）"
+      },
+      {
+        "label": "イ",
+        "text": "欲求（Desire）と記憶（Memory）"
+      },
+      {
+        "label": "ウ",
+        "text": "注意（Attention）と興味（Interest）"
+      },
+      {
+        "label": "エ",
+        "text": "興味（Interest）と行動（Action）"
+      }
+    ],
+    "correctLabel": "ア"
+  },
+  {
+    "id": "marketing-course-diagnosis-6",
+    "chapterOrder": 3,
+    "text": "本当に数や期限が限られているとき、「今選ぶ理由」を感じさせる心理はどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "返報性：何かしてもらうと、お返ししたくなる"
+      },
+      {
+        "label": "イ",
+        "text": "権威：専門性や立場を、判断の手がかりにする"
+      },
+      {
+        "label": "ウ",
+        "text": "希少性：手に入りにくさから、今選ぶ理由を感じる"
+      },
+      {
+        "label": "エ",
+        "text": "一貫性：先に表した考えや選択に沿って動こうとする"
+      }
+    ],
+    "correctLabel": "ウ"
+  },
+  {
+    "id": "marketing-course-diagnosis-7",
+    "chapterOrder": 4,
+    "text": "4Pの四つの要素の組合せとして適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "製品（Product）・価格（Price）・顧客（Customer）・プロモーション（Promotion）"
+      },
+      {
+        "label": "イ",
+        "text": "製品（Product）・価格（Price）・流通（Place）・プロモーション（Promotion）"
+      },
+      {
+        "label": "ウ",
+        "text": "製品（Product）・競合（Competitor）・流通（Place）・プロモーション（Promotion）"
+      },
+      {
+        "label": "エ",
+        "text": "顧客価値（Customer Value）・価格（Price）・流通（Place）・プロモーション（Promotion）"
+      }
+    ],
+    "correctLabel": "イ"
+  },
+  {
+    "id": "marketing-course-diagnosis-8",
+    "chapterOrder": 4,
+    "text": "4Cで、4Pの「価格」を客の目線で言い直したものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "顧客にとっての価値（使って何が良くなるか）"
+      },
+      {
+        "label": "イ",
+        "text": "手に入れやすさ（購入できる場所か）"
+      },
+      {
+        "label": "ウ",
+        "text": "やりとり（疑問を確かめられるか）"
+      },
+      {
+        "label": "エ",
+        "text": "顧客の負担（お金・時間・手間）"
+      }
+    ],
+    "correctLabel": "エ"
+  },
+  {
+    "id": "marketing-course-diagnosis-9",
+    "chapterOrder": 5,
+    "text": "客単価の説明として適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "同じ客が、一定の期間に何回買うかを表す数"
+      },
+      {
+        "label": "イ",
+        "text": "売上から原価を引いて求める、利益に近い額"
+      },
+      {
+        "label": "ウ",
+        "text": "客1人が1回に払う額（売上÷客数）"
+      },
+      {
+        "label": "エ",
+        "text": "買った客の数で、売上を増やす三つの要素の一つ"
+      }
+    ],
+    "correctLabel": "ウ"
+  },
+  {
+    "id": "marketing-course-diagnosis-10",
+    "chapterOrder": 5,
+    "text": "ブランドの一貫性の説明として適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "どの売り場でも同じ約束を守り、伝え方は場に合わせる"
+      },
+      {
+        "label": "イ",
+        "text": "どの場所でも同じ言葉を繰り返し、説明の長さや伝え方は変えない"
+      },
+      {
+        "label": "ウ",
+        "text": "売り場ごとに別の約束をして、その場に合った期待を作る"
+      },
+      {
+        "label": "エ",
+        "text": "本店の接客だけ約束を守り、ほかの売り場は任せる"
+      }
+    ],
+    "correctLabel": "ア"
+  },
+  {
+    "id": "marketing-course-diagnosis-11",
+    "chapterOrder": 6,
+    "text": "トリプルメディアで、アーンドメディアにあたるものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "自社サイトやLINE公式アカウントのように、自社で持つ場"
+      },
+      {
+        "label": "イ",
+        "text": "口コミやSNSでの言及のように、第三者が語る場"
+      },
+      {
+        "label": "ウ",
+        "text": "検索広告やSNS広告のように、費用を払って出す場"
+      },
+      {
+        "label": "エ",
+        "text": "自社のブログのように、内容を自分で決めて書く場"
+      }
+    ],
+    "correctLabel": "イ"
+  },
+  {
+    "id": "marketing-course-diagnosis-12",
+    "chapterOrder": 6,
+    "text": "メールとLINEの特徴として適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "登録していない人にも自動で広く届けられる"
+      },
+      {
+        "label": "イ",
+        "text": "投稿を見てもらえるかが、相手の動きに左右される"
+      },
+      {
+        "label": "ウ",
+        "text": "続けるための手間がかからず、週の時間は使わない"
+      },
+      {
+        "label": "エ",
+        "text": "登録してくれた人に直接届けられる"
+      }
+    ],
+    "correctLabel": "エ"
+  },
+  {
+    "id": "marketing-course-diagnosis-13",
+    "chapterOrder": 7,
+    "text": "CVRの説明として適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "成果（購入など）を、訪問などの母数で割った割合"
+      },
+      {
+        "label": "イ",
+        "text": "成果1件あたりにかかった費用を表す指標で、費用÷成果の件数で求める"
+      },
+      {
+        "label": "ウ",
+        "text": "広告費に対する売上の割合を表す指標で、売上÷広告費で求める"
+      },
+      {
+        "label": "エ",
+        "text": "広告1クリックあたりの費用を表す指標で、広告費÷クリック数で求める"
+      }
+    ],
+    "correctLabel": "ア"
+  },
+  {
+    "id": "marketing-course-diagnosis-14",
+    "chapterOrder": 7,
+    "text": "ROASの説明として適切なものはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "粗利÷広告費で求める、費用に対する粗利の割合を見る指標"
+      },
+      {
+        "label": "イ",
+        "text": "広告費÷成果の件数で求める、成果1件あたりの費用"
+      },
+      {
+        "label": "ウ",
+        "text": "売上÷広告費で求める、費用に対する売上の割合"
+      },
+      {
+        "label": "エ",
+        "text": "広告費÷クリック数で求める、1クリックあたりの費用"
+      }
+    ],
+    "correctLabel": "ウ"
+  },
+  {
+    "id": "marketing-course-diagnosis-15",
+    "chapterOrder": 8,
+    "text": "マーケティングプランを1枚にまとめるとき、最初に置く欄はどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "KPI：測る数字を決める欄を先に置き、そこから逆算する"
+      },
+      {
+        "label": "イ",
+        "text": "チャネル：どこで人を集めるかを先に書き、目的は後で決める"
+      },
+      {
+        "label": "ウ",
+        "text": "4P：売り方の案をまず並べて書き、そのあとで目的を整える"
+      },
+      {
+        "label": "エ",
+        "text": "目的：このプランで何を実現するかを書く"
+      }
+    ],
+    "correctLabel": "エ"
+  },
+  {
+    "id": "marketing-course-diagnosis-16",
+    "chapterOrder": 8,
+    "text": "同じ価値をSNS投稿文と商品説明文に書くとき、適切な書き分けはどれか。",
+    "choices": [
+      {
+        "label": "ア",
+        "text": "場に合わせて、伝える価値そのものを別の内容に変える"
+      },
+      {
+        "label": "イ",
+        "text": "価値は同じまま、場に合わせて長さと条件の入れ方を変える"
+      },
+      {
+        "label": "ウ",
+        "text": "商品説明文には、事実にない限定の表現を足して、注意を強く引く"
+      },
+      {
+        "label": "エ",
+        "text": "どちらも同じ文面をそのまま使い、場の違いは考えない"
+      }
+    ],
+    "correctLabel": "イ"
+  }
+]

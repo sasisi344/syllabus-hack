@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-49 | 2026-12-05 | 施策 | マーケティング, 基礎講座, 下書き | /course/marketing/ 第5〜8章・TOP | 第5〜8章・TOP・事前チェック・総復習をdraftで仕上げ、全8章がそろった | .workspace/admin-review/2026-12-05-T-49.md | [2026-12-05-T-49-marketing-course-ch5-8.md](2026-12-05-T-49-marketing-course-ch5-8.md) |
 | T-67 | 2026-12-05 | 施策 | 新規記事, 下書き, Codex | career/genai-passport-hiring-assignment ほか3本（draft） | 完成稿4本を検収してdraftでsrcへ移し、候補23件から3件を起票（T-73〜T-75） | .workspace/admin-review/2026-12-05-T-67.md | [2026-12-05-T-67-codex-direct-drafts.md](2026-12-05-T-67-codex-direct-drafts.md) |
 | T-23 | 2026-11-22 | 施策 | 生成AIパスポート, クイズ, 新シラバス, app-audit | /app/genai-passport-quiz/、/app/genai-ethics-quiz/ | 257問・新5分類で 11/14 公開。ethics・trend は IPA 向けとして維持し beta に、レジストリの「シラバス完全準拠！」を直した | .workspace/admin-review/2026-11-13-T-23b.md | [2026-11-22-T-23-genai-passport-quiz-new-syllabus.md](2026-11-22-T-23-genai-passport-quiz-new-syllabus.md) |
 | T-48 | 2026-11-19 | 施策 | 20時間コース, マーケティング, KW実査, ChapterQuiz, 指示書 | /course/marketing/（draft）、「マーケティング 入門 練習問題」 | 未決事項の確定・青葉園の素材・KW実査・骨組みと4ルート（main に取り込み済み）・T-30 の指示書とアウトライン4本 | .workspace/codex/orders/2026-11-19-T-30.md, .workspace/data-set/cert-keyword-db/marketing-kw-db.md | [2026-11-19-T-48-marketing-course-setup.md](2026-11-19-T-48-marketing-course-setup.md) |
