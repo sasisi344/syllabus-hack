@@ -1,6 +1,6 @@
 # 秘書の仕事は何をする？ 日程調整と来客対応から学ぶ20時間
 
-- 本文の完成稿は[秘書の日程調整と来客対応](method-secretary-scheduling-practice.md)。元の候補番号は02。
+- 本文の完成稿は[秘書の日程調整と来客対応](../../src/data/post/method/secretary-scheduling-practice/index.md)（2026-12-05 検収・移動）。元の候補番号は02。
 - [競合記事比較の詳細](../codex/outlines/2026-11-27-inbox-competitor-review.md#02-秘書の仕事)
 
 - 元メモ「秘書検定」／ method、コースの試作候補

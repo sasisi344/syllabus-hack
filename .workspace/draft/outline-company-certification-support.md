@@ -1,6 +1,6 @@
 # 会社のリスキリング支援は何を確認する？ 費用・時間・実務の聞き方
 
-- 本文の完成稿は[会社の資格取得支援の相談文](career-company-certification-support.md)。元の候補番号は05。
+- 本文の完成稿は[会社の資格取得支援の相談文](../../src/data/post/career/company-certification-support/index.md)（2026-12-05 検収・移動）。元の候補番号は05。
 - [競合記事比較の詳細](../codex/outlines/2026-11-27-inbox-competitor-review.md#05-会社の学習支援)
 
 - 元メモ「従業員のリスキリングに対する支援の状況【人事白書2026 調査結果】」／ career

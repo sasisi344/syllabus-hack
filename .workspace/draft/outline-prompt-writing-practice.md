@@ -1,6 +1,6 @@
 # アウトライン: プロンプトを「書く」問題で学ぶ（プロンプトエンジニアリング練習）
 
-> 状態: **本文を執筆済み → `method-prompt-writing-practice-problems.md`**（2026-11-27。AIの出力・筆者の実行体験は創作せず、LEARNER_NOTEを残した）
+> 状態: **本文を執筆済み → `src/data/post/method/prompt-writing-practice-problems/index.md`（2026-12-05 検収・移動）**（2026-11-27。AIの出力・筆者の実行体験は創作せず、LEARNER_NOTEを残した）
 
 > 状態: アウトライン（本文は未執筆）/ 作成日: 2026-10-26
 > 元メモ: `_draft/プロンプトエンジニアリングの学習テキスト作成.md`（2026-04-30）
