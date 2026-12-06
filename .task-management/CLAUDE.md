@@ -25,7 +25,7 @@
 - **索引と本文は同じ編集で更新する**。索引を更新しない編集はしない
 - 日付は絶対日付（`2026-10-27`、索引は `10/27` 可）。「来週」「先月」と書かない
 - 本文は5〜15行。ゴール／背景／やること／完了条件。長い手順は `.workspace/projects/<slug>/` に置いてリンクする
-- 効果測定の本文には **実施日・対象（URL・クエリ）・基準値・見る指標・判定基準** の5項目を書く
+- 効果測定の基準値・指標・判定基準は HQ が管理する。サイトの実行タスクには HQ の指示 ID と対象 URL を記録する。
 - 計画書側に細目の番号がある施策は、`task.md` には施策1本＝1行
 - ユーザーの手作業（エクスポート・管理画面の設定など）は担当列を `ユーザー` にする
 
@@ -51,13 +51,13 @@
 - 「今すぐ着手」と「データ待ち」が混じる項目は2行に分ける
 - 規模 L のうち一部だけ平日に進められるもの（下調べなど）は、S・M の行に切り出す
 - 観測した数値はデータ置き場（`.workspace/access-data/` など）に書き、タスクには写さない
-- アクセスデータは月次取得が原則（ユーザーが翌月2〜3日に画面から書き出す）。月の途中で数字が要るとき（効果測定の前後比較、ページ×クエリなど）は、ユーザーに頼む前に `C:\Users\sasis\344blog\hq\.workspace\seo\tools\analytics-fetch\` の `fetch.mjs` で API から取る（使い方は同フォルダの README）。保存先は `.workspace/access-data/api/`。月次 CSV と混ぜて計算しない
+- GSC・GA4 の取得・分析と収益改善は HQ に引き継ぐ。進行中の旧測定は既存 ID を HQ に伝える。
 - 作業中に見つけた問題で、今直さないもの → `inbox.md` に1行
 - サイトをまたぐもの・収益の判断が要るもの → `inbox.md` に書けば hq が拾う（hq の `backlog.md` に直接書かない）
 
 ## 5. 更新のタイミング
 
-- **施策を実施した直後に、効果測定の行（`データ待ち`）をその場で足す**
+- 施策を実施したら、変更内容・公開日・対象 URL・確認結果を HQ に返す。新規の効果測定は HQ が起票する。
 - 予定日を過ぎた未実施は削除せず、本文に「期限超過: 理由」と書く
 - ユーザーがファイルに `> [forAI] …` のメモを差し込んでいたら、内容を処理（起票・更新）してブロックを削除する
 
@@ -114,5 +114,5 @@
 | 全面リライトを進める | `.workspace/projects/rewrite-2026-11/README.md`・`progress.md` |
 | 20時間コースを作る | `.workspace/.new-contentplan/20hours-course-template.md`、`.workspace/projects/course-expansion-2026-11/README.md` |
 | AdSense の計画・判断 | `C:\Users\sasis\344blog\hq\.workspace\kpi\adsense-redesign.md` §3・§4 |
-| アクセス解析 | `.workspace/.task/access-data/README.md`、`/weekly-report` |
+| アクセス解析・効果測定 | HQ のアクセス解析運用（`hq/.workspace/seo/analytics-hub/README.md`） |
 | 生成AIパスポートの細目 | `.workspace/projects/genai-pass/genai-pass-task.md` |

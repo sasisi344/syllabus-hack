@@ -1,16 +1,23 @@
 # Syllabus Hack Article Index
 
-Generated on: 2026/11/19 7:20:34
+Generated on: 2026/12/5 15:04:53
 
 | Publish Date | Category | Title | Tags | Path |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | method | 生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける | 生成AI, 生成AIパスポート, シャドーAI, 個人情報, 業務効率化 | `src/data/post/method/genai-input-check-practice/index.md` |
+| 2026-11-28 | career | Google Prompting Essentialsは履歴書に書ける？修了証と成果物の見せ方 | 生成AI, プロンプト, 就活, ポートフォリオ | `src/data/post/career/google-prompting-essentials-resume/index.md` |
+| 2026-11-28 | method | 資格勉強の目的と目標はどう違う？今週の行動まで決める方法 | ITパスポート, 学習法, 目標設定, 生成AI | `src/data/post/method/qualification-study-purpose-goal/index.md` |
+| 2026-11-27 | career | 会社の資格取得支援はどう聞く？費用・学習時間・実務の相談文 | リスキリング, 資格取得, 社会人 | `src/data/post/career/company-certification-support/index.md` |
+| 2026-11-27 | career | 生成AIパスポート保有者に何を任せる？採用・配属の15分課題 | 生成AIパスポート, 生成AI, 採用, AIリテラシー | `src/data/post/career/genai-passport-hiring-assignment/index.md` |
+| 2026-11-27 | method | 生成AIのプロンプト練習問題｜成果物から逆算する書き方 | 生成AI, プロンプトエンジニアリング, 練習問題, 仕事術 | `src/data/post/method/prompt-writing-practice-problems/index.md` |
+| 2026-11-27 | method | 秘書の仕事は何をする？日程調整と来客対応から学ぶ20時間 | 秘書検定, ビジネスマナー, 日程調整, 20時間学習法 | `src/data/post/method/secretary-scheduling-practice/index.md` |
 | 2026-11-14 | method | IPA新試験の2027年度対策一覧｜シラバス案9本と無料コースの選び方 | ITパスポート, データマネジメント試験, プロフェッショナルデジタルスキル試験, 情報処理安全確保支援士, 生成AI | `src/data/post/method/ipa-2027-new-exam-hub/index.md` |
 | 2026-10-26 | trend | 生成AIパスポート新シラバスで何が変わる？旧版から追加で学ぶ項目を整理 | 生成AIパスポート, シラバス改訂, 生成AI, AIエージェント, AI倫理 | `src/data/post/trend/genai-passport-2027-syllabus-changes/index.md` |
 | 2026-10-26 | trend | 生成AIパスポートの更新テストは受ける？受けない？失効の有無と判断基準 | 生成AIパスポート, 資格更新, シラバス改訂, 生成AI, リスキリング | `src/data/post/trend/genai-passport-renewal-test/index.md` |
 | 2026-10-26 | trend | 生成AIのリスクとは？実際に起きた事例で5つの系統に分けて理解する | 生成AI, 生成AIパスポート, リスク管理, AI倫理, シャドーAI | `src/data/post/trend/genai-risk-cases-explained/index.md` |
-| 2026-10-25 | theory | AI生成物の著作権・AI倫理・オプトアウト・ディープフェイクとは？生成AIの法律と倫理を1ページで | 生成AI, 著作権, AI倫理, オプトアウト, ディープフェイク, ITパスポート | `src/data/post/theory/ai-law-ethics-basics/index.md` |
-| 2026-10-25 | theory | 多要素認証・SQLインジェクション・XSS・ランサムウェアとは？攻撃と対策を1ページで | 情報セキュリティ, 多要素認証, SQLインジェクション, XSS, ランサムウェア, ITパスポート | `src/data/post/theory/cyber-attack-countermeasures-basics/index.md` |
-| 2026-10-25 | theory | ハルシネーション・RAG・マルチモーダルAI・XAI・MLOpsとは？生成AIの用語を1ページで | 生成AI, ハルシネーション, RAG, マルチモーダルAI, XAI, MLOps, ITパスポート | `src/data/post/theory/generative-ai-terms-basics/index.md` |
+| 2026-10-25 | theory | AI生成物の著作権・AI倫理・オプトアウト・ディープフェイクとは？生成AIの法律と倫理を1ページで | 生成AI, 著作権, AI倫理, ディープフェイク, ITパスポート | `src/data/post/theory/ai-law-ethics-basics/index.md` |
+| 2026-10-25 | theory | 多要素認証・SQLインジェクション・XSS・ランサムウェアとは？攻撃と対策を1ページで | 情報セキュリティ, 多要素認証, SQLインジェクション, XSS, ランサムウェア | `src/data/post/theory/cyber-attack-countermeasures-basics/index.md` |
+| 2026-10-25 | theory | ハルシネーション・RAG・マルチモーダルAI・XAI・MLOpsとは？生成AIの用語を1ページで | 生成AI, ハルシネーション, RAG, MLOps, ITパスポート | `src/data/post/theory/generative-ai-terms-basics/index.md` |
 | 2026-10-11 | trend | 資格試験は申込から本番まで何日？2026年度の日程と受付状況を比較 | 試験日程, スケジュール, ITパスポート, 宅建, 電験三種 | `src/data/post/trend/exam-application-to-exam-period-table/index.md` |
 | 2026-10-07 | trend | 今さら聞けない情報漏えい対策｜相次ぐ流出から自分と会社を守る方法 | 情報セキュリティマネジメント, 情報漏えい, フィッシング, 標的型メール, 生成AI | `src/data/post/trend/security-incident-prevention-basics/index.md` |
 | 2026-10-03 | method | ITパスポート NotebookLM勉強法｜シラバスから無料で問題集を自作し、手書きで解く | ITパスポート, 生成AI, NotebookLM, 独学, 問題集 | `src/data/post/method/notebooklm-ip-study-hack/index.md` |
@@ -104,11 +111,11 @@ Generated on: 2026/11/19 7:20:34
 | 2026-05-31 | method | FP2級を3ヶ月で目指す勉強計画｜初心者と金融の知識がある人で変わる進め方 | FP, 社会人, 勉強時間, 独学, ロードマップ | `src/data/post/method/fp2-3month-plan/index.md` |
 | 2026-05-31 | method | ITパスポート 合格ロードマップ｜AI時代に最初の一手としてこれを選ぶ理由 | ITパスポート, リスキリング, 生成AI, 独学, ロードマップ | `src/data/post/method/itp-hub/index.md` |
 | 2026-05-31 | method | NotebookLM（Gemini Notebook）資格試験活用ガイド｜2026年版・機能別の使い倒し方 | 生成AI, NotebookLM, 資格試験, 学習法, ドリル | `src/data/post/method/notebooklm-features-guide/index.md` |
-| 2026-05-31 | trend | CCNAとAWS SAAはどっちが先？ネットワーク知識から見た取得順番の正解 | CCNA, AWS認定, AWS SAA, 資格戦略, ネットワーク | `src/data/post/trend/ccna-vs-aws-saa/index.md` |
-| 2026-05-31 | trend | MOS vs ITパスポート——どちらが有利か問うより「両方取れるなら取ったほうがいい」理由 | MOS, ITパスポート, 就活, 転職, 資格比較 | `src/data/post/trend/mos-vs-itp-job-hunting/index.md` |
+| 2026-05-31 | trend | CCNAとAWS SAAどっちが先？ネットワーク未経験ならCCNAが先 | CCNA, AWS認定, AWS SAA, 資格戦略, ネットワーク | `src/data/post/trend/ccna-vs-aws-saa/index.md` |
+| 2026-05-31 | trend | MOSとITパスポート、就活はどっち？求人票の要件に合う方を先に取る | MOS, ITパスポート, 就活, 転職, 資格比較 | `src/data/post/trend/mos-vs-itp-job-hunting/index.md` |
 | 2026-05-06 | trend | E資格は必要か？約23万円の費用が会社の研修費で出やすい理由と取る価値 | E資格, ディープラーニング, JDLA, G検定, リスキリング | `src/data/post/trend/e-shikaku/index.md` |
 | 2026-04-29 | career | 外国人が日本の国家資格を取る条件｜受験・登録・就労を分けて選ぶ | 資格取得, ITパスポート, 外国人, 高度人材 | `src/data/post/career/foreigner-japan-national-qualification/index.md` |
-| 2026-04-29 | career | 1日60分の勉強で取れる資格は？3ヶ月・6ヶ月・1年で届く資格を比べる | 資格取得, 宅建, 簿記, 学習計画, キャリア | `src/data/post/career/qualification-60min-daily-simulation/index.md` |
+| 2026-04-29 | career | 1日60分の勉強で取れる資格は？3ヶ月・6ヶ月・1年で届く資格を比べる | 資格取得, 宅建, 日商簿記, 学習計画, キャリア | `src/data/post/career/qualification-60min-daily-simulation/index.md` |
 | 2026-04-26 | method | スマホ・タブレット・PC、資格勉強はどれがいい？画面で読んだら紙に書くと覚えられる | ITパスポート, 学習設計, 独学, 効率化, 手書き | `src/data/post/method/multi-device-cert-study/index.md` |
 | 2026-04-26 | method | PC学習の強みは「自分で調べに行ける」こと｜「なぜ？」を検索で解決して知識を伸ばす | ITパスポート, PC学習, 学習環境, 独学, 調べ方 | `src/data/post/method/pc-study-setup-guide/index.md` |
 | 2026-04-18 | method | CCNAのサブネット計算は実務で使う？社内LANの分け方から理解する計算の手順 | CCNA, ネットワーク, 生成AI, 計算問題, 基本情報技術者 | `src/data/post/method/ip-address-ai-metaphor-hack/index.md` |
@@ -145,14 +152,14 @@ Generated on: 2026/11/19 7:20:34
 | 2026-04-01 | theory | 2進数・16進数・集合と論理演算とは？コンピュータの数字と思考の基礎 | 2進数, 16進数, 基数変換, 論理演算, ベン図, ITパスポート | `src/data/post/theory/binary-hexadecimal-basics/index.md` |
 | 2026-04-01 | theory | BIOSとデバイスドライバの違い｜UEFIからOS起動までの役割 | BIOS, UEFI, デバイスドライバ, OS, ITパスポート | `src/data/post/theory/bios-device-driver/index.md` |
 | 2026-04-01 | theory | 経営理念とMVVの違いは？ミッション・ビジョン・バリューの見分け方 | 経営理念, MVV, ミッション, ITパスポート, 企業戦略 | `src/data/post/theory/corporate-mission-mvv/index.md` |
-| 2026-04-01 | theory | CPU・メモリ・ストレージ（HDD/SSD）とは？頭脳・作業机・倉庫のITハードウェア基礎 | CPU, メモリ, ストレージ, HDD, SSD, ITパスポート | `src/data/post/theory/cpu-memory-functions/index.md` |
-| 2026-04-01 | theory | CSR・SDGs・ESG投資・ガバナンス・コンプライアンスとは？企業の責任とITの役割を1ページで | CSR, SDGs, ESG投資, コーポレートガバナンス, コンプライアンス, ITパスポート | `src/data/post/theory/csr-sdgs-esg-investment/index.md` |
+| 2026-04-01 | theory | CPU・メモリ・ストレージ（HDD/SSD）とは？頭脳・作業机・倉庫のITハードウェア基礎 | CPU, メモリ, ストレージ, SSD, ITパスポート | `src/data/post/theory/cpu-memory-functions/index.md` |
+| 2026-04-01 | theory | CSR・SDGs・ESG投資・ガバナンス・コンプライアンスとは？企業の責任とITの役割を1ページで | CSR, SDGs, ESG投資, コンプライアンス, ITパスポート | `src/data/post/theory/csr-sdgs-esg-investment/index.md` |
 | 2026-04-01 | theory | デジタルディバイドの対策は？情報格差の原因ごとに選ぶ支援 | デジタルディバイド, 情報格差, 情報リテラシー, ITパスポート, 情報化社会 | `src/data/post/theory/digital-divide-basics/index.md` |
-| 2026-04-01 | theory | DXとは？IT化との違いと、DX推進担当者に求められる3つのスキル | DX, デジタルトランスフォーメーション, リーダーシップ, デザイン思考, リーンスタートアップ, ITパスポート | `src/data/post/theory/dx-leadership-mvv-digital-divide/index.md` |
+| 2026-04-01 | theory | DXとは？IT化との違いと、DX推進担当者に求められる3つのスキル | DX, リーダーシップ, デザイン思考, リーンスタートアップ, ITパスポート | `src/data/post/theory/dx-leadership-mvv-digital-divide/index.md` |
 | 2026-04-01 | theory | USBとHDMIの違いは？端子の形と接続機能を分けて理解する | USB, HDMI, Bluetooth, インタフェース, ITパスポート | `src/data/post/theory/io-interface-usb-hdmi/index.md` |
 | 2026-04-01 | theory | ジャストインタイムとかんばん方式の違いは？後工程引取りで理解する | ジャストインタイム, かんばん方式, JIT, ITパスポート, 生産管理 | `src/data/post/theory/just-in-time-jit-kanban/index.md` |
 | 2026-04-01 | theory | 労働基準法・36協定とは？残業や休日のルールをIT試験向けに整理 | 労働基準法, 36協定, コンプライアンス, ITパスポート, 用語集 | `src/data/post/theory/labor-standards-act-36-agreement/index.md` |
-| 2026-04-01 | theory | OS（オペレーティングシステム）とは？タスク管理・割込み・仮想記憶まで1ページで | OS, タスク管理, 割込み, 仮想記憶, ITパスポート, 基本情報技術者 | `src/data/post/theory/os-operating-systems/index.md` |
+| 2026-04-01 | theory | OS（オペレーティングシステム）とは？タスク管理・割込み・仮想記憶まで1ページで | OS, タスク管理, 仮想記憶, ITパスポート, 基本情報技術者 | `src/data/post/theory/os-operating-systems/index.md` |
 | 2026-03-31 | theory | BSCの4つの視点の見分け方｜KPIを分類し、因果関係を読む | ITパスポート, 経営戦略, BSC, KPI | `src/data/post/theory/balanced-scorecard/index.md` |
 | 2026-03-31 | theory | ERP・CRM・SCM・インボイス制度とは？業務システムと法対応を1ページで整理 | 経営マネジメント, ERP, CRM, SCM, インボイス制度 | `src/data/post/theory/erp-system-integration/index.md` |
 | 2026-03-31 | theory | プロダクトライフサイクル・PPM・アンゾフの成長マトリクスとは？製品と事業の戦略を1ページで | マーケティング, プロダクトライフサイクル, PPM, アンゾフ, ビジネス戦略 | `src/data/post/theory/product-life-cycle/index.md` |
@@ -202,7 +209,7 @@ Generated on: 2026/11/19 7:20:34
 | 2026-02-23 | app | 生成AIパスポートの練習問題｜新5分類257問の使い方と限界 | 生成AIパスポート, 生成AI, 練習問題, シラバス改訂 | `src/data/post/app/genai-passport-quiz/index.mdx` |
 | 2026-02-23 | method | 応用情報・高度試験の午後記述をAIで対策するプロンプト集｜AP・PM・SC・NW | 応用情報技術者, プロジェクトマネージャ, 情報処理安全確保支援士, 午後試験, 記述式 | `src/data/post/method/ap-pm-descriptive-ai-prompts/index.md` |
 | 2026-02-23 | method | 生成AI資格の一覧を用途と難易度で整理｜人事が履歴書の資格名から必要な人材を見分けるには | 学習法, 生成AIパスポート, G検定, E資格, 採用 | `src/data/post/method/genai-cert-study-plan/index.md` |
-| 2026-02-21 | app | 生成AI・AI倫理クイズ｜ITパスポートの新用語から高度試験の実務ロジックまで | 生成AI, AI倫理, ITパスポート, 基本情報技術者, 高度試験共通, SyllabusHack | `src/data/post/app/genai-ethics-quiz/index.mdx` |
+| 2026-02-21 | app | 生成AI・AI倫理クイズ｜ITパスポートの新用語から高度試験の実務ロジックまで | 生成AI, AI倫理, ITパスポート, 基本情報技術者, 高度試験共通 | `src/data/post/app/genai-ethics-quiz/index.mdx` |
 | 2026-02-21 | app | 情報セキュリティマネジメント科目B対策｜セキュリティ担当になって解くインシデント対応3事例 | 情報セキュリティマネジメント, 科目B, ケーススタディ, SyllabusHack | `src/data/post/app/sg-subject-b-quiz/index.mdx` |
 | 2026-02-21 | trend | 資格試験に早く合格する勉強法｜生成AIとシラバスで「地図を先に持つ」学び方 | 生成AI, 学習法, タイパ, 資格試験, SyllabusHack | `src/data/post/trend/new-game-study-method/index.md` |
 | 2026-02-19 | app | 【技術解説】PDFシラバスをGeminiで構造化データへ。無限クイズ生成パイプラインの裏側 | Gemini, API, Node.js, 技術解説 | `src/data/post/app/dev-story-data/index.md` |

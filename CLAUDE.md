@@ -1,5 +1,9 @@
 # Syllabus Hack — Claude Code 統合指令書
 
+## アクセス解析・収益改善
+
+アクセス解析・収益改善の取得、判断、効果測定は HQ が担当する。サイト側は HQ の指示書に沿ってリライト・改修を実行し、変更箇所・確認結果・公開日と URL を返す。アクセスや収益の元データ、分析レポート、施策の判断資料は HQ に保管する。
+
 > **優先順位**: このファイル（CLAUDE.md） > `.agents/` スキル > `~/.claude/settings.json`
 >
 > **このファイルは150行まで**（2026-11-27 ユーザー決定）。毎回の作業で要ることだけを置き、詳しい決まりは `.agents/` に置いてパスで指す。節を足すときは、まず移せるものを移す。
@@ -139,3 +143,7 @@ KW の調査の前に、必ず `.agents/kw_pattern_research.md` と `.workspace/
 - シェルの正規表現はエスケープの階層（AI → Shell → Regex）に注意
 - GA4 の確認時は `src/config.yaml` で `partytown: false` にしてデバッグ
 - `**bold**` のままの記事を本番に混ぜない（`/check-draft` で事前に確かめる）
+
+## SNS原稿とMuse（2026-12-06）
+
+各ブログは記事の公開・アーカイブまで担当。公開後はタイトルと公開URLをHQの `hq/.workspace/sns/inbox/`（またはHQへの公開報告）に渡し、SNS原稿の作成・Driveへの投入・進捗管理はHQに任せる。各ブログから `sns-inbox` へは直接投入しない。詳細と通知テンプレートは [HQのSNS受け渡しルール](../hq/.workspace/task/org/muse-sns-handoff.md)。単体で開いて参照先がなければ [NotionのHQタスク](https://app.notion.com/p/42dabea8ee0781d383c1c61f40701ef1) を見る。

@@ -1,5 +1,7 @@
 # access-data — 週次アクセスデータ取得規約
 
+> 旧データを読むための資料。新しい取得・分析・効果測定は HQ の運用（`hq/.workspace/seo/analytics-hub/README.md`）に従う。
+
 週報PPDCA用のGA4/GSCエクスポート置き場。`2026/w{NN}/` 配下に週次で格納する。
 
 > **週報作成**: データ格納後に `/weekly-report {wNN}` を実行すると、本READMEの規約に従って分析し `.workspace/.task/w{NN}-weekly-task.md` に週報を書き出す。
