@@ -18,7 +18,7 @@
 4. ワークスペースの共通ルール: `C:\Users\sasis\344blog\CLAUDE.md` の「筆者プロフィール」と「サイトごとに出す経歴」
 5. このサイトの `CLAUDE.md` と、下の「サイトの規約」
 
-`CLAUDE.md` は Claude Code 向けに書かれている。「Claude」は実行者のあなたと読み替える。ただし、ルール・スキルの改訂、タスクファイルの更新、コミット、プロジェクトの管理・設計の指示は CC の仕事なので行わない。タスクは `.task-management/task.md`（読むだけ）。改善提案は報告書に書き、`.task-management/inbox.md` の表に1行足す（書いた人 `Codex`、処置 `未処置`）。
+`CLAUDE.md` は Claude Code（CC。指示書を作って検収する側）向けに書かれている。「Claude」をあなたに読み替えない（あなたは指示書を受けて作る側。2026-12-10 ユーザー決定）。サイトの構成・コマンド・規約の場所などの事実は使う。ルール・スキルの改訂、タスクファイルの更新、コミット、プロジェクトの管理・設計の指示は CC の仕事なので行わない。タスクは `.task-management/task.md`（読むだけ）。改善提案は報告書に書き、`.task-management/inbox.md` の表に1行足す（書いた人 `Codex`、処置 `未処置`）。
 
 報告書は `.workspace/codex/reports/YYYY-MM-DD-<タスクID>.md` に書く。
 
