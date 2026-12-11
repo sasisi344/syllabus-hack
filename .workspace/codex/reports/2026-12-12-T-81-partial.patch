@@ -1,0 +1,409 @@
+diff --git a/src/apps/flashcard-app/DeckSelector.tsx b/src/apps/flashcard-app/DeckSelector.tsx
+index 46d7811..4d2d4be 100644
+--- a/src/apps/flashcard-app/DeckSelector.tsx
++++ b/src/apps/flashcard-app/DeckSelector.tsx
+@@ -3,27 +3,31 @@
+ interface Deck {
+   id: string;
+   name: string;
+-  count: number;
+ }
+ 
+-export default function DeckSelector({ onSelect }: { onSelect: (id: string) => void }) {
++interface DeckSelectorProps {
++  onSelect: (id: string) => void;
++  getCardCount: (id: string) => number;
++}
++
++export default function DeckSelector({ onSelect, getCardCount }: DeckSelectorProps) {
+   const commonDecks: Deck[] = [
+-    { id: 'ip', name: 'ITパスポート全シラバス', count: 1300 },
+-    { id: 'fe', name: '基本情報全シラバス', count: 3200 },
+-    { id: 'ap', name: '応用情報全シラバス', count: 600 },
+-    { id: 'ap-terms', name: 'AP重要用語（応用情報）', count: 49 },
+-    { id: 'genai-ethics', name: '生成AI・AI倫理', count: 20 },
++    { id: 'ip', name: 'ITパスポート全シラバス' },
++    { id: 'fe', name: '基本情報全シラバス' },
++    { id: 'ap', name: '応用情報全シラバス' },
++    { id: 'ap-terms', name: 'AP重要用語（応用情報）' },
++    { id: 'genai-ethics', name: '生成AI・AI倫理' },
+   ];
+ 
+   const advancedDecks: Deck[] = [
+-    { id: 'sc', name: 'SC重要用語（支援士）', count: 34 },
+-    { id: 'nw', name: 'NW重要用語（ネスペ）', count: 13 },
+-    { id: 'db', name: 'DB重要用語（スペシャリスト）', count: 7 },
+-    { id: 'sa', name: 'SA重要用語（アーキテクト）', count: 7 },
+-    { id: 'pm', name: 'PM重要用語（プロマネ）', count: 7 },
+-    { id: 'sm', name: 'SM重要用語（サービスマネ）', count: 6 },
+-    { id: 'au', name: 'AU重要用語（監査）', count: 5 },
+-    { id: 'st', name: 'ST重要用語（ストラテジスト）', count: 5 },
++    { id: 'sc', name: 'SC重要用語（支援士）' },
++    { id: 'nw', name: 'NW重要用語（ネスペ）' },
++    { id: 'db', name: 'DB重要用語（スペシャリスト）' },
++    { id: 'sa', name: 'SA重要用語（アーキテクト）' },
++    { id: 'pm', name: 'PM重要用語（プロマネ）' },
++    { id: 'sm', name: 'SM重要用語（サービスマネ）' },
++    { id: 'au', name: 'AU重要用語（監査）' },
++    { id: 'st', name: 'ST重要用語（ストラテジスト）' },
+   ];
+ 
+   const renderDeckButtons = (deckList: Deck[]) => (
+@@ -44,7 +48,7 @@ export default function DeckSelector({ onSelect }: { onSelect: (id: string) => v
+           onClick={() => onSelect(deck.id)}
+         >
+           <span style={{fontWeight: 'bold', fontSize: '1.1rem', marginBottom: '0.4rem', color: '#f8fafc'}}>{deck.name}</span>
+-          <span style={{color: '#94a3b8', fontSize: '0.85rem'}}>{deck.count} cards</span>
++          <span style={{color: '#94a3b8', fontSize: '0.85rem'}}>{getCardCount(deck.id)} cards</span>
+         </button>
+       ))}
+     </div>
+diff --git a/src/apps/flashcard-app/FlashcardApp.tsx b/src/apps/flashcard-app/FlashcardApp.tsx
+index c5fc43b..af10956 100644
+--- a/src/apps/flashcard-app/FlashcardApp.tsx
++++ b/src/apps/flashcard-app/FlashcardApp.tsx
+@@ -1,5 +1,5 @@
+ /** @jsxImportSource preact */
+-import { useState, useEffect } from 'preact/hooks';
++import { useState, useEffect, useMemo } from 'preact/hooks';
+ import CardSession from './CardSession';
+ import DeckSelector from './DeckSelector';
+ import CategorySelector from './CategorySelector';
+@@ -26,132 +26,83 @@ interface FlashcardAppProps {
+   };
+ }
+ 
++type LearningMode = 'term-to-def' | 'def-to-term';
++
++function getDeckCards(allData: NonNullable<FlashcardAppProps['allData']>, deckId: string, mode: LearningMode): Flashcard[] {
++  switch (deckId) {
++    case 'sc': return mapTermsToCards(allData.scTerms ?? [], 'sc', mode);
++    case 'db': return mapTermsToCards(allData.dbTerms ?? [], 'db', mode);
++    case 'sa': return mapTermsToCards(allData.saTerms ?? [], 'sa', mode);
++    case 'pm': return mapTermsToCards(allData.pmTerms ?? [], 'pm', mode);
++    case 'sm': return mapTermsToCards(allData.smTerms ?? [], 'sm', mode);
++    case 'au': return mapTermsToCards(allData.auTerms ?? [], 'au', mode);
++    case 'st': return mapTermsToCards(allData.stTerms ?? [], 'st', mode);
++    case 'ap-terms': return mapMasterTermEntriesToCards(allData.apTerms ?? [], 'ap', mode);
++    case 'nw': return mapMasterTermEntriesToCards(allData.nwTerms ?? [], 'nw', mode);
++    case 'genai-ethics': return mapQuestionsToCards(allData.genai ?? [], 'common');
++    case 'ip':
++      if (allData.ipQuestions) return mapQuestionsToCards(allData.ipQuestions, 'ip');
++      return allData.ipSyllabus ? mapSyllabusToCards(allData.ipSyllabus) : [];
++    case 'ap': return allData.apSyllabus ? mapSyllabusToCards(allData.apSyllabus) : [];
++    case 'fe': return allData.feSyllabus ? mapSyllabusToCards(allData.feSyllabus) : [];
++    default: return [];
++  }
++}
++
+ export default function FlashcardApp({ allData, initialDeckId }: FlashcardAppProps) {
+   const [selectedDeckId, setSelectedDeckId] = useState<string | null>(initialDeckId || null);
+   const [selectedCategory, setSelectedCategory] = useState<string | null>(null);
+-  const [learningMode, setLearningMode] = useState<'term-to-def' | 'def-to-term'>('term-to-def');
+-  const [rawCards, setRawCards] = useState<Flashcard[]>([]);
+-  const [cards, setCards] = useState<Flashcard[]>([]);
++  const [learningMode, setLearningMode] = useState<LearningMode>('term-to-def');
++  const [session, setSession] = useState<{
++    rawCards: Flashcard[];
++    category: string | null;
++    cards: Flashcard[];
++    revision: number;
++  } | null>(null);
+ 
+   useEffect(() => {
+     if (initialDeckId) {
+       setSelectedDeckId(initialDeckId);
++      setSelectedCategory(null);
+     }
+   }, [initialDeckId]);
+ 
+-  // デッキが選択されたら生データを読み込む
+-  useEffect(() => {
+-    if (!selectedDeckId || !allData) return;
+-
+-    let newCards: Flashcard[] = [];
+-    switch (selectedDeckId) {
+-      case 'sc':
+-        if (allData.scTerms) {
+-          newCards = mapTermsToCards(allData.scTerms, 'sc', learningMode);
+-        }
+-        break;
+-      case 'db':
+-        if (allData.dbTerms) {
+-          newCards = mapTermsToCards(allData.dbTerms, 'db', learningMode);
+-        }
+-        break;
+-      case 'sa':
+-        if (allData.saTerms) {
+-          newCards = mapTermsToCards(allData.saTerms, 'sa', learningMode);
+-        }
+-        break;
+-      case 'pm':
+-        if (allData.pmTerms) {
+-          newCards = mapTermsToCards(allData.pmTerms, 'pm', learningMode);
+-        }
+-        break;
+-      case 'sm':
+-        if (allData.smTerms) {
+-          newCards = mapTermsToCards(allData.smTerms, 'sm', learningMode);
+-        }
+-        break;
+-      case 'au':
+-        if (allData.auTerms) {
+-          newCards = mapTermsToCards(allData.auTerms, 'au', learningMode);
+-        }
+-        break;
+-      case 'st':
+-        if (allData.stTerms) {
+-          newCards = mapTermsToCards(allData.stTerms, 'st', learningMode);
+-        }
+-        break;
+-      case 'ap-terms':
+-        if (allData.apTerms) {
+-          newCards = mapMasterTermEntriesToCards(allData.apTerms, 'ap', learningMode);
+-        }
+-        break;
+-      case 'nw':
+-        if (allData.nwTerms) {
+-          newCards = mapMasterTermEntriesToCards(allData.nwTerms, 'nw', learningMode);
+-        }
+-        break;
+-      case 'genai-ethics':
+-        if (allData.genai) {
+-          newCards = mapQuestionsToCards(allData.genai, 'common');
+-        }
+-        break;
+-      case 'ip':
+-        if (allData.ipQuestions) {
+-          newCards = mapQuestionsToCards(allData.ipQuestions, 'ip');
+-        } else if (allData.ipSyllabus) {
+-          newCards = mapSyllabusToCards(allData.ipSyllabus);
+-        }
+-        break;
+-      case 'ap':
+-        if (allData.apSyllabus) {
+-          newCards = mapSyllabusToCards(allData.apSyllabus);
+-        }
+-        break;
+-      case 'fe':
+-        if (allData.feSyllabus) {
+-          newCards = mapSyllabusToCards(allData.feSyllabus);
+-        }
+-        break;
+-    }
+-
+-    setRawCards(newCards);
+-    // 初期状態では全選択 or カテゴリがない場合はそのまま
+-    const hasCategories = newCards.some((c) => !!c.largeCategory);
+-    if (!hasCategories) {
+-      setCards(newCards.sort(() => Math.random() - 0.5));
+-    } else {
+-      setCards([]); // カテゴリ選択を待つ
+-    }
+-  }, [selectedDeckId, allData, learningMode]);
++  const rawCards = useMemo(
++    () => (allData && selectedDeckId ? getDeckCards(allData, selectedDeckId, learningMode) : []),
++    [allData, selectedDeckId, learningMode]
++  );
+ 
+-  // カテゴリが選択されたらフィルタリングしてセット
+   useEffect(() => {
+-    if (!selectedCategory || rawCards.length === 0) return;
+-
+-    let filtered = rawCards;
+-    if (selectedCategory !== 'ALL') {
+-      filtered = rawCards.filter((c) => c.largeCategory === selectedCategory);
+-    }
+-
+-    // 数が多い場合は100枚に制限（負荷対策・学習効率）
+-    const finalCards = filtered.sort(() => Math.random() - 0.5).slice(0, 100);
+-    setCards(finalCards);
+-  }, [selectedCategory, rawCards]);
++    if (rawCards.length === 0) return;
++    const hasCategories = rawCards.some((card) => !!card.largeCategory);
++    if (hasCategories && !selectedCategory) return;
++
++    const filtered = hasCategories && selectedCategory !== 'ALL'
++      ? rawCards.filter((card) => card.largeCategory === selectedCategory)
++      : [...rawCards];
++    filtered.sort(() => Math.random() - 0.5);
++    const cards = hasCategories ? filtered.slice(0, 100) : filtered;
++
++    setSession((previous) => ({
++      rawCards,
++      category: selectedCategory,
++      cards,
++      revision: (previous?.revision ?? 0) + 1,
++    }));
++  }, [rawCards, selectedCategory]);
+ 
+   const handleBackToMenu = () => {
+     setSelectedDeckId(null);
+     setSelectedCategory(null);
+-    setRawCards([]);
+-    setCards([]);
+   };
+ 
+   const handleBackToCategory = () => {
+     setSelectedCategory(null);
+-    setCards([]);
+   };
+ 
+   if (!selectedDeckId) {
+-    return <DeckSelector onSelect={setSelectedDeckId} />;
++    const getCardCount = (deckId: string) => (allData ? getDeckCards(allData, deckId, learningMode).length : 0);
++    return <DeckSelector onSelect={setSelectedDeckId} getCardCount={getCardCount} />;
+   }
+ 
+   const categories = Array.from(new Set(rawCards.map((c) => c.largeCategory).filter(Boolean))) as string[];
+@@ -237,7 +188,9 @@ export default function FlashcardApp({ allData, initialDeckId }: FlashcardAppPro
+           </div>
+         )}
+       </div>
+-      <CardSession initialCards={cards} deckId={selectedDeckId} />
++      {session && session.rawCards === rawCards && session.category === selectedCategory && session.cards.length > 0 && (
++        <CardSession key={session.revision} initialCards={session.cards} deckId={selectedDeckId} />
++      )}
+     </div>
+   );
+ }
+diff --git a/src/apps/g-kentei-mock-exam/QuizApp.tsx b/src/apps/g-kentei-mock-exam/QuizApp.tsx
+index b397426..13185b1 100644
+--- a/src/apps/g-kentei-mock-exam/QuizApp.tsx
++++ b/src/apps/g-kentei-mock-exam/QuizApp.tsx
+@@ -58,17 +58,22 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
+   const containerRef = useRef<HTMLDivElement>(null);
+   const timerRef = useRef<number | undefined>(undefined);
+   const examSetRef = useRef<Question[]>([]);
++  const answersRef = useRef<Record<string, string>>({});
++  const finishedRef = useRef(false);
+   const startedAtRef = useRef<number>(0);
+ 
+   const scrollToTop = () => containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+ 
+   const finishExam = useCallback(() => {
++    if (finishedRef.current) return;
++    finishedRef.current = true;
+     if (typeof window !== 'undefined') window.clearInterval(timerRef.current);
+     const set = examSetRef.current;
++    const submittedAnswers = answersRef.current;
+     const fieldStats: Record<string, { answered: number; correct: number }> = {};
+     let score = 0;
+     for (const q of set) {
+-      const userAnswer = answers[q.id];
++      const userAnswer = submittedAnswers[q.id];
+       const isCorrect = userAnswer === q.correctLabel;
+       if (isCorrect) score += 1;
+       if (!fieldStats[q.field]) fieldStats[q.field] = { answered: 0, correct: 0 };
+@@ -88,31 +93,28 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
+     setMode('result');
+     scrollToTop();
+     // eslint-disable-next-line react-hooks/exhaustive-deps
+-  }, [answers, examId]);
++  }, [examId]);
+ 
+   useEffect(() => {
+     if (mode !== 'exam') return;
+     if (typeof window === 'undefined') return;
++    let secondsLeft = timeLimitSec;
+     timerRef.current = window.setInterval(() => {
+-      setRemainingSec((prev) => {
+-        if (prev <= 1) {
+-          window.clearInterval(timerRef.current);
+-          finishExam();
+-          return 0;
+-        }
+-        return prev - 1;
+-      });
++      secondsLeft = Math.max(0, secondsLeft - 1);
++      setRemainingSec(secondsLeft);
++      if (secondsLeft === 0) finishExam();
+     }, 1000);
+     return () => {
+       if (typeof window !== 'undefined') window.clearInterval(timerRef.current);
+     };
+-    // eslint-disable-next-line react-hooks/exhaustive-deps
+-  }, [mode]);
++  }, [mode, timeLimitSec, finishExam]);
+ 
+   const startExam = useCallback(() => {
+     examSetRef.current = shuffle(questions);
+     startedAtRef.current = Date.now();
+-    setAnswers({});
++    finishedRef.current = false;
++    answersRef.current = {};
++    setAnswers(answersRef.current);
+     setCurrentIndex(0);
+     setRemainingSec(timeLimitSec);
+     setMode('exam');
+@@ -120,7 +122,9 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
+   }, [questions, timeLimitSec]);
+ 
+   const selectAnswer = useCallback((questionId: string, label: string) => {
+-    setAnswers((prev) => ({ ...prev, [questionId]: label }));
++    if (finishedRef.current) return;
++    answersRef.current = { ...answersRef.current, [questionId]: label };
++    setAnswers(answersRef.current);
+   }, []);
+ 
+   const goTo = useCallback(
+diff --git a/src/apps/pm-essay-gacha/EssayGachaApp.tsx b/src/apps/pm-essay-gacha/EssayGachaApp.tsx
+index e7403ac..e9d119e 100644
+--- a/src/apps/pm-essay-gacha/EssayGachaApp.tsx
++++ b/src/apps/pm-essay-gacha/EssayGachaApp.tsx
+@@ -90,7 +90,7 @@ const EssayGachaApp: FunctionComponent = () => {
+     setIsEvaluating(true);
+     try {
+       const genAI = new GoogleGenerativeAI(apiKey);
+-      const model = genAI.getGenerativeModel({ model: 'gemini-2.0-flash' });
++      const model = genAI.getGenerativeModel({ model: 'gemini-3.6-flash' });
+ 
+       const prompt = `
+ あなたは情報処理技術者試験（プロジェクトマネージャ、ITストラテジスト）の採点官です。
+diff --git a/src/data/quiz/fe/technology.json b/src/data/quiz/fe/technology.json
+index ec6a5f0..5e0e329 100644
+--- a/src/data/quiz/fe/technology.json
++++ b/src/data/quiz/fe/technology.json
+@@ -873,7 +873,7 @@
+     ],
+     "answer": "エ",
+     "explanation": "HDLCにおけるフレーム同期に関する問題です。\n\n*   **ア：正しい** フラグ同期方式は、01111110という特定のビットパターンをフラグとして使用し、フレームの開始と終了を示します。\n*   **イ：正しい** ビットスタッフィングは、データ中にフラグと同じビットパターンが出現するのを防ぐために、送信側で連続する5つの1の後に0を挿入し、受信側で削除します。\n*   **ウ：正しい** フレーム同期が確立した後、伝送エラーを検出するために、CRCなどの誤り検出符号が付加されます。\n*   **エ：誤り** 文字挿入方式（バイトスタッフィング）では、フラグと同一のバイトパターンが出現するたびに、エスケープバイトを**挿入**します。受信側はそのエスケープバイトを検出し、続くバイトがフラグデータの一部であることを認識し、エスケープバイトを削除します。削除ではなく挿入が正しいです。",
+-    "id": "fe-1771470344034",
++    "id": "fe-1771470344035",
+     "keyword": "フレーム同期",
+     "category": "テクノロジ系",
+     "field": "technology",
+@@ -891,7 +891,7 @@
+     ],
+     "answer": "イ",
+     "explanation": "メディアクエリはCSSの機能であり、画面サイズやデバイスの種類などの条件に応じて、異なるスタイルシートを適用することができます。これにより、様々なデバイスで最適な表示を実現するレスポンシブデザインが可能になります。\n\nア: サーバサイドでデバイスを判別する方法もありますが、メディアクエリはクライアントサイドの技術です。\nウ: JavaScriptで解像度を検出する方法もありますが、メディアクエリはCSSで実現します。\nエ: Webブラウザのプラグインではありません。",
+-    "id": "fe-1771470350041",
++    "id": "fe-1771470350042",
+     "keyword": "メディアクエリ",
+     "category": "テクノロジ系",
+     "field": "technology",
+@@ -1043,4 +1043,4 @@
+     "middleCategory": "データベース",
+     "syllabusRef": "21"
+   }
+-]
+\ No newline at end of file
++]
+diff --git a/src/data/quiz/sg/management.json b/src/data/quiz/sg/management.json
+index 5f4c146..c0f7496 100644
+--- a/src/data/quiz/sg/management.json
++++ b/src/data/quiz/sg/management.json
+@@ -1,5 +1,6 @@
+ [
+   {
++    "id": "sg-1771409573185",
+     "question": "システム監査の主な目的として、最も適切なものはどれか。",
+     "options": [
+       "ア: 情報システムの信頼性、安全性、効率性を客観的に評価し、改善を促すこと。",
+@@ -430,4 +431,4 @@
+     "middleCategory": "システム開発技術",
+     "syllabusRef": "8"
+   }
+-]
+\ No newline at end of file
++]
