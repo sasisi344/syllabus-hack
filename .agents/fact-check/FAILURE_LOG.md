@@ -77,3 +77,9 @@
 - **Failure**: そのとき T-23b の Codex が `src/data/quiz/genai-passport/genai-knowledge.json` に書き込み中だった。stash でファイルが HEAD の旧236問へ戻り、Codex はその上に16問を足した。さらに CC が `git checkout --` で戻したとき、退避先（scratchpad）のフォルダがなくてコピーに失敗しており、その16問を失った
 - **Correction**: stash の中身（177問＋Codex が先に足した12問）を戻し、Codex の同じスレッドを `--resume-last` で再開して16問を足し直させた。Codex は外部変更を検出して自分で止まっていた
 - **Lesson**: Codex のジョブが動いている間は、同じリポジトリで stash・checkout・rebase などの作業ツリーを書き換える git 操作をしない（`codex-companion.mjs status` で running がないことを確かめてから）。どうしても push が要るときは、`git worktree` で別の作業ツリーを作ってそこで行う。ファイルを捨てる前のバックアップは、コピーが成功したことを確かめてから次へ進む
+
+### [2026-12-12] 公開する push の最後のコミットに `[skip ci]` を付け、deploy が走らなかった
+- **Context**: 記事とアプリの修正（`src/**`）のコミットの後に、タスク記録のコミット（`[skip ci]` 付き）を積んで、まとめて main に push した
+- **Failure**: GitHub Actions は、push の先頭（最後）のコミットのメッセージに `[skip ci]` があると、その push 全体のワークフローを飛ばす。`src/**` の変更が入っていても deploy が走らなかった
+- **Correction**: `gh workflow run deploy-*.yml --ref main`（workflow_dispatch）で手動実行し、本番の反映を確かめた
+- **Lesson**: 公開する push では、最後のコミットに `[skip ci]` を付けない（記録のコミットを先に積み、サイトの変更のコミットを最後にする。または記録を別の push にする）。push の後は `gh run list --limit 1` で deploy が始まったかを確かめる
