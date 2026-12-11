@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: '電験三種の難易度は？合格率13%前後と、科目合格で分けて取る計画'
 excerpt: '電験三種を取るか考えている人へ。理論・電力・機械・法規の4科目すべての合格が必要で、受験者に対する合格者の割合は直近で13%前後です。合格した科目は最大で連続5回まで免除されるので、年2回の試験で科目を分けて取る計画が立てられます。'
-image: '~/data/post/method/common-cover.png'
+image: '~/data/post/method/denken3-nanido/cover.jpg'
 category: 'method'
 tags: ['電験三種', '合格率', '学習計画']
 draft: false

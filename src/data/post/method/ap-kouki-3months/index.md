@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: '応用情報は3ヶ月で間に合う？最後の後期試験まで逆算して決める'
 excerpt: '今の形の応用情報は、2026年度の後期試験（2027年2〜3月）が最後の回になる予定です。12月中旬から始めると、科目Aまで約7.5週、科目Bまで約11週。1日に使える時間と最初の1週間の点数から、間に合うかを判断する手順をまとめます。'
-image: '~/data/post/method/common-cover.png'
+image: '~/data/post/method/ap-kouki-3months/cover.jpg'
 category: 'method'
 tags: ['応用情報技術者', '学習計画', 'CBT', '捨て問']
 draft: false

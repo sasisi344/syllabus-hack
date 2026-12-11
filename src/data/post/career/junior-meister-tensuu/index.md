@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: 'ジュニアマイスターの点数は？主な資格の点数とシルバー・ゴールドまでの組み合わせ'
 excerpt: 'ジュニアマイスターは、工業高校で在学中に取った資格・検定を点数にし、20点以上でブロンズ、30点以上でシルバー、45点以上でゴールドの称号を贈る制度です。電気工事士・危険物・計算技術検定など主な資格の点数と、足すときの注意をまとめます。'
-image: '~/data/post/career/common-cover.png'
+image: '~/data/post/career/junior-meister-tensuu/cover.jpg'
 category: 'career'
 tags: ['工業高校', 'ジュニアマイスター', '第二種電気工事士', '危険物取扱者']
 draft: false

@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: '工業高校で取っておくべき資格は？就職先の仕事に要る資格から選ぶ'
 excerpt: '就職を考え始めた工業高校の2〜3年生へ。先に取っておく価値が高いのは、その仕事を資格なしではできないものです。電気工事の第二種電気工事士、ガソリン・灯油を扱う危険物取扱者など、業種ごとの資格と、卒業後に取る資格の区別をまとめます。'
-image: '~/data/post/career/common-cover.png'
+image: '~/data/post/career/kougyou-koukou-shushoku-shikaku/cover.jpg'
 category: 'career'
 tags: ['工業高校', '高卒就職', '第二種電気工事士', '危険物取扱者']
 draft: false

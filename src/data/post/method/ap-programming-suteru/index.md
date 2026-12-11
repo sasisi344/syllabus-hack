@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: '応用情報のプログラミングは捨てていい？科目Bで選ばない判断とアルゴリズムの扱い'
 excerpt: 'プログラミングが苦手で、応用情報の科目Bで選ぶべきか迷っている人へ。科目Bのプログラミングは10分野から4問を選ぶうちの1つなので、選ばないことができます。一方で、科目Aのアルゴリズムは捨てずに短い問題から取ります。'
-image: '~/data/post/method/common-cover.png'
+image: '~/data/post/method/ap-programming-suteru/cover.jpg'
 category: 'method'
 tags: ['応用情報技術者', '科目B', 'アルゴリズム', '捨て問']
 draft: false

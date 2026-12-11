@@ -3,7 +3,7 @@ publishDate: 2026-12-12T00:00:00Z
 lastmod: 2026-12-12
 title: '応用情報の基礎理論は捨てていい？計算と用語を分けて後回しを決める'
 excerpt: '応用情報の科目Aで、2進数や確率・待ち行列の計算に止まっている人へ。基礎理論には計算だけでなく、AI・機械学習などの用語の問題も入っています。分野ごと捨てずに、後回しにしてよい計算だけを見分ける手順を整理します。'
-image: '~/data/post/method/common-cover.png'
+image: '~/data/post/method/ap-kiso-riron-suteru/cover.jpg'
 category: 'method'
 tags: ['応用情報技術者', '科目A', '捨て問', '学習法']
 draft: false
