@@ -38,7 +38,8 @@ Evidence (GSC w42): clicks come from articles whose title and first section answ
    <!-- TAKEAWAY: 読み終えたときに理解・説明できるようになる知識を1〜3個（例: 選任義務の仕組み、高圧ガス保安法での位置づけ） -->
    ```
    If ANSWER cannot be written in one sentence, the KW is too broad — narrow it (add 属性・状況・期間・ツール名). TAKEAWAY is what makes this a Syllabus Hack article rather than a Q&A page: the reader should leave with syllabus knowledge, not only a yes/no.
-4. **1 article = 1 primary KW.** Run `node .workspace/scripts/index-articles.js` and Grep the index for the KW's core words. If an existing article already targets the same intent, rewrite/extend that article instead of creating a new one (avoid cannibalization).
+4. **Exams not yet held (2026-12-12 user decision)**: for the FY2027 new IPA exams (PD・DM and other post-reorganization categories) no exam has been held yet, so never write whether they are 必要／不要／意味ない or how difficult they are — not in the KW, title, ANSWER or body. Write only published facts (日程・CBTの手続き・シラバス案の変更点) and how to study along the syllabus. 必要・不要・難易度 questions are for exams already held (応用情報・基本情報・ITパスポート, etc.).
+5. **1 article = 1 primary KW.** Run `node .workspace/scripts/index-articles.js` and Grep the index for the KW's core words. If an existing article already targets the same intent, rewrite/extend that article instead of creating a new one (avoid cannibalization).
 
 ## 0-2. Title rules
 

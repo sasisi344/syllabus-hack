@@ -1,10 +1,12 @@
 # Syllabus Hack Article Index
 
-Generated on: 2026/12/5 15:04:53
+Generated on: 2026/12/12 1:14:33
 
 | Publish Date | Category | Title | Tags | Path |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-05 | career | リスキリングの必要なスキルが示されないとき｜何を学ぶか決める3つの質問 | リスキリング, 社会人, 学習計画, ITパスポート, シラバス | `src/data/post/career/skill-goal-questions/index.md` |
 | 2026-12-05 | method | 生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける | 生成AI, 生成AIパスポート, シャドーAI, 個人情報, 業務効率化 | `src/data/post/method/genai-input-check-practice/index.md` |
+| 2026-12-05 | method | 資格試験に不合格だったら何を見直す？誤答を3つに分け、7日後に別の問題で確かめる | ITパスポート, 不合格, 誤答分析, 再受験, 学習計画 | `src/data/post/method/shikaku-fugoukaku-minaoshi/index.md` |
 | 2026-11-28 | career | Google Prompting Essentialsは履歴書に書ける？修了証と成果物の見せ方 | 生成AI, プロンプト, 就活, ポートフォリオ | `src/data/post/career/google-prompting-essentials-resume/index.md` |
 | 2026-11-28 | method | 資格勉強の目的と目標はどう違う？今週の行動まで決める方法 | ITパスポート, 学習法, 目標設定, 生成AI | `src/data/post/method/qualification-study-purpose-goal/index.md` |
 | 2026-11-27 | career | 会社の資格取得支援はどう聞く？費用・学習時間・実務の相談文 | リスキリング, 資格取得, 社会人 | `src/data/post/career/company-certification-support/index.md` |
