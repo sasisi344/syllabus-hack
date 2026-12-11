@@ -119,7 +119,7 @@ KW の調査の前に、必ず `.agents/kw_pattern_research.md` と `.workspace/
 - 問題点・気づき・hq からの修正依頼: `.task-management/inbox.md`（作業の開始時に未処置を処理する）
 - 実行記録: `.task-management/records/index.md`（起票前・解析前に Grep する）
 - 計画書・調査・データは `.workspace/` に置き、タスクからリンクする
-- 書き手（CC のサブエージェントまたは Codex）への指示書は `.workspace/codex/orders/`、報告書は `.workspace/codex/reports/`（組織は `C:\Users\sasis\344blog\hq\.workspace\task\org\README.md`）
+- 記事の書き手は CC がその都度選ぶ（CC 本体／サブエージェント／Codex。2026-12-12 ユーザー決定）。ほかのエージェントに渡すときの指示書は `.workspace/codex/orders/`、報告書は `.workspace/codex/reports/`（組織は `C:\Users\sasis\344blog\hq\.workspace\task\org\README.md`）
 - 11月の計画（2026-10-31〜）: 全面リライト `.workspace/projects/rewrite-2026-11/`、20時間コースの追加 `.workspace/projects/course-expansion-2026-11/`
 
 ---
