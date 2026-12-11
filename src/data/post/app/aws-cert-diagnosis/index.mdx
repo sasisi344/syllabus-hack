@@ -1,9 +1,9 @@
 ---
 publishDate: 2026-07-11T00:00:00Z
-lastmod: 2026-11-02
-title: 'AWS資格診断｜CLF・SAA・ANSの結果をどう判断する？'
+lastmod: 2026-12-12
+title: 'AWS資格診断｜CLFとSAAのどちらから受けるかを3問で絞る'
 image: ~/assets/images/post/common/app.png
-excerpt: 'AWS資格診断の3問で分かることと、結果だけでは決められないことを整理。CLF・SAA・ANSの分岐条件を公開し、公式の対象者と照らして次の学習を選べます。'
+excerpt: 'AWS資格診断の3問で分かることと、結果だけでは決められないことを整理。CLFとSAAの分岐条件を公開し、公式の対象者と照らして次の学習を選べます。ANSは2026年12月31日で受験が終わります。'
 category: app
 draft: false
 toc: true
@@ -11,10 +11,10 @@ appId: 'aws-cert-diagnosis'
 knowledge:
   examId: aws
   type: app
-persona: 'AWS資格に興味はあるが、CLF・SAA・ANSなど種類が多すぎてどれから受けるべきか分からない人'
+persona: 'AWS資格に興味はあるが、CLFとSAAのどちらから受けるべきか分からない人'
 tags: ['AWS認定', '資格診断', 'クラウド', '資格選び']
 metadata:
-  description: 'AWS資格診断でCLF・SAA・ANSのどれが出たら、次に何を確かめればよいのか。職種・経験・目的の3問による分岐条件を公開し、公式が示す対象者との照合方法を説明します。診断は知識テストではなく学習の入口を絞る補助です。未経験者が専門資格を急がないための判断表も載せています。'
+  description: 'AWS資格診断でCLFとSAAのどちらが出たら、次に何を確かめればよいのか。職種・経験・目的の3問による分岐条件を公開し、公式が示す対象者との照合方法を説明します。診断は知識テストではなく学習の入口を絞る補助です。ANS（Advanced Networking）は2026年12月31日で受験が終わるため、候補から外しました。'
 ---
 
 import DiagnosisApp from '~/apps/aws-cert-diagnosis/DiagnosisApp';
@@ -42,33 +42,30 @@ AWS資格を調べても、CLFから始めるか、SAAへ進むかで迷うこ�
 |---|---|---|
 | 経験で「クラウド未経験」を選ぶ | CLF | クラウドの利点・責任分担・料金の基礎から確認する |
 | 営業・企画・非エンジニア職で、目的が転職以外 | CLF | AWSの共通知識を身につけたいか、設計まで担いたいか整理する |
-| インフラ職またはマネージャー・PMで、AWSを多少触り、目的が社内評価・昇進 | ANS | 専門分野の候補として読み、SAA相当の設計知識とネットワーク経験を先に確認する |
 | 上のどれにも当てはまらない | SAA | 公式の出題範囲を読み、サービスを組み合わせる設計の基礎を確認する |
 
-たとえば「インフラ職・オンプレミス経験あり・転職」ならSAAです。「インフラ職・AWSを多少触った・社内評価」ならANSに変わります。
+たとえば「インフラ職・オンプレミス経験あり・転職」も「インフラ職・AWSを多少触った・社内評価」も、SAAになります。
 
 これは当サイトの簡易ルールであり、AWS公式の推奨判定や、企業の採用評価ではありません。次に、候補ごとに読み足す条件を確認しましょう。
 
-## CLF・SAA・ANSの結果を公式の対象者と照合する
+## CLF・SAAの結果を公式の対象者と照合する
 
 CLF（Cloud Practitioner）は、AWSクラウドの基礎知識を確認する認定です。技術職以外の人も対象に含まれます。[AWS公式のCLF紹介](https://aws.amazon.com/certification/certified-cloud-practitioner/)
 
 SAA（Solutions Architect – Associate）は、コストや性能を考慮したソリューション設計を扱います。AWS経験や十分なオンプレミスIT経験がある人の入口にも位置づけられています。[AWS公式のSAA紹介](https://aws.amazon.com/certification/certified-solutions-architect-associate/)
 
-ANS（Advanced Networking – Specialty）の理想的な対象者は、ネットワーク経験5年以上、うちクラウド・ハイブリッドネットワーク経験2年以上とされています。これは推奨経験であり、この診断でANSが出ることとは別です（2026年11月2日確認）。[AWS公式のANS紹介](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
-
-<strong>ANSという結果は、そのまま受験できる実力の証明にはなりません。</strong>「AWSを多少触った」という回答だけでは、複雑なネットワークを設計・運用した経験の深さを測れないためです。
+以前はインフラ職の一部にANS（Advanced Networking – Specialty）も表示していました。AWSは、ANSの最終受験日を2026年12月31日としていて、終了後は新しくANSの認定を出しません。これから学び始める人の候補にはならないため、2026年12月12日に診断の結果から外しました（同日確認）。[AWS公式のANS紹介](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
 
 診断画面の「最も評価される」などの表現も、職場や求人を問わず成り立つ市場評価としては扱わず、必要な知識と業務の対応で判断してください。
 
 ## 結果を学習の一歩に変える
 
-結果の資格名を控え、公式の対象者・出題範囲のうち説明できない項目を一つ選んでください。CLFなら責任共有モデル、SAAなら可用性を考えた構成、ANSならハイブリッド接続などです。
+結果の資格名を控え、公式の対象者・出題範囲のうち説明できない項目を一つ選んでください。CLFなら責任共有モデル、SAAなら可用性を考えた構成などです。
 
 設計の仕事内容がまだ決まっていない場合は、資格の上位・下位だけで受験順を決めず、[AWS・CCNA・LPICの取る順番](/method/aws-hub/)で目指す役割を整理できます。
 
 ## まとめ
 
-AWS資格診断は、3問の回答で学習候補を絞る補助です。CLF・SAA・ANSが出る条件を理解したうえで、公式の対象者と自分の経験の差を確認してください。
+AWS資格診断は、3問の回答で学習候補を絞る補助です。CLFとSAAが出る条件を理解したうえで、公式の対象者と自分の経験の差を確認してください。
 
 まずは結果に出た資格の公式ページを開き、未習得の分野を一つ見つけるところから始められます。

@@ -9,7 +9,7 @@ export interface DiagnosisAnswers {
 }
 
 export interface CertRecommendation {
-  certId: 'clf' | 'saa' | 'ans';
+  certId: 'clf' | 'saa';
   certName: string;
   reason: string;
   articleSlug: string;

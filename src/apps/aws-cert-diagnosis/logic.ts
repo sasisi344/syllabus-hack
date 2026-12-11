@@ -18,15 +18,6 @@ const SAA: CertRecommendation = {
   articleTitle: 'AWS攻略：多すぎるサービスで迷子？AIに逆算ロードマップを作らせる',
 };
 
-const ANS: CertRecommendation = {
-  certId: 'ans',
-  certName: 'AWS Certified Advanced Networking - Specialty（ANS）',
-  reason:
-    'インフラ・ネットワーク領域で専門性を確立したい、すでにAWS運用経験がある人には、より高度な専門資格（Specialty系、まずはSAA取得後の次のステップとして）が武器になる。まずはSAAで土台を固めてから逆算ロードマップを立てるのが近道。',
-  articleSlug: '/method/aws-hub/',
-  articleTitle: 'AWS・CCNAクラスター完全ガイド',
-};
-
 /**
  * 3つの質問への回答から、おすすめのAWS資格を1つ判定する。
  * ルールベースの簡易診断（機械学習等は使わない、明示的な条件分岐）。
@@ -44,11 +35,7 @@ export function diagnose(answers: DiagnosisAnswers): CertRecommendation {
     return CLF;
   }
 
-  // インフラ経験者かつ転職・専門性証明が目的ならANS方向（SAAを経由する前提の紹介）
-  if ((role === 'infra' || role === 'manager') && experience === 'aws-some' && goal === 'inhouse-promotion') {
-    return ANS;
-  }
-
-  // それ以外（オンプレ経験者・AWS初級者・開発者・転職目的等）は基本SAAを推奨
+  // それ以外（オンプレ経験者・AWS経験者・開発者・転職目的等）はSAAを推奨。
+  // ANS（Advanced Networking - Specialty）は 2026-12-31 で受験終了のため候補から外した（2026-12-12）
   return SAA;
 }

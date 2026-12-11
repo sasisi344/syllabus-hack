@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-05-31T00:00:00Z
-lastmod: 2026-11-20
+lastmod: 2026-12-12
 title: 'CCNAとAWS SAAどっちが先？ネットワーク未経験ならCCNAが先'
 excerpt: 'CCNAとAWS SAAのどっちが先かは、IPアドレスと通信経路を説明できるかで決まります。ネットワーク未経験ならCCNAが先になる理由を、VPC設計への知識の継承関係から解説し、AWS SAAを先にするケースも示します。'
 image: '~/data/post/trend/ccna-vs-aws-saa/cover.jpg'
@@ -232,7 +232,7 @@ AWS SAA側の勉強法は、[AWS SAA初心者の現実](/method/aws-saa-beginner
 
 CCNAとAWS SAAの両方を取得すると、オンプレミスとクラウドの両方を理解した「ハイブリッドインフラエンジニア」としての市場価値が生まれます。近年は完全なクラウドネイティブ環境だけでなく、オンプレミスとクラウドを併用するハイブリッド構成の企業も多く、応募先の構成と担当業務を確認し、両方の知識が必要かを判断します。資格数から採用や収入は保証できません。
 
-さらに上位資格を目指す場合、CCNA取得者はCCNP（より高度なネットワーク資格）へ、AWS SAA取得者はAWS SAP（ソリューションアーキテクト プロフェッショナル）やAWS Advanced Networking（クラウドネットワークの専門資格）へとつながる道があります。CCNAとAWS SAAの両方を土台にしておくと、将来的にAWS Advanced Networkingのような「ネットワークとクラウドの両方の知識」を要求される上位資格にも無理なく進めます。
+さらに上位資格を目指す場合、CCNA取得者はCCNP（より高度なネットワーク資格）へ、AWS SAA取得者はAWS SAP（ソリューションアーキテクト プロフェッショナル）へとつながる道があります。なお、クラウドネットワークの専門資格だったAWS Advanced Networking - Specialtyは、2026年12月31日で受験が終わります。[AWS公式](https://aws.amazon.com/certification/certified-advanced-networking-specialty/)
 
 ## よくある質問
 
