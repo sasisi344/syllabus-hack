@@ -34,6 +34,7 @@
 | `shobo-setsubi` | 消防設備士（乙6・乙4中心） | [shobo-setsubi-kw-db.md](./shobo-setsubi-kw-db.md) | `method/shobo-setsubi-hub` | Hub公開済み・スポーク未着手（2026-07-12） |
 | `nw` | ネットワークスペシャリスト | [nw-kw-db.md](./nw-kw-db.md) | 親ハブ `method/advanced-ipa-hub`（NW単独Hubなし） | エース記事 nw-mermaid-hack＋スポーク nw-kakomon-ai-hack 公開済み（2026-07-12新設） |
 | `fintech-it`（予定） | 金融IT検定 | [fintech-it-kw-db.md](./fintech-it-kw-db.md) | **未作成**（段階戦略: trend記事→反応見てクラスター化） | KW-DB＋リサーチ完了（2026-07-12。materials: `data-set/fintech-it-research.md`） |
+| `kinzai-genai-basic` | 金融生成AIベーシック（きんざい） | [kinzai-genai-basic-kw-db.md](./kinzai-genai-basic-kw-db.md) | 未作成（入口 `method/kinzai-genai-basic-mondaishu` 公開済み。親＋子2本を予定） | KW-DB＋競合実査（2026-12-15、hq:H-87） |
 | `dm` | データマネジメント試験（2027年新設・仮称） | [dm-kw-db.md](./dm-kw-db.md) | `course/dm/`（20時間コース、Hub記事は独立trendなし） | コース公開済み・週次流入が低迷したためKWリサーチ実施（2026-09-27）。PassDojo等の新興専門サイトが先行しクラスター構築済みと判明、サンプル問題記事が最優先候補 |
 | `common`（IPA 2027 横断） | IPA 2027年度 新試験制度（区分をまたぐ「新試験」「シラバス案」「サンプル問題」） | [ipa-2027-kw-db.md](./ipa-2027-kw-db.md) | 新規 `method/ipa-2027-new-exam-hub`（T-64、PD-D コースの後に公開） | 2026-11-14 実査。主KW「IPA 新試験 2027 対策」は中（ニュース・TAC）、「新シラバス 対策 教材」は低。区分ごとの教材の一覧は競合にない |
 | `genai-pass` | 生成AIパスポート（GUGA。2026-10-26新設） | [genai-pass-kw-db.md](./genai-pass-kw-db.md) | `trend/what-is-genai-passport-exam`（独立Hubなし。コース `course/genai-pass/` は予定（未着手）） | 新シラバス変更点・更新テストの2記事（2026-10-26）。他のKWは未実査 |
@@ -56,6 +57,7 @@
 | TOEIC、英語資格、リスニング、リーディング | `toeic`（未登録） | AI音声活用に差別化 |
 | 消防設備士、乙6、乙4、消火器、鑑別、ビルメン | `shobo-setsubi` | 実技（鑑別・記述式）×AI添削に差別化 |
 | 金融IT検定、勘定系、全銀ネット、フィンテック資格 | `fintech-it`（未登録） | 過去問ゼロ→シラバス用語×AI対話学習に差別化 |
+| 金融生成AIベーシック、金融生成AIパスポート、生成AI 金融 資格 | `kinzai-genai-basic` | 生成AIパスポートとの取り違えが多い→違いを明記。出題はリスク・法令が中心 |
 
 ---
 
