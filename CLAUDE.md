@@ -67,6 +67,7 @@
 | 資格 Hub 記事 | `.agents/cert_hub_template.md` |
 | KW の調査 | `.agents/kw_pattern_research.md`（下の「KWリサーチルール」） |
 | ドラフト → 本番移行 | `.agents/workflows/post-complete.md` |
+| 資格テキストの広告カード | `.agents/affiliate_card.md` |
 | 画像 | `.agents/image_rules.md`、`.workspace/codex/image-style.md` |
 | クイズ・アプリ | `.agents/quiz_app_rules.md`・`.agents/quiz_data_rules.md` |
 | サイトの改修（表示・CSS） | `.agents/workflows/README.md` C、`.agents/dark_mode_css.md`、`.agents/content_structure.md` |

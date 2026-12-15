@@ -1,0 +1,174 @@
+---
+// 資格テキストの「本の帯」カード。本のデータとトラッキングIDは src/data/books.ts。
+// 「PR」と Amazon アソシエイトの開示文は必ず出す（ステマ規制・アソシエイトの規約）。
+import { AMAZON_TRACKING_ID, books, type Book, type BookId } from '~/data/books';
+
+interface Props {
+  id: BookId;
+}
+
+const { id } = Astro.props;
+const book: Book = books[id];
+const show = AMAZON_TRACKING_ID !== '' || import.meta.env.DEV;
+const href = `https://www.amazon.co.jp/dp/${book.asin}/${AMAZON_TRACKING_ID ? `?tag=${AMAZON_TRACKING_ID}` : ''}`;
+---
+
+{
+  show && (
+    <aside class="book-obi not-prose" aria-label="広告">
+      <p class="book-obi-copy">
+        {book.obi.map((line) => (
+          <span>{line}</span>
+        ))}
+      </p>
+      <div class="book-obi-body">
+        <span class="book-obi-pr">PR</span>
+        <p class="book-obi-facts">
+          {book.facts.map((line) => (
+            <span>
+              {line.map((fact) => (
+                <>
+                  <b>{fact.value}</b>
+                  {fact.unit}
+                </>
+              ))}
+            </span>
+          ))}
+        </p>
+        <p class="book-obi-book">
+          <strong>{book.title}</strong>
+          <span>
+            {book.publisher}／定価{book.listPrice.toLocaleString('ja-JP')}円（税込、{book.checkedAt}に確認）
+          </span>
+        </p>
+        <div>
+          <a
+            class="book-obi-button"
+            href={href}
+            target="_blank"
+            rel="nofollow sponsored noopener"
+            data-book-obi={id}
+          >
+            {book.button}
+          </a>
+          <p class="book-obi-note">
+            Amazonのアソシエイトとして、シラバスハックは適格販売により収入を得ています。
+          </p>
+        </div>
+      </div>
+    </aside>
+  )
+}
+
+<script>
+  import { trackEvent } from '~/utils/ga';
+
+  document.addEventListener('click', (event) => {
+    const link = (event.target as Element | null)?.closest<HTMLElement>('[data-book-obi]');
+    if (link) trackEvent('book_card_click', { book_id: link.dataset.bookObi, page_path: location.pathname });
+  });
+</script>
+
+<style>
+  .book-obi {
+    display: grid;
+    grid-template-columns: auto minmax(0, 1fr);
+    margin: 2rem 0;
+    background: #28723e;
+    color: #fff;
+    font-size: 16px;
+    line-height: 1.7;
+    box-shadow: 0 14px 22px -18px #102c3b;
+  }
+  .book-obi p {
+    margin: 0;
+  }
+  .book-obi-copy {
+    writing-mode: vertical-rl;
+    padding: 26px 20px;
+    background: linear-gradient(90deg, #eee7d8, #fffdf7 25%, #faf7ef 91%, #ddd5c5);
+    color: #192c3c;
+    font: 600 clamp(26px, 4.6vw, 38px) / 1.4 var(--sh-font-editorial);
+    letter-spacing: 0.02em;
+    white-space: nowrap;
+  }
+  .book-obi-copy span,
+  .book-obi-facts > span,
+  .book-obi-book strong,
+  .book-obi-book span {
+    display: block;
+  }
+  .book-obi-body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    min-width: 0;
+    padding: 22px;
+  }
+  .book-obi-pr {
+    align-self: flex-start;
+    padding: 4px 8px;
+    border: 1px solid currentColor;
+    font-size: 13px;
+    line-height: 1;
+  }
+  .book-obi-facts {
+    font: 600 clamp(17px, 2.4vw, 21px) / 1.6 var(--sh-font-editorial);
+  }
+  .book-obi-facts b {
+    font-size: 1.9em;
+    line-height: 1.2;
+  }
+  /* 記事本文の strong・a の色の指定より優先する */
+  .book-obi .book-obi-book strong {
+    color: #fff !important;
+  }
+  .book-obi-book span {
+    font-size: 14px;
+  }
+  .book-obi-button {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 48px;
+    padding: 8px 14px;
+    background: #fffdf7;
+    color: #1c5930 !important;
+    font-weight: 700;
+    text-align: center;
+    text-decoration: none !important;
+  }
+  .book-obi-button:hover {
+    background: #e3f0e4;
+  }
+  .book-obi-button:focus-visible {
+    outline: 3px solid #fff;
+    outline-offset: 3px;
+  }
+  .book-obi .book-obi-note {
+    margin-top: 10px;
+    font-size: 13px;
+    line-height: 1.6;
+  }
+  :global(html.dark) .book-obi {
+    background: #1c5930;
+  }
+  :global(html.dark) .book-obi-copy {
+    background: #e9e5d8;
+  }
+  @media (max-width: 480px) {
+    .book-obi-copy {
+      padding: 20px 10px;
+      font-size: 25px;
+    }
+    .book-obi-body {
+      padding: 16px 14px;
+    }
+    .book-obi-button {
+      padding: 8px 4px;
+      font-size: 15px;
+      letter-spacing: 0;
+    }
+  }
+</style>
