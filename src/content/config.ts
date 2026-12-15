@@ -109,6 +109,7 @@ const postCollection = defineCollection({
               'fp',
               'aws',
               'fintech-it',
+              'kinzai-genai-basic',
               'toeic',
             ])
             .optional(),
@@ -179,6 +180,7 @@ const courseCollection = defineCollection({
       'fp',
       'aws',
       'fintech-it',
+      'kinzai-genai-basic',
       'toeic',
     ]),
     kind: z.enum(['index', 'chapter']),

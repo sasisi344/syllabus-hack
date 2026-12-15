@@ -10,7 +10,7 @@ draft: false
 toc: true
 persona: '勤務先で金融生成AIベーシックを勧められ、過去問や問題集を探している金融機関の職員'
 knowledge:
-  exams: ['kinzai-genai-basic']
+  examId: 'kinzai-genai-basic'
   type: 'method'
   syllabusRef: '金融生成AIベーシック 出題範囲（4区分）'
   difficulty: 'beginner'
