@@ -62,6 +62,7 @@ To prevent taxonomy fragmentation, ALWAYS use the **Canonical Tag** for qualific
 | ファイナンシャル・プランニング技能検定, FP2級                              | `FP`                          | `fp` |
 | AWS認定資格（CLF・SAA・ANS等）                                             | `AWS認定`                     | `aws` |
 | 金融IT検定（FITA）                                                         | `金融IT検定`                  | `fintech-it` |
+| 金融生成AIベーシック（きんざい） | `金融生成AIベーシック` | `kinzai-genai-basic` |
 
 **注意**: `takken` `boki` `fp` `aws` 等は級・種別が分かれる資格が多い。記事タイトルや本文で言及する級（例: FP2級、宅建士）はタグではなく本文キーワードとして扱い、タグは canonical な資格名に統一する。
 
