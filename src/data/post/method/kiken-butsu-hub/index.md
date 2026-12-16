@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-06-09T00:00:00Z
-lastmod: 2026-12-15
+lastmod: 2026-12-16
 title: '危険物取扱者の甲種・乙種・丙種どれから取る？合格率と勉強時間で比べる'
 excerpt: '危険物取扱者は甲種・乙種・丙種でできることも難しさも違う。令和6年度の合格率と1日1時間前提の勉強時間で比べ、自分がどれから取るべきかを判断できるように整理した。'
 image: ~/data/post/method/kiken-butsu-hub/cover.jpg
@@ -228,6 +228,8 @@ flowchart TD
 ```
 
 甲種の受験資格は、次のいずれかに当てはまる人にある。証明書の種類も含めて[センターの甲種受験資格](https://www.shoubo-shiken.or.jp/kikenbutsu/annai/qualified.html)で照合する。
+
+条件ごとの証明書と、乙4から足す類・費用は[危険物甲種の受験資格](/method/kikenbutsu-koushu-juken-shikaku/)に、取る意味があるかの見分け方は[危険物甲種は意味ない？](/method/kikenbutsu-koushu-imi-nai/)にまとめています。
 
 - 大学・短大・高専などで化学に関する学科を卒業した
 - 大学などで化学に関する授業科目を15単位以上修得した
