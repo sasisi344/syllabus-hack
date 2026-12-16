@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-10-11T00:00:00Z
-lastmod: 2026-11-02
+lastmod: 2026-12-16
 title: '資格試験は申込から本番まで何日？2026年度の日程と受付状況を比較'
 excerpt: '申込開始から本番までの日数と、今日からの準備期間は別です。2026年度の公式日程から宅建・電験三種・土木施工管理・IPA・TOEIC・G検定を比較し、随時CBTと固定日試験の選び方を整理します。'
 image: '~/data/post/trend/exam-application-to-exam-period-table/cover.jpg'
@@ -50,8 +50,8 @@ metadata:
 | 宅建・インターネット申込 | 2026/7/1〜7/31 | 2026/10/18 | 109日 | 終了・試験も実施済み | [不動産適正取引推進機構](https://www.retio.or.jp/exam/schedule/) |
 | TOEIC L&R公開テスト・11/15実施 | 2026/8/17〜10/5 | 2026/11/15 | 90日 | 終了 | [IIBC・年間日程](https://www.iibc-global.org/toeic/test/lr/guide01/schedule.html) |
 | 応用情報・2026年度前期 | 2026/10/6〜11/7 | 科目B 2026/11/24〜12/6の最終日 | 61日 | 受付期間内 | [IPA・2026年度日程](https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html) |
-| PM・DB・ES・AU・SC・2026年度後期 | 2027/1/27〜2/27 | 科目B群 2027/3/16〜3/28の最終日 | 60日 | 開始前 | [同・2026年度日程](https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html) |
 | G検定・2026年第6回個人申込 | 2026/9/11〜10/29 | 2026/11/6・11/7の後の日 | 57日 | 終了 | [JDLA・第6回案内](https://www.jdla.org/news/20260911001/) |
+| PM・DB・ES・AU・SC・2026年度後期 | 2027/2/3〜2/27（12/14に開始日を変更） | 科目B群 2027/3/16〜3/28の最終日 | 53日 | 開始前 | [同・2026年度日程](https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html) |
 | ST・SA・NW・SM・SC・2026年度前期 | 2026/10/6〜10/24 | 科目B群 2026/11/11〜11/23の最終日 | 48日 | 終了 | [IPA・2026年度日程](https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html) |
 | 応用情報・2026年度後期 | 2027/1/27〜2/16 | 科目B 2027/3/3〜3/15の最終日 | 47日 | 開始前 | [同・2026年度日程](https://www.ipa.go.jp/shiken/2026/ap_koudo_sc_kikan.html) |
 

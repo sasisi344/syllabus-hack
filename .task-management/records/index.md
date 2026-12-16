@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-84〜T-86 | 2026-12-16 | 施策 | QFO, 冷凍機械責任者, ボイラー技士, CBT, 土木施工管理技士 | 新規8本・作り直し4本（URL は記録に） | 公開。測定は HQ（12/30 以降） | hq `.workspace/seo/analysis/2026-12-13-sh-h71-wave2-design.md` | [2026-12-16-T-84-T-86-qfo-wave2.md](2026-12-16-T-84-T-86-qfo-wave2.md) |
 | T-34 | 2026-12-16 | 施策 | アフィリエイト, フッター, A8 | サイト全体 | 戻さない。収益は Amazon の資格テキストの紹介を主にする。コードの変更なし | hq `.workspace/kpi/adsense-redesign.md` §5 | [2026-12-16-T-34-footer-ad-decision.md](2026-12-16-T-34-footer-ad-decision.md) |
 | T-08 | 2026-12-16 | 施策 | AdSense, 審査結果, 方針 | サイト全体 | 不合格（通知 12/11、理由は「低品質なコンテンツ」のみ）。次の申請は2027年4月以降に1回、条件は ①公開90日以上の記事の表示0が15%以下 ②Google のクリック月400以上 ③技術のエラー0。1月の整理は T-87 | hq `.workspace/kpi/adsense-redesign.md` §4・§5 | [2026-12-16-T-08-adsense-result.md](2026-12-16-T-08-adsense-result.md) |
 | T-07 | 2026-12-01 | 施策 | AdSense, 再申請 | サイト全体 | 申請済み。結果は T-08 | hq `.local/access-data/syllabus-hack/archive/dot-task/t07-precheck-2026-11-29.md` | [2026-12-01-T-07-adsense-reapply.md](2026-12-01-T-07-adsense-reapply.md) |

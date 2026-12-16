@@ -44,6 +44,11 @@
 | 1級 2級 土木施工管理技士 違い | 級の選び方 | method | A | × | P3 | 実務経験年数からAIに判定させる | doboku-sekou-hub（言及あり） |
 | 土木施工管理技士 建設業界 転職 | キャリア訴求 | career | A | × | P9 | 建設業界の人手不足×資格価値 | - |
 | 土木施工管理技士 完全攻略 | 全体像 | hub | S | ◎ | P8 | Hub既存 | doboku-sekou-hub |
+| 2級土木施工管理技士 受験資格 | 自分は受けられるか・実務経験は何年か | method | S | ◎ | QFO | 新旧の受検資格を状況別に（T-86） | doboku2-juken-shikaku |
+| 2級土木施工管理技士 合格率・難易度 | どのくらい受かるか | method | S | ◎ | QFO | 第一次・第二次を公式の数字で分ける（T-86） | doboku2-goukakuritsu |
+| 2級土木施工管理技士 経験記述 書き方 | 何をどう書くか | method | S | ◎ | QFO | 令和8年度の設問に自分の現場を当てはめる（T-86） | doboku2-keiken-kijutsu |
+| 土木施工管理技士 1級 2級 違い | どちらから受けるか | hub | S | ◎ | QFO | 2026-12-16 に親を地図へ作り直し（T-86） | doboku-sekou-hub |
+| 土木施工管理技士 学科だけ 意味ない | 第一次だけで意味があるか | method | A | ◎ | QFO | title に「意味ない」を入れた（T-86） | doboku-sekou-mikeiken-gakka-hack |
 
 ---
 

@@ -38,6 +38,22 @@ export const books = {
     ],
     button: 'Amazonで問題集を見る',
   },
+  'natsume-reitou3-text-3': {
+    title: 'トコトンわかりやすい！ 第3種冷凍機械責任者試験完全テキスト 第3版',
+    publisher: 'ナツメ社',
+    asin: '4816376666',
+    listPrice: 2640,
+    checkedAt: '2026年12月',
+    obi: ['学ぶのは、法令と', '保安管理技術。'],
+    facts: [
+      [
+        { value: '法令20', unit: '問と' },
+        { value: '保安15', unit: '問。' },
+      ],
+      [{ value: '年1', unit: '回の試験に備える。' }],
+    ],
+    button: 'Amazonでテキストを見る',
+  },
 } satisfies Record<string, Book>;
 
 export type BookId = keyof typeof books;

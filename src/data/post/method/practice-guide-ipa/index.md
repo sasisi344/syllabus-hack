@@ -80,7 +80,7 @@ flowchart TD
 試験の本番に備える段階です。
 
 - [資格試験の直前10日の過ごし方](/method/exam-final-10-days/)：1日2時間で20時間を使う逆算スケジュール
-- [CBT試験のPC操作が不安な人へ](/method/typing-speed-cbt/)：マウスや日本語入力の準備
+- [IPAのCBT試験の画面と操作](/method/typing-speed-cbt/)：見直し・電卓・日本語入力の確かめ方
 
 ## 試験区分別の入口
 
