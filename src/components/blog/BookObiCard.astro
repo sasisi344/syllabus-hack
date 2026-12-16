@@ -38,7 +38,9 @@ const href = `https://www.amazon.co.jp/dp/${book.asin}/${AMAZON_TRACKING_ID ? `?
         <p class="book-obi-book">
           <strong>{book.title}</strong>
           <span>
-            {book.publisher}／定価{book.listPrice.toLocaleString('ja-JP')}円（税込、{book.checkedAt}に確認）
+            {book.listPrice
+              ? `${book.publisher}／定価${book.listPrice.toLocaleString('ja-JP')}円（税込、${book.checkedAt}に確認）`
+              : `${book.publisher}（${book.checkedAt}に確認）`}
           </span>
         </p>
         <div>

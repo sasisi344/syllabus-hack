@@ -10,8 +10,8 @@ export interface Book {
   title: string;
   publisher: string;
   asin: string;
-  /** 出版社の定価（税込・円） */
-  listPrice: number;
+  /** 出版社の定価（税込・円）。出版社のページで確かめられないときは書かない（カードに価格を出さない） */
+  listPrice?: number;
   /** 定価と版を確かめた月 */
   checkedAt: string;
   /** 帯の縦書き。1要素が1行。出典で確かめた事実だけを書く */
@@ -51,6 +51,24 @@ export const books = {
         { value: '保安15', unit: '問。' },
       ],
       [{ value: '年1', unit: '回の試験に備える。' }],
+    ],
+    button: 'Amazonでテキストを見る',
+  },
+  'goodway-fintech-it-text-2026': {
+    title: '金融IT検定公式テキスト＜初級＞【2026年改定版】',
+    publisher: 'グッドウェイ',
+    asin: '4991285488',
+    checkedAt: '2026年12月',
+    obi: ['新シラバス対応の、', '公式テキスト。'],
+    facts: [
+      [
+        { value: '60', unit: '問を' },
+        { value: '60', unit: '分。' },
+      ],
+      [
+        { value: '3', unit: '分野' },
+        { value: '18', unit: '項目。' },
+      ],
     ],
     button: 'Amazonでテキストを見る',
   },
