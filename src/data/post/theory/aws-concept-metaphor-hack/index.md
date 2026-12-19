@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-04-05T00:00:00Z
-lastmod: 2026-10-31
+lastmod: 2026-12-19
 title: 'AWSのMermaid構成図の作り方｜3つの視点で設計理由まで説明する'
 excerpt: 'AWSの構成図をMermaidで作る手順を、要件の分解・境界と経路・設計理由の3つの視点で整理。AIに出させた図を点検する観点と、ChatGPTで実行した例も紹介します。'
 persona: 'AWS SAAを学習中で、構成図を描けても設計の理由を説明できない人'
@@ -97,55 +97,57 @@ AIの草案で、IAMがVPCのサブグラフの中に入っていたら、外に
 - 許可通信のみ実線、禁止・非直結は注記
 ```
 
-### ChatGPTで実行した結果
+### Claude（Sonnet 5.5）で実行した結果
 
-このプロンプトを、ChatGPT（有料プラン）で実行しました（2026年10月）。
+このプロンプトを、Claude Code のサブエージェント（Claude Sonnet 5.5）で、ツールを使わずに実行しました（2026年12月）。
 
-返ってきたコードを、そのまま表示したのが次の図です（先頭のタイトル行だけ、図の下のキャプションに移しています）。
+返ってきたコードを、そのまま表示したのが次の図です。
 
-```mermaid caption="ChatGPTが出力した「Public/Private Subnetの経路設計」の図"
+```mermaid caption="Claude（Sonnet 5.5）が出力した「Public/Private Subnetの経路設計」の図"
 graph TD
-    Internet["Internet"]
+    Internet((Internet))
 
-    subgraph VPC["VPC"]
+    subgraph VPC["VPC (例: 10.0.0.0/16)"]
         IGW["Internet Gateway"]
 
-        subgraph Public["Public Subnet"]
+        subgraph PUB["Public Subnet (例: 10.0.0.0/24)"]
             ALB["ALB"]
             NAT["NAT Gateway"]
-            PublicNote["経路：0.0.0.0/0 → IGW"]
+            N1>"注記: ルートテーブルの 0.0.0.0/0 は IGW"]
         end
 
-        subgraph Private["Private Subnet"]
+        subgraph PRI["Private Subnet (例: 10.0.1.0/24)"]
             EC2["EC2"]
-            PrivateNote["経路：0.0.0.0/0 → NAT Gateway<br/>Internetからの直接接続は禁止"]
+            N2>"注記: ルートテーブルの 0.0.0.0/0 は NAT GW<br/>注記: Internet からの直接の着信は禁止"]
         end
 
-        subgraph DB["DB Subnet"]
-            RDS["RDS"]
-            DBNote["RDSの受信はEC2のSGからのDBポートのみ許可<br/>IGW・NATへのデフォルト経路なし<br/>Internet・ALBからの直接接続は禁止"]
+        subgraph DBS["DB Subnet (例: 10.0.2.0/24)"]
+            RDS[("RDS")]
+            N3>"注記: インターネット向けの経路なし (IGW・NAT GW に非直結)<br/>注記: SG は EC2 の SG からのみ許可"]
         end
-
-        NATNote["NATはEC2が開始する外向き通信に使用<br/>InternetからEC2への新規接続は不可<br/>確立済み通信の応答は許可"]
     end
 
-    Internet <-->|公開サービス通信・外向き通信| IGW
-    IGW -->|公開リスナーへのアクセス| ALB
-    ALB -->|アプリケーションポート| EC2
-    EC2 -->|外向き通信| NAT
-    NAT -->|外向き通信| IGW
-    EC2 -->|DBポート| RDS
+    Internet <-->|"HTTP/HTTPS"| IGW
+    IGW <--> ALB
+    ALB -->|"転送"| EC2
+    EC2 -->|"外向き通信のみ"| NAT
+    NAT --> IGW
+    EC2 -->|"DBポート (例: 3306/5432)"| RDS
+
+    classDef note fill:#fff8dc,stroke:#c9a200,color:#333;
+    class N1,N2,N3 note;
 ```
 
-実線の矢印は、許可された通信だけです。「InternetからEC2」「ALBからRDS」のような禁止された通信は線を引かず、注記のボックスに書かれています。プロンプトの制約どおりです。
+実線の矢印は、許可された通信だけです。「InternetからEC2への直接の着信」「DB Subnetからインターネットへの経路」のような禁止・非直結の関係は線を引かず、黄色の注記に書かれています。プロンプトの制約どおりです。
 
-プロンプトに書いていない点まで、注記に入っていました。
+プロンプトに書いていない点まで、図と説明に入っていました。
 
-- 各サブネットのルートテーブルの行き先（Publicは `0.0.0.0/0 → IGW`、Privateは `0.0.0.0/0 → NAT Gateway`）
-- RDSへの受信を、EC2の<strong>セキュリティグループ（SG）</strong>からのDBポートに絞ること
-- NAT Gatewayは、EC2から始めた通信の応答は通すが、外からの新規接続は通さないこと
+- 各サブネットのルートテーブルの行き先（Publicは `0.0.0.0/0 → IGW`、Privateは `0.0.0.0/0 → NAT GW`）
+- RDSへの受信を、EC2の<strong>セキュリティグループ（SG）</strong>からだけ許可すること
+- NAT GatewayはPublic Subnetに置くこと（NAT Gateway自体がIGWを通って外に出るため）
+- VPC・サブネットのCIDRと、DBポートの例（10.0.0.0/16、3306/5432 など）
 
-どれもSAAで問われる設定です。ただし、ポート番号やSGのルールは図に書かれていないので、実際の値は自分で決めて書き足します。
+どれもSAAで問われる設定です。ただし、CIDRやポート番号は「例」として書かれた値なので、実際の値は自分で決めて書き足します。回答は、実運用ではAZごとにサブネットとNAT Gatewayを分けて冗長化するが、図では省略した、とも断っていました。
 
 この図を自分で点検するときは、境界ごとに「何が通信を制御しているか」を分けて確かめます。
 

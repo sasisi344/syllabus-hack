@@ -132,6 +132,7 @@ Other callout types (`[!NOTE]` `[!TIP]` `[!important]`) are not transformed.
 
 **Honesty rule (CRITICAL)**: `[!exp]` / `[!think]` / `[!question]` are the author's first-person experience. **Claude must never write these callouts itself, or write first-person study experience as if it happened** (「私も最初は〜でした」 etc. invented by the model). Fabricated empathy destroys the exact trust this policy is meant to build.
 - Do not leave `<!-- LEARNER_NOTE -->` suggestions for the author (discontinued 2026-11-30). Callouts appear only when the author writes them. If an article you touch still has a `LEARNER_NOTE` or `AI_EXAMPLE` marker, delete it.
+- AI execution results: only results CC produced by running the article's prompt in a Sonnet subagent (2026-12-19). Procedure: `.agents/ai_run_rules.md`.
 
 **Placement & density**:
 - Put each note **right where the concept appears** (inside the H2 that introduces the term), not collected at the end. The reader should meet it at the moment they would hit the wall.

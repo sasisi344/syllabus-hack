@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-03-19T00:00:00Z
-lastmod: 2026-11-02
+lastmod: 2026-12-19
 title: 'ネットワーク図の書き方｜NW試験の要件をAIでMermaidの構成図にする（科目B・旧午後対策）'
 excerpt: 'Mermaidを文字だけで書くのは難しいので、NW試験の長文要件をAIに渡して構成図にしてもらう方法を、Claudeでの実行例つきで解説。自分で手書きした図が合っているかを、写真でAIに確かめてもらう使い方も紹介します。'
 image: ~/data/post/method/nw-mermaid-hack/cover.png
@@ -70,9 +70,9 @@ Mermaidは、テキストで図を書ける記法です。コードを書けば�
 
 最後の指示が大切です。AIが要件にない接続を黙って補うと、図が正しいのか分からなくなります。
 
-### Claudeで実行した結果
+### Claude（Sonnet 5.5）で実行した結果
 
-このプロンプトを、Claudeで実行しました（2026年10月）。過去問の文章ではなく、NW試験によく出る形をまねた<strong>架空の要件</strong>を使っています。
+このプロンプトを、Claude Code のサブエージェント（Claude Sonnet 5.5）で、ツールを使わずに実行しました（2026年12月）。過去問の文章ではなく、NW試験によく出る形をまねた<strong>架空の要件</strong>を使っています。
 
 > A社の本社LANは、FW1台、L3SW2台（L3SW1・L3SW2）、L2SW2台（L2SW1・L2SW2）で構成する。FWは、L3SW1とL3SW2のそれぞれと接続する。L3SW1とL3SW2の間はトランクで接続し、VRRPで冗長化する。
 >
@@ -84,60 +84,43 @@ Mermaidは、テキストで図を書ける記法です。コードを書けば�
 
 ```text
 graph TD
-    FW[FW] --- L3SW1[L3SW1]
-    FW --- L3SW2[L3SW2]
-    L3SW1 ===|トランク・VRRP| L3SW2
-    L3SW1 ---|トランク| L2SW1["L2SW1（VLAN10 営業）"]
-    L3SW2 ---|トランク| L2SW1
-    L3SW1 ---|トランク| L2SW2["L2SW2（VLAN20 開発）"]
-    L3SW2 ---|トランク| L2SW2
-    L2SW1 --- PC10[VLAN10のPC]
-    L2SW2 --- PC20[VLAN20のPC]
-    N10["VRRP VLAN10：L3SW1 120（マスター）／L3SW2 100"] -.- L3SW1
-    N20["VRRP VLAN20：L3SW2 120（マスター）／L3SW1 100"] -.- L3SW2
+    FW["FW"]
+
+    subgraph L3["L3SW (VRRPで冗長化)"]
+        L3SW1["L3SW1<br/>VRRP VLAN10: 優先度120<br/>VRRP VLAN20: 優先度100"]
+        L3SW2["L3SW2<br/>VRRP VLAN10: 優先度100<br/>VRRP VLAN20: 優先度120"]
+    end
+
+    L2SW1["L2SW1"]
+    L2SW2["L2SW2"]
+
+    PC10["VLAN10 PC (営業)<br/>GW: VLAN10のVRRP仮想IP"]
+    PC20["VLAN20 PC (開発)<br/>GW: VLAN20のVRRP仮想IP"]
+
+    FW --- L3SW1
+    FW --- L3SW2
+
+    L3SW1 <-->|"トランク<br/>(VRRP: VLAN10/VLAN20)"| L3SW2
+
+    L3SW1 <-->|トランク| L2SW1
+    L3SW2 <-->|トランク| L2SW1
+    L3SW1 <-->|トランク| L2SW2
+    L3SW2 <-->|トランク| L2SW2
+
+    L2SW1 --- PC10
+    L2SW2 --- PC20
 ```
 
-コードのあとに、次の説明が付きました（要約）。
+VRRPの優先度はL3SWの箱の中に、デフォルトゲートウェイの条件はPCの箱の中に書かれています。
 
-> - VLANごとにマスターが分かれているので、ふだんはVLAN10の通信がL3SW1、VLAN20の通信がL3SW2を通る（負荷分散の形）
-> - <strong>要件に書かれていないため、図に入れていないもの</strong>：FWとL3SWの間のセグメントやVLAN、VRRPの仮想IPアドレスの値、PCの台数
+コードのあとの説明では、VLAN10はL3SW1、VLAN20はL3SW2がマスターになることに加えて、<strong>要件に書かれていないため図に入れていないもの</strong>が挙がりました。
 
-2つ目の説明が、プロンプトの最後の指示が効いている所です。書かれていない値をそれらしく埋めず、「書かれていない」と伝えてくれています。
+> - FWの上位側（インターネットなど）への接続
+> - L2SW1とL2SW2の間の接続
+> - 仮想IPアドレスの具体的な値
+> - トランクを通すVLANの一覧
 
-### Mermaidを表示して、確認する
-
-返ってきたコードを、Mermaid Live EditorやObsidian、VS Codeなどに貼り付けると、図として表示されます。上のコードを表示すると、次の図になります。
-
-```mermaid caption="Claudeが作ったMermaidコードを表示した図（VLANごとにマスターを分けたVRRP構成）"
-graph TD
-    FW[FW] --- L3SW1[L3SW1]
-    FW --- L3SW2[L3SW2]
-    L3SW1 ===|トランク・VRRP| L3SW2
-    L3SW1 ---|トランク| L2SW1["L2SW1（VLAN10 営業）"]
-    L3SW2 ---|トランク| L2SW1
-    L3SW1 ---|トランク| L2SW2["L2SW2（VLAN20 開発）"]
-    L3SW2 ---|トランク| L2SW2
-    L2SW1 --- PC10[VLAN10のPC]
-    L2SW2 --- PC20[VLAN20のPC]
-    N10["VRRP VLAN10：L3SW1 120（マスター）／L3SW2 100"] -.- L3SW1
-    N20["VRRP VLAN20：L3SW2 120（マスター）／L3SW1 100"] -.- L3SW2
-```
-
-文章では追いにくかった「どちらのL2SWも、2台のL3SWの両方につながっている」ことが、図ではひと目で分かります。
-
-### 問題文と突き合わせて、検算する
-
-AIが作った図にも、読み違いが含まれることがあります。表示された図と問題文を、1文ずつ見比べて、接続関係が一致しているかを確認します。
-
-この検算が、図を使った学習のいちばん大切な部分です。AIの出力をそのまま信じないでください。
-
-機器の数、要件にある接続の数、VLANごとのゲートウェイ、未指定の条件を順にチェックします。接続が合っていても、通信経路はVLANやSTPなどの条件を別に照合します。
-
-### 設問の条件を、図に書き足す
-
-「VLAN10からVLAN30への通信のみを許可する」のような設問ごとの条件は、図に注釈として書き足します。図を見ながら解答を組み立てると、文章を何度も読み返さずに済みます。
-
-過去問の演習全体への組み込み方は、続編の[午後記述のプロンプト集（NWの過去問の進め方）](/method/ap-pm-descriptive-ai-prompts/)で扱っています。
+ここが、プロンプトの最後の指示が効いている所です。書かれていない値をそれらしく埋めず、「書かれていない」と伝えています。
 
 ## 図ができたら、障害を想像してみる
 
@@ -147,31 +130,53 @@ AIが作った図にも、読み違いが含まれることがあります。表
 L3SW1が故障した場合、パケットはどう流れるか。図を更新して説明して
 ```
 
-### Claudeで実行した結果
+### Claude（Sonnet 5.5）で実行した結果
 
-上の構成の続きとして、Claudeで実行しました。説明の要点は次のとおりです。
+上の構成の続きとして、同じサブエージェントに送りました。説明の要点は次のとおりです（要約）。
 
-> - VLAN10は、マスターのL3SW1からのVRRPの通知が止まるため、<strong>L3SW2がマスターを引き継ぐ</strong>。VLAN10のPCの通信は、L2SW1 → L3SW2 → FW の経路になる
+> - VLAN10は、L3SW1からのVRRPの広告が届かなくなり、一定時間（既定値では約3秒）たつと<strong>L3SW2がマスターに昇格</strong>する。仮想IPと仮想MACを引き継ぐので、PCは設定を変えなくてよい。通信が止まるのは、切り替わるまでの数秒だけ
 > - VLAN20は、もともとL3SW2がマスターなので、経路は変わらない
-> - L3SW1が復旧したとき、マスターをL3SW1に戻すか（プリエンプト）は、要件に書かれていないため決められない
-> - L2SWとL3SWは三角形につながっているので、スパニングツリーでどのポートが止まっているかも、要件には書かれていない。実際の経路を確かめるには、その設定も必要になる
+> - 故障後は、VLAN10・VLAN20の両方がL3SW2とFW-L3SW2のリンク1本に集まり、通常時の2倍の負荷がかかる
+> - L3SW1が復旧したとき、プリエンプトが有効（既定値）なら、VLAN10のマスターはL3SW1に戻る
 
-更新された図は次のとおりです（故障したL3SW1につながる線を点線にしています）。
+更新された図は次のとおりです（赤い点線は切れたリンク、太線は故障後に使われる経路）。
 
-```mermaid caption="L3SW1が故障したときの通信（VLAN10・VLAN20ともL3SW2を通る）"
+```mermaid caption="Claude（Sonnet 5.5）が更新した、L3SW1が故障したときの図"
 graph TD
-    FW[FW] --- L3SW2[L3SW2<br/>VLAN10・VLAN20のマスター]
-    FW -.- L3SW1["L3SW1（故障）"]
-    L3SW1 -.- L3SW2
-    L3SW1 -.- L2SW1["L2SW1（VLAN10 営業）"]
-    L3SW2 ---|トランク| L2SW1
-    L3SW1 -.- L2SW2["L2SW2（VLAN20 開発）"]
-    L3SW2 ---|トランク| L2SW2
-    L2SW1 --- PC10[VLAN10のPC]
-    L2SW2 --- PC20[VLAN20のPC]
+    FW["FW"]
+
+    subgraph L3["L3SW"]
+        L3SW1["L3SW1 【故障】<br/>全リンク断・VRRP停止"]
+        L3SW2["L3SW2<br/>VRRP VLAN10: 優先度100 → マスターに昇格<br/>VRRP VLAN20: 優先度120 → マスターのまま"]
+    end
+
+    L2SW1["L2SW1"]
+    L2SW2["L2SW2"]
+
+    PC10["VLAN10 PC (営業)<br/>GW: VLAN10のVRRP仮想IP"]
+    PC20["VLAN20 PC (開発)<br/>GW: VLAN20のVRRP仮想IP"]
+
+    FW -.-|断| L3SW1
+    FW ==> L3SW2
+
+    L3SW1 -.-|断| L3SW2
+
+    L3SW1 -.-|断| L2SW1
+    L3SW2 ==>|"トランク (VLAN10の通信)"| L2SW1
+    L3SW1 -.-|断| L2SW2
+    L3SW2 ==>|"トランク (VLAN20の通信)"| L2SW2
+
+    L2SW1 ==> PC10
+    L2SW2 ==> PC20
+
+    classDef failed fill:#f8d7da,stroke:#c00,stroke-dasharray: 5 5,color:#900;
+    class L3SW1 failed;
+    linkStyle 0,2,3,5 stroke:#c00,stroke-dasharray:5 5;
 ```
 
-NW試験では、「切り替わったあと、戻るのか」「どの経路が止まっているのか」がよく問われます。AIが「要件からは決められない」と答えた所は、問題文のどこかに条件が書かれていないかを探すきっかけにもなります。
+「プリエンプトは既定値で有効」は機器の初期設定の話で、要件には書かれていません。また、L2SWとL3SWは三角形につながっているので、スパニングツリーでどのポートが止まっているかによって実際の経路は変わりますが、回答はそこに触れていません。
+
+NW試験では、「切り替わったあと、戻るのか」「どの経路が止まっているのか」がよく問われます。AIが既定値を前提にした所や、触れなかった所は、問題文のどこかに条件が書かれていないかを探すきっかけにもなります。
 
 ACLの位置を考える練習にも使えます。
 
@@ -201,9 +206,9 @@ AIに図を作ってもらうと、自分で図を描く過程が抜けます。
 - 読み取れない部分や、接続が不明な部分は、推測せずに「不明」と書いて教えてください
 ```
 
-### ChatGPTで実行した結果
+### Claude（Sonnet 5.5）で実行した結果
 
-ChatGPT（GPT6.1 Sol fast）で試しました（2026年11月）。手書きする元の図も、ChatGPTに「NW試験の構成でVLAN・VRRP・L3スイッチ・FWなどの図解を手書きで練習したいので、例の図を出力してほしい」と頼んで作ってもらいました。
+手書きする元の図は、以前ChatGPTに「NW試験の構成でVLAN・VRRP・L3スイッチ・FWなどの図解を手書きで練習したいので、例の図を出力してほしい」と頼んで作ってもらったものです（2026年11月）。
 
 ![ChatGPTが作った手書き練習用の構成図。FW・DMZのWebサーバ・中継セグメント・L3SW2台・L2SW・PC2台と、VLANごとのアドレスとVRRPの表がある](~/data/post/method/nw-mermaid-hack/chatgpt-reference-diagram.jpg)
 
@@ -211,54 +216,54 @@ ChatGPT（GPT6.1 Sol fast）で試しました（2026年11月）。手書きす�
 
 ![上の図を手書きで写した構成図の写真。Internet・FW・Webサーバ・L3SW1・L3SW2・L2SW・PC-A・PC-Bと、VLANのメモがある](~/data/post/method/nw-mermaid-hack/handwritten-diagram.jpg)
 
-写真を添付して、上のプロンプトで頼むと、次のコードが返ってきました。
+写真を添付して、上のプロンプトをClaude Code のサブエージェント（Claude Sonnet 5.5）に送りました（2026年12月。使えるツールは写真を開くことだけ）。次のコードが返ってきました。
 
 ```text
-flowchart TB
-    Internet(["Internet"])
-    FW["FW"]
-    Web["Webサーバ"]
-    Segment["共通セグメント"]
-    L3SW1["L3SW1"]
-    L3SW2["L3SW2"]
-    L2SW["L2SW"]
-    PCA["PC-A"]
-    PCB["PC-B"]
+graph TD
+    Internet((Internet))
+    FW[FW]
+    WebSv["Web サーバー(?)<br/>※手書きが不鮮明。「Web」＋もう1語(読み取れず)"]
+    BUS{{"共通の線(バス状の線)<br/>※スイッチかハブか不明"}}
+    L3SW1[L3SW1]
+    L3SW2[L3SW2]
+    L2SW[L2SW]
+    PCA[PC-A]
+    PCB[PC-B]
 
     Internet --- FW
-    FW --- Web
-    FW --- Segment
-    Segment --- L3SW1
-    Segment --- L3SW2
-    L3SW1 ---|"VLAN"| L3SW2
+    FW --- WebSv
+    FW --- BUS
+    BUS --- L3SW1
+    BUS --- L3SW2
+    L3SW1 ---|VLAN ※番号は不明| L3SW2
     L3SW1 --- L2SW
     L3SW2 --- L2SW
-    L2SW ---|"VLAN 20"| PCA
-    L2SW ---|"VLAN 20"| PCB
+    L2SW ---|VLAN 20| PCA
+    L2SW ---|VLAN 20| PCB
 ```
 
-```mermaid caption="ChatGPTが手書きの写真から起こしたMermaidコードを表示した図"
-flowchart TB
-    Internet(["Internet"])
-    FW["FW"]
-    Web["Webサーバ"]
-    Segment["共通セグメント"]
-    L3SW1["L3SW1"]
-    L3SW2["L3SW2"]
-    L2SW["L2SW"]
-    PCA["PC-A"]
-    PCB["PC-B"]
+```mermaid caption="Claude（Sonnet 5.5）が手書きの写真から起こしたMermaidコードを表示した図"
+graph TD
+    Internet((Internet))
+    FW[FW]
+    WebSv["Web サーバー(?)<br/>※手書きが不鮮明。「Web」＋もう1語(読み取れず)"]
+    BUS{{"共通の線(バス状の線)<br/>※スイッチかハブか不明"}}
+    L3SW1[L3SW1]
+    L3SW2[L3SW2]
+    L2SW[L2SW]
+    PCA[PC-A]
+    PCB[PC-B]
 
     Internet --- FW
-    FW --- Web
-    FW --- Segment
-    Segment --- L3SW1
-    Segment --- L3SW2
-    L3SW1 ---|"VLAN"| L3SW2
+    FW --- WebSv
+    FW --- BUS
+    BUS --- L3SW1
+    BUS --- L3SW2
+    L3SW1 ---|VLAN ※番号は不明| L3SW2
     L3SW1 --- L2SW
     L3SW2 --- L2SW
-    L2SW ---|"VLAN 20"| PCA
-    L2SW ---|"VLAN 20"| PCB
+    L2SW ---|VLAN 20| PCA
+    L2SW ---|VLAN 20| PCB
 ```
 
 機器と接続は、手書きの図のとおりに読み取れています。L3SW1・L3SW2・L2SWの三角形の接続も抜けていません。
@@ -268,13 +273,13 @@ flowchart TB
 | 項目 | 元の図（ChatGPTの参考図） | 手書きの図 | 起こしたコード |
 | --- | --- | --- | --- |
 | PC-AのVLAN | VLAN 10 | VLAN20 | VLAN 20 |
-| L3SW間のリンク | 802.1Qトランク、VLAN 10,20 | VLAN | VLAN（番号なし） |
-| FWとL3SWの間 | 中継セグメント | 名前なしの線 | 共通セグメント |
-| VRRP・STP・アドレス | 表と線に書いてある | 書いていない | なし |
+| L3SW間のリンク | 802.1Qトランク、VLAN 10,20 | VLAN | VLAN（番号は不明と注記） |
+| FWとL3SWの間 | 中継セグメント | 名前なしの線 | 「共通の線」（スイッチかハブか不明と注記） |
+| VRRP・STP・アドレス | 表と線に書いてある | 書いていない | なし（図に書かれていないと回答） |
 
 上の2行は、手書きの図に書いたとおりです。AIは写真を正しく読んでいますが、<strong>写すときのずれ（VLAN 10とVLAN20）は直せません</strong>。元の図や要件を渡していないので、比べる相手がないからです。
 
-3行目の「共通セグメント」は、写真にない名前をAIが付けたものです。プロンプトで「推測せずに不明と書く」と頼んでいても、こうした補いは起こります。
+3行目は、写真にない機器名を付けず、「共通の線」として「スイッチかハブか不明」と書いていました。右上の箱の文字も、「Webの下の1語が読み取れない」として「Web サーバー(?)」と疑問符つきで残しています。プロンプトの「推測せずに不明と書く」が、7項目の「不明な点」の一覧として返ってきた形です。
 
 写真から起こしたコードは、「自分が描いたもの」の記録です。正しいかどうかは、次の方法で要件と照らして確かめます。
 
