@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-95 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, 情報セキュリティマネジメント | `/method/sg-beginner-roadmap/` | 状況を聞く5問を置き、20時間コース・科目Aのアプリ・科目Bの事例・受験のタイミングへつないで公開。シラバスの変更点の記事からリンク。測定は HQ | `src/data/quiz/sg/route-check.json` | [2026-12-19-T-95-sg-route-check.md](2026-12-19-T-95-sg-route-check.md) |
 | —（ユーザー 12/19） | 2026-12-19 | 施策 | AIの実行結果, Sonnet, ルール変更 | 実行結果の節がある10本 | 決まりを Sonnet のサブエージェントで実行に改め、10本を作り直して公開（差し替え5・追加5） | `.workspace/ai-runs/` | [2026-12-19-ai-run-sonnet.md](2026-12-19-ai-run-sonnet.md) |
 | T-94 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, CCNA, AWS SAA | `/trend/ccna-vs-aws-saa/` | 状況を聞く5問を置き、CCNAの進め方・経路の基礎だけ補う範囲・SAAの道のり・ITの基礎の現在地へつないで公開。測定は HQ | `src/data/quiz/ccna-aws/route-check.json` | [2026-12-19-T-94-ccna-aws-route-check.md](2026-12-19-T-94-ccna-aws-route-check.md) |
 | T-92 | 2026-12-18 | 施策 | 入口の5問, RouteCheck, 冷凍機械責任者 | `/method/reitoukikai-3shu-iranai/` | 状況を聞く5問を置き、確かめる・難易度・独学・講習へつないで公開。測定は HQ | `src/data/quiz/reitoukikai-3shu/route-check.json` | [2026-12-18-T-92-reitou-route-check.md](2026-12-18-T-92-reitou-route-check.md) |
