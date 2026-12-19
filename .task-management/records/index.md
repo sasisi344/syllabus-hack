@@ -7,6 +7,7 @@
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
 | T-92 | 2026-12-18 | 施策 | 入口の5問, RouteCheck, 冷凍機械責任者 | `/method/reitoukikai-3shu-iranai/` | 状況を聞く5問を置き、確かめる・難易度・独学・講習へつないで公開。測定は HQ | `src/data/quiz/reitoukikai-3shu/route-check.json` | [2026-12-18-T-92-reitou-route-check.md](2026-12-18-T-92-reitou-route-check.md) |
+| T-93 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, ITパスポート, 個別カバー | `/method/ip-discard-strategy/` | 状況を聞く5問を置き、公開問題で診断・模擬試験・分野別ドリル・20時間コースへつないで公開。個別カバーも付けた。測定は HQ | `src/data/quiz/it-passport/route-check.json` | [2026-12-19-T-93-ip-route-check.md](2026-12-19-T-93-ip-route-check.md) |
 | hq:H-85・H-94 | 2026-12-16 | 施策 | title変更, QFO, CBT, 宅建, 支援士, 簿記, 危険物甲種 | 既存10本（第3弾）・新規2本 | 公開。測定は HQ（12/30） | hq `seo/analysis/2026-12-14-sh-qfo-rank8-30-list.md` | [監査記録](../../.workspace/admin-review/2026-12-16-H-85-wave3-H-94-kiken-kou.md) |
 | T-84〜T-86 | 2026-12-16 | 施策 | QFO, 冷凍機械責任者, ボイラー技士, CBT, 土木施工管理技士 | 新規8本・作り直し4本（URL は記録に） | 公開。測定は HQ（12/30 以降） | hq `.workspace/seo/analysis/2026-12-13-sh-h71-wave2-design.md` | [2026-12-16-T-84-T-86-qfo-wave2.md](2026-12-16-T-84-T-86-qfo-wave2.md) |
 | T-34 | 2026-12-16 | 施策 | アフィリエイト, フッター, A8 | サイト全体 | 戻さない。収益は Amazon の資格テキストの紹介を主にする。コードの変更なし | hq `.workspace/kpi/adsense-redesign.md` §5 | [2026-12-16-T-34-footer-ad-decision.md](2026-12-16-T-34-footer-ad-decision.md) |
