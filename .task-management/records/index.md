@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| —（ユーザー 12/19） | 2026-12-19 | 施策 | AIの実行結果, Sonnet, ルール変更 | 実行結果の節がある10本 | 決まりを Sonnet のサブエージェントで実行に改め、10本を作り直して公開（差し替え5・追加5） | `.workspace/ai-runs/` | [2026-12-19-ai-run-sonnet.md](2026-12-19-ai-run-sonnet.md) |
 | T-94 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, CCNA, AWS SAA | `/trend/ccna-vs-aws-saa/` | 状況を聞く5問を置き、CCNAの進め方・経路の基礎だけ補う範囲・SAAの道のり・ITの基礎の現在地へつないで公開。測定は HQ | `src/data/quiz/ccna-aws/route-check.json` | [2026-12-19-T-94-ccna-aws-route-check.md](2026-12-19-T-94-ccna-aws-route-check.md) |
 | T-92 | 2026-12-18 | 施策 | 入口の5問, RouteCheck, 冷凍機械責任者 | `/method/reitoukikai-3shu-iranai/` | 状況を聞く5問を置き、確かめる・難易度・独学・講習へつないで公開。測定は HQ | `src/data/quiz/reitoukikai-3shu/route-check.json` | [2026-12-18-T-92-reitou-route-check.md](2026-12-18-T-92-reitou-route-check.md) |
 | T-93 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, ITパスポート, 個別カバー | `/method/ip-discard-strategy/` | 状況を聞く5問を置き、公開問題で診断・模擬試験・分野別ドリル・20時間コースへつないで公開。個別カバーも付けた。測定は HQ | `src/data/quiz/it-passport/route-check.json` | [2026-12-19-T-93-ip-route-check.md](2026-12-19-T-93-ip-route-check.md) |
