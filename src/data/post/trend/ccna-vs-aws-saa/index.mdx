@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-05-31T00:00:00Z
-lastmod: 2026-12-14
+lastmod: 2026-12-19
 title: 'CCNAとAWS SAAはどっちが先？ネットワーク運用・AWS設計で選ぶ順番'
 excerpt: 'CCNAとAWS SAAのどっちが先かは、目指す業務とネットワークの基礎で判断できます。ネットワーク運用、AWS設計、クラウド志望で基礎に不安がある場合に分け、最初に学ぶ範囲を整理します。'
 image: '~/data/post/trend/ccna-vs-aws-saa/cover.jpg'
@@ -18,6 +18,8 @@ metadata:
   description: 'CCNAとAWS SAAはどっちが先か。ネットワーク運用を目指すならCCNA、通信経路を説明できてAWS設計を目指すならSAAが入口です。クラウド志望で基礎に不安がある人向けに、VPCの前に補う学習範囲を整理します。'
 ---
 
+import RouteCheck from '~/apps/course-quiz/RouteCheck';
+import routeData from '~/data/quiz/ccna-aws/route-check.json';
 
 CCNAとAWS SAAは、ネットワーク運用を目指すならCCNA、サブネット間の通信経路を説明できてAWSの構成設計を目指すならSAAが先です。クラウド志望でも経路の説明で止まるなら、IPアドレスとルーティングを練習してからSAAに進むと、VPCの設定を追いやすくなります。
 
@@ -30,6 +32,14 @@ CCNAとAWS SAAは、ネットワーク運用を目指すならCCNA、サブネ�
 | AWSの構成設計を目指し、経路でつまずく | CCNAの範囲でIPアドレスとルーティングを補う | 宛先が別のサブネットにあるとき、どこに通信を渡すか説明できるか |
 
 転職先の求人にAWSが挙がっている場合は、SAAを目標に置き、経路の基礎を学習計画に入れます。LPICも含めてサーバー運用からの順番を考えたい場合は、[AWS・CCNA・LPICの資格ロードマップ](/method/aws-hub/)を参照してください。
+
+### 5つの質問で、最初に学ぶものを決める
+
+表のどの行に近いか決めきれないときは、今の状況に近いものを選んでください。CCNAから始める、経路の基礎だけ補ってからSAAへ進む、SAAから始める、先にITの基礎の現在地を測る、のうち、次の一歩が1つ出ます。知識を試す問題ではないので、正解はありません。
+
+<RouteCheck client:visible data={routeData} />
+
+2つ目の質問で止まった人は、この記事の後半にある「AWS SAAのためにCCNAのどこまで学ぶか」の表で、先に学ぶ範囲を確かめられます。
 
 ## なぜこの順番の議論が重要なのか
 
