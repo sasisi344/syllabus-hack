@@ -22,6 +22,22 @@ export interface Book {
 }
 
 export const books = {
+  'jmam-kikaihozen-kikai-jitsugi-2026': {
+    title: '2026年度版 機械保全の徹底攻略［機械系・実技］',
+    publisher: '日本能率協会マネジメントセンター',
+    asin: '4800594696',
+    listPrice: 3300,
+    checkedAt: '2026年12月',
+    obi: ['機械系の実技は、', '見て判断する試験。'],
+    facts: [
+      [
+        { value: '8', unit: '課題を' },
+        { value: '80', unit: '分。' },
+      ],
+      [{ value: '1・2', unit: '級の判断等試験。' }],
+    ],
+    button: 'Amazonでテキストを見る',
+  },
   'kinzai-genai-basic-2026': {
     title: '2026年度版 金融生成AIベーシック試験問題集',
     publisher: 'きんざい',
