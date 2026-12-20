@@ -2,7 +2,7 @@
 
 `genai-ethics-quiz` などのクイズを最新に保つための用語台帳。記事 `/app/genai-ethics-quiz/` の「用語は変わり続ける」節で説明している仕組みの置き場。
 
-**現状は、公式ページで存在を確かめた3語（AI法・AIの利用をめぐるサイバーリスク・AI事業者ガイドライン）を、すべて `candidate` として入れた段階（2026-10-25）。** `confirmed` にできるのは人だけ。中身は、実際に調べて一次情報で確認してから入れる（記憶で埋めない）。
+**現状は、公式ページで存在を確かめた3語（AI法・AIの利用をめぐるサイバーリスク・AI事業者ガイドライン）を `candidate` として入れた段階（2026-10-25）。AI法は 2026-12-21 に筆者が `confirmed` にした。ほかの2語は本文が未確認のため `candidate` のまま。** `confirmed` にできるのは人だけ。中身は、実際に調べて一次情報で確認してから入れる（記憶で埋めない）。
 
 ## ファイル
 
@@ -18,7 +18,7 @@ candidate ──人が一次情報で確認──> confirmed ──使われな�
     └──誤り・存在しない・対象外──> rejected
 ```
 
-- AI が書いてよいのは `status: "candidate"`（または重複・誤りを示す `rejected`）だけ。`addedBy: "ai"` で `confirmed` にはできない（schema で禁止）
+- AI が書いてよいのは `status: "candidate"`（または重複・誤りを示す `rejected`）だけ。AI が `confirmed` にはできない。`addedBy: "ai"` の用語を `confirmed` にするのは、筆者が確認して `confirmedBy` を書いたときだけ（schema で強制。2026-12-21 に、AI が足した用語も筆者の確認で確定できるように直した）
 - `confirmed` にする条件: `sources` に `kind: "primary"` が1件以上ある / `uncertain` が false / `confirmedAt`・`confirmedBy` を記入
 - `obsolete` にしても削除しない。履歴として残し、`obsoleteAt` を記入する
 - 問題にするのは `confirmed` の用語だけ。作った問題の id は `relatedQuestionIds` に書く

@@ -64,7 +64,7 @@
           "then": { "required": ["obsoleteAt"] }
         },
         {
-          "if": { "properties": { "addedBy": { "const": "ai" } }, "required": ["addedBy"] },
+          "if": { "properties": { "addedBy": { "const": "ai" } }, "required": ["addedBy"], "not": { "required": ["confirmedBy"] } },
           "then": { "properties": { "status": { "enum": ["candidate", "rejected"] } } }
         }
       ]

@@ -26,7 +26,6 @@
 | T-33 | 時期待ち | 2 | M | Gemini の Gem → スキル統合に合わせてコラムを更新し、KW を再実査する | Codex | 11/20 | 再開 11/17 | 旧schedule | — |
 | T-35 | 着手可 | 3 | L | 生成AIパスポート 用語解説コラム8本（タスクE。コース本文と重なる節は後から切り出す） | Codex | 11/30 | — | hq:H-29 | records T-22 |
 | T-36 | ユーザー待ち | 3 | M | 日商PC検定「意味ない？」ドラフトの仕上げ（LEARNER_NOTE 3か所・FACT_CHECK 2か所）と公開 | 両方 | 12/10 | — | 旧TODO | — |
-| T-37 | ユーザー待ち | 3 | S | 筆者の判断待ちの小項目（用語DBの confirmed、用語の定期調査、`ip-discard-strategy` の「最短」ほか） | ユーザー | 12/10 | — | 旧TODO | — |
 | T-38 | 着手可 | 3 | S | Threads の投稿リンクに UTM を付ける（`/sns-post` の運用ルールを更新） | Claude | 11/20 | — | 旧w42 | — |
 | T-39 | 保留 | 3 | M | note 記事「シラバスとAIで20時間コースを作るロジック」の検証と仕上げ | 両方 | — | — | 旧TODO | — |
 | T-40 | 保留 | 3 | L | 「資格名＋AI」記事を非IPA資格に展開する（審査結果の後に判断） | Codex | — | 再開 2026-12 | 旧TODO | — |
@@ -176,10 +175,6 @@
 
 - `.workspace/draft/career-nissho-pc-kentei-imi-nai.md`。LEARNER_NOTE 3か所（筆者）、FACT_CHECK 2か所（職業訓練の案内・資格名の正式表記）、知恵袋の投稿の確認 → `/check-draft` → `/publish-post`。公開は審査結果の後
 - 2026-11-27: ユーザーの依頼で Codex がリード文を悩みの問いかけに直した（報告 `.workspace/codex/reports/2026-11-27-nissho-pc-lead.md`）。LEARNER_NOTE・FACT_CHECK は残ったまま
-
-### T-37 筆者の判断待ちの小項目
-
-- `.workspace/archive/legacy/TODO.md` §0.11: 生成AI用語DBの3語を confirmed にするか、用語の定期調査を設定するか、`portfolio-vs-cert` の採用担当の声、地域別賃金の IT 職種版（任意）、`ip-discard-strategy` のタイトルの「最短」
 
 ### T-38 Threads の UTM
 

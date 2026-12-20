@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-37 | 2026-12-21 | 施策 | 筆者の判断, 生成AI用語DB, title | 用語DB、`/method/ip-discard-strategy/`、`portfolio-vs-cert`、`regional-salary-qualification-correlation` | AI法だけ confirmed、定期調査なし、「最短」は残す、任意の追記2件は見送り。schema を筆者の確認で確定できる形に直した | .workspace/data-set/genai-terms-db/ | [2026-12-21-T-37-author-decisions.md](2026-12-21-T-37-author-decisions.md) |
 | T-96 | 2026-12-20 | 施策 | 入口の5問, RouteCheck, 機械保全技能士, 帯カード | `/method/kikai-hozen-ginoushi-dokugaku/` | 実技の形式・公式の過去問の段落、機械系・実技のテキストのカード、状況を聞く5問（受検級・電気系の事前公開問題・公式の過去問・教材）を足して公開。title は Bing の語に合うので据え置き。測定は HQ | `src/data/quiz/kikai-hozen/route-check.json` | [2026-12-20-T-96-kikai-route-check.md](2026-12-20-T-96-kikai-route-check.md) |
 | T-95 | 2026-12-19 | 施策 | 入口の5問, RouteCheck, 情報セキュリティマネジメント | `/method/sg-beginner-roadmap/` | 状況を聞く5問を置き、20時間コース・科目Aのアプリ・科目Bの事例・受験のタイミングへつないで公開。シラバスの変更点の記事からリンク。測定は HQ | `src/data/quiz/sg/route-check.json` | [2026-12-19-T-95-sg-route-check.md](2026-12-19-T-95-sg-route-check.md) |
 | —（ユーザー 12/19） | 2026-12-19 | 施策 | AIの実行結果, Sonnet, ルール変更 | 実行結果の節がある10本 | 決まりを Sonnet のサブエージェントで実行に改め、10本を作り直して公開（差し替え5・追加5） | `.workspace/ai-runs/` | [2026-12-19-ai-run-sonnet.md](2026-12-19-ai-run-sonnet.md) |
