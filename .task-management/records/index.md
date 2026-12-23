@@ -6,7 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
-| T-98 | 2026-12-23 | 施策 | IPA新制度, 試験要綱 | `/trend/ipa-2027-restructuring/` | DM100分・50問、MG/DA/SY、開始時期と公式引用を訂正・本番確認 | .workspace/codex/reports/2026-12-23-T-98.md・HQ公開前GSC | [2026-12-23-T-98-ipa-2027-correction.md](2026-12-23-T-98-ipa-2027-correction.md) |
+| T-98 | 2026-12-23 | 施策 | IPA新制度, 試験要綱 | `/trend/ipa-2027-restructuring/`、`/course/pd-d/`（FAQ） | DM100分・50問、MG/DA/SY、開始時期と公式引用を訂正。PD-DのFAQの試験時間も訂正・本番確認 | .workspace/codex/reports/2026-12-23-T-98.md・HQ公開前GSC | [2026-12-23-T-98-ipa-2027-correction.md](2026-12-23-T-98-ipa-2027-correction.md) |
 | T-97 | 2026-12-21 | 施策 | 入口の5問, RouteCheck, FP, ずらした問い | `/method/fp-hub/` | 状況を聞く5問（2問目は「だれのお金を見るか」）を置き、受検資格・過去問10問・計算ドリル・知識を目的にする節・3か月計画へ | .workspace/admin-review/2026-12-21-T-97-fp-route-check.md | [2026-12-21-T-97-fp-route-check.md](2026-12-21-T-97-fp-route-check.md) |
 | T-37 | 2026-12-21 | 施策 | 筆者の判断, 生成AI用語DB, title | 用語DB、`/method/ip-discard-strategy/`、`portfolio-vs-cert`、`regional-salary-qualification-correlation` | AI法だけ confirmed、定期調査なし、「最短」は残す、任意の追記2件は見送り。schema を筆者の確認で確定できる形に直した | .workspace/data-set/genai-terms-db/ | [2026-12-21-T-37-author-decisions.md](2026-12-21-T-37-author-decisions.md) |
 | T-96 | 2026-12-20 | 施策 | 入口の5問, RouteCheck, 機械保全技能士, 帯カード | `/method/kikai-hozen-ginoushi-dokugaku/` | 実技の形式・公式の過去問の段落、機械系・実技のテキストのカード、状況を聞く5問（受検級・電気系の事前公開問題・公式の過去問・教材）を足して公開。title は Bing の語に合うので据え置き。測定は HQ | `src/data/quiz/kikai-hozen/route-check.json` | [2026-12-20-T-96-kikai-route-check.md](2026-12-20-T-96-kikai-route-check.md) |
