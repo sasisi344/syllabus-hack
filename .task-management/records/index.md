@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-101 | 2026-12-23 | 施策 | 入口の例題, EntryCheck, 20時間コース, 支援士 | `method/sc-exam-study-start`（新規）、入口4本の例題 | 支援士の入口を公開。入口4本の案内を正答率で決める形に変更 | 測定 2027-01-20 | [2026-12-23-T-101-sc-entry.md](2026-12-23-T-101-sc-entry.md) |
 | T-100 | 2026-12-23 | 施策 | IPA新制度, 正式名称, 20時間コース | `/course/pd-m/`・`/course/pd-d/`・`/course/pd-s/`（27ページ） | 旧名称を MG・DA・SY に統一（URL は維持）。科目A-1・試験時間・開始時期の説明も更新 | — | [2026-12-23-T-100-pd-course-rename.md](2026-12-23-T-100-pd-course-rename.md) |
 | T-99 | 2026-12-23 | 施策 | 入口の例題, EntryCheck, 20時間コース, IPA新制度 | `/method/mg-exam-study-start/`、`/method/da-exam-study-start/`、`/method/sy-exam-study-start/` | 高度情報技術試験（旧PD）3区分に、例題5問の結果からコースの節へ進む入口記事を新規公開。測定 2027-01-20 | HQ の 2026-12-23-course-entry-* | [2026-12-23-T-99-advanced-it-entry.md](2026-12-23-T-99-advanced-it-entry.md) |
 | T-98 | 2026-12-23 | 施策 | IPA新制度, 試験要綱 | `/trend/ipa-2027-restructuring/`、`/course/pd-d/`（FAQ） | DM100分・50問、MG/DA/SY、開始時期と公式引用を訂正。PD-DのFAQの試験時間も訂正・本番確認 | .workspace/codex/reports/2026-12-23-T-98.md・HQ公開前GSC | [2026-12-23-T-98-ipa-2027-correction.md](2026-12-23-T-98-ipa-2027-correction.md) |
