@@ -33,6 +33,11 @@ export interface EntryCheckData {
   /** 「できそう」がなく「まだ難しい」だけのとき */
   hardNext: EntryNext;
   allCorrectNext: EntryNext;
+  /**
+   * 指定すると、自己評価を聞かずに正解数だけで行き先を決める。
+   * 全問正解は allCorrectNext、この数以上は間違えた問題の節（priority 順）、未満は hardNext
+   */
+  sectionMinCorrect?: number;
   note: string;
 }
 
@@ -41,7 +46,8 @@ type SelfCheck = 'can' | 'hard';
 
 /** 入口の記事に置く確認問題。採点のあと、次の一歩を1つだけ案内する */
 export default function EntryCheck({ data }: { data: EntryCheckData }) {
-  const { examId, questions, verdicts } = data;
+  const { examId, questions, verdicts, sectionMinCorrect } = data;
+  const byScore = sectionMinCorrect !== undefined;
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [selfChecks, setSelfChecks] = useState<Record<string, SelfCheck>>({});
   const [graded, setGraded] = useState(false);
@@ -55,7 +61,8 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
   const isCorrect = (q: EntryQuestion) => answers[q.id] === q.correctLabel;
   const answeredCount = Object.keys(answers).length;
   const missed = questions.filter((q) => !isCorrect(q));
-  const remaining = missed.filter((q) => !selfChecks[q.id]).length;
+  const correctCount = questions.length - missed.length;
+  const remaining = byScore ? 0 : missed.filter((q) => !selfChecks[q.id]).length;
 
   const groups = useMemo(() => [...new Set(questions.flatMap((q) => (q.group ? [q.group] : [])))], [questions]);
 
@@ -70,14 +77,19 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
     setGraded(true);
     trackEvent('quiz_complete', {
       ...params,
-      correct_count: questions.length - missed.length,
+      correct_count: correctCount,
       total_count: questions.length,
     });
   };
 
   const getNext = (): EntryNext => {
     if (missed.length === 0) return data.allCorrectNext;
-    const can = missed.filter((q) => selfChecks[q.id] === 'can').sort((a, b) => a.priority - b.priority);
+    const candidates = byScore
+      ? correctCount >= sectionMinCorrect
+        ? missed
+        : []
+      : missed.filter((q) => selfChecks[q.id] === 'can');
+    const can = [...candidates].sort((a, b) => a.priority - b.priority);
     return can.length > 0 ? can[0].next : data.hardNext;
   };
   const next = graded && remaining === 0 ? getNext() : null;
@@ -97,7 +109,13 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
               </legend>
               {[...q.choices, { label: UNKNOWN, text: 'わからない' }].map((c) => {
                 const selected = answers[q.id] === c.label;
-                const state = !graded ? '' : c.label === q.correctLabel ? ' ec-ok' : selected && !unknown ? ' ec-ng' : '';
+                const state = !graded
+                  ? ''
+                  : c.label === q.correctLabel
+                    ? ' ec-ok'
+                    : selected && !unknown
+                      ? ' ec-ng'
+                      : '';
                 return (
                   <label class={`ec-choice${selected ? ' ec-selected' : ''}${state}`} key={c.label}>
                     <input
@@ -128,7 +146,7 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
                   </p>
                   {correct ? (
                     <p class="ec-verdict">{verdicts.correct}</p>
-                  ) : (
+                  ) : byScore ? null : (
                     <>
                       <p id={`${examId}-${q.id}-self`}>この解説で、自分でも説明できそうですか。</p>
                       <div class="ec-self" role="group" aria-labelledby={`${examId}-${q.id}-self`}>
@@ -168,7 +186,8 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
         {graded && (
           <div class="ec-summary">
             <p class="ec-score">
-              {questions.length}問中{questions.length - missed.length}問正解
+              {questions.length}問中{correctCount}問正解
+              {byScore && `（正答率${Math.round((correctCount / questions.length) * 100)}%）`}
             </p>
             {groups.length > 1 && (
               <ul>

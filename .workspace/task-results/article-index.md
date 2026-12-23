@@ -1,11 +1,12 @@
 # Syllabus Hack Article Index
 
-Generated on: 2026/12/23 16:18:19
+Generated on: 2026/12/23 16:55:20
 
 | Publish Date | Category | Title | Tags | Path |
 | :--- | :--- | :--- | :--- | :--- |
 | 2026-12-23 | method | 高度情報技術データ・AI試験の勉強法｜例題5問でSQL・統計・AIの始点を選ぶ | 高度情報技術データ・AI試験, IPA, 練習問題, SQL | `src/data/post/method/da-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術マネジメント試験の勉強は何から？例題5問で最初の章を決める | 高度情報技術マネジメント試験, IPA, 練習問題, 勉強法 | `src/data/post/method/mg-exam-study-start/index.mdx` |
+| 2026-12-23 | method | 情報処理安全確保支援士は何から始める？例題5問で最初に読む章を決める | 情報処理安全確保支援士, IPA, 練習問題, セキュリティ | `src/data/post/method/sc-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術システム試験は何から始める？例題5問で苦手な層を見つける | 高度情報技術システム試験, IPA, 練習問題, システム開発 | `src/data/post/method/sy-exam-study-start/index.mdx` |
 | 2026-12-16 | method | 2級ボイラー技士の実技講習とは？実務経験なしで免許を取るまでの順番 | ボイラー技士, 講習, ビルメンテナンス | `src/data/post/method/boiler2-jitsugi-koushuu/index.md` |
 | 2026-12-16 | method | 2級土木施工管理技士の合格率と難易度｜第一次と第二次で分けて見る | 土木施工管理技士, 合格率, 難易度, 第一次検定, 第二次検定 | `src/data/post/method/doboku2-goukakuritsu/index.md` |

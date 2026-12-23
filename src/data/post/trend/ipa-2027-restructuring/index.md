@@ -142,7 +142,7 @@ CBTへの移行と、2027年度の区分再編は別の変更です。また、C
 
 区分が決まったら、冒頭の表にある各コースTOPから学習範囲を確認できます。IP・SG・DM・高度情報技術試験3区分は20時間コース、SCは章別に20時間を配分する学習コースです。
 
-高度情報技術試験の3区分は、コースのどの章から読むかを例題5問で決められます。[MGの例題](/method/mg-exam-study-start/)・[DAの例題](/method/da-exam-study-start/)・[SYの例題](/method/sy-exam-study-start/)から、受けたい区分を選んでください。
+高度情報技術試験の3区分は、コースのどの章から読むかを例題5問で決められます。[MGの例題](/method/mg-exam-study-start/)・[DAの例題](/method/da-exam-study-start/)・[SYの例題](/method/sy-exam-study-start/)から、受けたい区分を選んでください。支援士にも、[最初に読む章を決める例題5問](/method/sc-exam-study-start/)があります。
 
 コースは全体像をつかむ入口であり、20時間は合格までの総学習時間ではありません。
 
