@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-99 | 2026-12-23 | 施策 | 入口の例題, EntryCheck, 20時間コース, IPA新制度 | `/method/mg-exam-study-start/`、`/method/da-exam-study-start/`、`/method/sy-exam-study-start/` | 高度情報技術試験（旧PD）3区分に、例題5問の結果からコースの節へ進む入口記事を新規公開。測定 2027-01-20 | HQ の 2026-12-23-course-entry-* | [2026-12-23-T-99-advanced-it-entry.md](2026-12-23-T-99-advanced-it-entry.md) |
 | T-98 | 2026-12-23 | 施策 | IPA新制度, 試験要綱 | `/trend/ipa-2027-restructuring/`、`/course/pd-d/`（FAQ） | DM100分・50問、MG/DA/SY、開始時期と公式引用を訂正。PD-DのFAQの試験時間も訂正・本番確認 | .workspace/codex/reports/2026-12-23-T-98.md・HQ公開前GSC | [2026-12-23-T-98-ipa-2027-correction.md](2026-12-23-T-98-ipa-2027-correction.md) |
 | T-97 | 2026-12-21 | 施策 | 入口の5問, RouteCheck, FP, ずらした問い | `/method/fp-hub/` | 状況を聞く5問（2問目は「だれのお金を見るか」）を置き、受検資格・過去問10問・計算ドリル・知識を目的にする節・3か月計画へ | .workspace/admin-review/2026-12-21-T-97-fp-route-check.md | [2026-12-21-T-97-fp-route-check.md](2026-12-21-T-97-fp-route-check.md) |
 | T-37 | 2026-12-21 | 施策 | 筆者の判断, 生成AI用語DB, title | 用語DB、`/method/ip-discard-strategy/`、`portfolio-vs-cert`、`regional-salary-qualification-correlation` | AI法だけ confirmed、定期調査なし、「最短」は残す、任意の追記2件は見送り。schema を筆者の確認で確定できる形に直した | .workspace/data-set/genai-terms-db/ | [2026-12-21-T-37-author-decisions.md](2026-12-21-T-37-author-decisions.md) |
