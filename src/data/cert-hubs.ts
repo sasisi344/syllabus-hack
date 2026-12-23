@@ -69,7 +69,7 @@ export const certGroups: CertGroup[] = [
         description: `${name}の試験ガイド・関連記事`,
       })),
       {
-        name: 'プロフェッショナルデジタルスキル試験（仮称）',
+        name: '高度情報技術試験（MG・DA・SY）',
         href: '/method/ipa-2027-new-exam-hub/',
         description: '新設予定の試験。既存の新試験対策一覧で区分と教材を確認',
       },
