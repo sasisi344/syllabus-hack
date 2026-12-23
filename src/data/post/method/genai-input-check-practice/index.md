@@ -1,12 +1,12 @@
 ---
-publishDate: 2026-12-05T00:00:00Z
-lastmod: 2026-12-05
+publishDate: 2026-12-24T00:00:00Z
+lastmod: 2026-12-24
 title: '生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける'
 excerpt: '議事録や問い合わせメールを生成AIで要約する前に迷う会社員へ。中身・窓口・出力の行き先の3つを確かめる方法と、架空の社内資料6つを〇△×に仕分ける演習を、答えと理由つきでまとめます。'
 image: '~/data/post/method/genai-input-check-practice/cover.jpg'
 category: 'method'
 tags: ['生成AI', '生成AIパスポート', 'シャドーAI', '個人情報', '業務効率化']
-draft: true
+draft: false
 toc: true
 persona: '議事録や問い合わせ文を生成AIで要約したい会社員'
 knowledge:
@@ -222,7 +222,7 @@ IPAも、AI利用者向けの資料「AI利用者のためのセキュリティ�
 
 コースの全体は、[生成AIパスポート20時間コース](/course/genai-pass/)にあります。
 
-ほかの問題でも練習したいときは、[生成AI倫理クイズ](/app/genai-ethics-quiz/)を使えます。
+試験の勉強としてほかの章も確かめたいときは、[生成AIパスポートの例題5問](/method/genai-passport-study-start/)で、最初に読む章を決められます。シャドーAIなどの言葉の違いは、[生成AIパスポートの用語集](/theory/genai-passport-yougo/)で確かめられます。
 
 ## よくある質問
 

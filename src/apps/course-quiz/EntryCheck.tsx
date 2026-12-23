@@ -9,6 +9,8 @@ export interface EntryNext {
   label: string;
   text: string;
   courseId: string;
+  /** あわせて読む記事（当サイトの記事だけ） */
+  related?: { href: string; label: string }[];
 }
 
 export interface EntryQuestion {
@@ -218,6 +220,29 @@ export default function EntryCheck({ data }: { data: EntryCheckData }) {
                 >
                   {next.label}
                 </a>
+                {next.related && (
+                  <div class="ec-others">
+                    <p>あわせて読む</p>
+                    <ul>
+                      {next.related.map((r) => (
+                        <li key={r.href}>
+                          <a
+                            href={r.href}
+                            onClick={() =>
+                              trackEvent('entry_related_click', {
+                                course_id: next.courseId,
+                                quiz_mode: 'entry',
+                                link_url: r.href,
+                              })
+                            }
+                          >
+                            {r.label}
+                          </a>
+                        </li>
+                      ))}
+                    </ul>
+                  </div>
+                )}
               </div>
             ) : (
               <p>

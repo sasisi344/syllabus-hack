@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-10-26T00:00:00Z
-lastmod: 2026-12-16
+lastmod: 2026-12-23
 title: '生成AIパスポートに更新は必要？失効なし・更新テスト6,600円を受ける人'
 excerpt: '生成AIパスポートは更新しなくても失効しません。任意の「資格更新テスト」は6,600円（学生3,300円）で、申込は2027年5月31日まで。受けたほうがよい人と、受けずに新しい範囲だけ学ぶ方法を整理します。'
 image: '~/data/post/trend/genai-passport-renewal-test/cover.jpg'
@@ -200,7 +200,7 @@ AIの指摘は、シラバスの本文と照らしてから信じてください
 
 次は、追加項目を章ごとに確認できる[生成AIパスポート新シラバスで何が変わる？](/trend/genai-passport-2027-syllabus-changes/)を読んでみてください。
 
-まだ資格を持っていない人は、[生成AIパスポートとは？ITパスポートとの違い](/trend/what-is-genai-passport-exam/)から全体像を確認できます。
+まだ資格を持っていない人は、[生成AIパスポートとは？ITパスポートとの違い](/trend/what-is-genai-passport-exam/)から全体像を確認できます。勉強を始める人は、[何から始めるかを決める例題5問](/method/genai-passport-study-start/)もどうぞ。
 
 <strong>出典（2026年11月15日に再確認）</strong>
 

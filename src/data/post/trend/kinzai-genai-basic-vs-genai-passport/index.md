@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-12-15T00:00:00Z
-lastmod: 2026-12-15
+lastmod: 2026-12-23
 title: '金融生成AIベーシックと生成AIパスポートの違い｜どっちを受ける？'
 excerpt: '「金融生成AIパスポート」という名前の試験は見当たらず、金融生成AIベーシック（きんざい）と生成AIパスポート（GUGA）は別の試験です。主催・範囲・形式・受験料・受験の時期を比べ、どちらを受けるかを目的から決めます。'
 image: '~/data/post/trend/kinzai-genai-basic-vs-genai-passport/cover.jpg'
@@ -126,7 +126,7 @@ metadata:
 
 金融生成AIベーシックは、[オリジナルの練習問題10問](/method/kinzai-genai-basic-mondaishu/)で、三択の形と法令・リスクの問われ方を体験できます。解いてみて「仕事で気をつけていることと近い」と感じるなら、こちらが合っています。
 
-生成AIパスポートは、[生成AIパスポートとは](/trend/what-is-genai-passport-exam/)で、範囲と受験の判断基準を整理しています。
+生成AIパスポートは、[生成AIパスポートとは](/trend/what-is-genai-passport-exam/)で、範囲と受験の判断基準を整理しています。受けると決めたら、[例題5問で始める章を決める](/method/genai-passport-study-start/)ところから進めてください。
 
 ---
 
