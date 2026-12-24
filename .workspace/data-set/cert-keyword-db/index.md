@@ -36,9 +36,10 @@
 | `fintech-it`（予定） | 金融IT検定 | [fintech-it-kw-db.md](./fintech-it-kw-db.md) | **未作成**（段階戦略: trend記事→反応見てクラスター化） | KW-DB＋リサーチ完了（2026-07-12。materials: `data-set/fintech-it-research.md`） |
 | `kinzai-genai-basic` | 金融生成AIベーシック（きんざい） | [kinzai-genai-basic-kw-db.md](./kinzai-genai-basic-kw-db.md) | `trend/kinzai-genai-basic`（入口・子2本とも 2026-12-15 公開） | KW-DB＋競合実査（2026-12-15、hq:H-87） |
 | `dm` | データマネジメント試験（2027年新設・仮称） | [dm-kw-db.md](./dm-kw-db.md) | `course/dm/`（20時間コース、Hub記事は独立trendなし） | コース公開済み・週次流入が低迷したためKWリサーチ実施（2026-09-27）。PassDojo等の新興専門サイトが先行しクラスター構築済みと判明、サンプル問題記事が最優先候補 |
-| `common`（IPA 2027 横断） | IPA 2027年度 新試験制度（区分をまたぐ「新試験」「シラバス案」「サンプル問題」） | [ipa-2027-kw-db.md](./ipa-2027-kw-db.md) | 新規 `method/ipa-2027-new-exam-hub`（T-64、PD-D コースの後に公開） | 2026-11-14 実査。主KW「IPA 新試験 2027 対策」は中（ニュース・TAC）、「新シラバス 対策 教材」は低。区分ごとの教材の一覧は競合にない |
+| `common`（IPA 2027 横断） | IPA 2027年度 新試験制度（区分をまたぐ「新試験」「シラバス案」「サンプル問題」） | [ipa-2027-kw-db.md](./ipa-2027-kw-db.md) | 新規 `method/ipa-2027-new-exam-hub`（T-64、PD-D コースの後に公開） | 2026-11-14 実査。主KW「IPA 新試験 2027 対策」は中（ニュース・TAC）、「新シラバス 対策 教材」は低。区分ごとの教材の一覧は競合にない。「基本情報 2027」の QFO を 2026-12-24 に追記（新規の親1本 `trend/fe-2027-changes` を推奨） |
 | `genai-pass` | 生成AIパスポート（GUGA。2026-10-26新設） | [genai-pass-kw-db.md](./genai-pass-kw-db.md) | `trend/what-is-genai-passport-exam`（独立Hubなし。コース `course/genai-pass/` は予定（未着手）） | 新シラバス変更点・更新テストの2記事（2026-10-26）。難易度・落ちた・用語集は 2026-12-24 に公開 |
 | `g-kentei` | G検定（JDLA。2026-12-23新設） | [g-kentei-kw-db.md](./g-kentei-kw-db.md) | `method/g-kentei-hub` | 記事3本を指示書済み（T-105c） |
+| `common`（暫定） | Claude の認定資格（Anthropic。2026-12-24新設） | [claude-cert-kw-db.md](./claude-cert-kw-db.md) | なし（1本だけ。slug 案 `trend/claude-certification-personal`） | QFO・競合実査済み。個人は受けられないため、受けられない人の選び方に絞る。クラスター化しない |
 | `common`（暫定） | 日商PC検定（2026-10-26新設） | [nissho-pc-kw-db.md](./nissho-pc-kw-db.md) | なし（既存 `method/nissho-pc-kentei-ai-hack`） | KW実査・サジェスト確認済み。需要は「履歴書」「意味ない」「MOS比較」「何級から」に集中。「生成AI」はサジェスト0件で差別化の軸 |
 | `marketing` | マーケティング入門（非資格コース） | [marketing-kw-db.md](./marketing-kw-db.md) | コースTOPタイトル案 | 2026-11-18 最終更新。35候補すべて実査済み。主軸「マーケティング 入門 練習問題」、タイトル・description・全8章のKW案を作成 |
 
@@ -58,6 +59,7 @@
 | TOEIC、英語資格、リスニング、リーディング | `toeic`（未登録） | AI音声活用に差別化 |
 | 消防設備士、乙6、乙4、消火器、鑑別、ビルメン | `shobo-setsubi` | 実技（鑑別・記述式）×AI添削に差別化 |
 | 金融IT検定、勘定系、全銀ネット、フィンテック資格 | `fintech-it`（未登録） | 過去問ゼロ→シラバス用語×AI対話学習に差別化 |
+| Claude 資格、Anthropic 資格、Claude 認定資格、Claude Certified Architect | `common`（暫定） | 「Claude で資格を勉強する」（P10）とは意図が別 |
 | 金融生成AIベーシック、金融生成AIパスポート、生成AI 金融 資格 | `kinzai-genai-basic` | 生成AIパスポートとの取り違えが多い→違いを明記。出題はリスク・法令が中心 |
 
 ---
@@ -87,5 +89,5 @@
 
 ---
 
-**最終更新**: 2026-12-23（g-kentei-kw-db.md を新設）／2026-11-18（marketing-kw-db.md を新設）／2026-11-14（IPA 2027 横断の ipa-2027-kw-db.md を新設）/2026-10-26（日商PC検定の nissho-pc-kw-db.md を新設）/2026-10-21（aws-kw-db に CCNAサブネット計算の実査行を追記）／2026-10-06（aws-kw-db に P3/P2/P4 実査行を追記）／2026-09-27（P10「資格名×AI」横断リサーチ → [p10-ai-query-research-2026-09.md](./p10-ai-query-research-2026-09.md)。boki/takken/aws/fp/denkenのDBにP10行を追記）
+**最終更新**: 2026-12-24（claude-cert-kw-db.md を新設、ipa-2027-kw-db.md に「基本情報 2027」の QFO を追記）／2026-12-24（資格をまたぐトレンドKWの需要調査 → [trend-kw-research-2026-12.md](../trend-kw-research-2026-12.md)）／2026-12-23（g-kentei-kw-db.md を新設）／2026-11-18（marketing-kw-db.md を新設）／2026-11-14（IPA 2027 横断の ipa-2027-kw-db.md を新設）/2026-10-26（日商PC検定の nissho-pc-kw-db.md を新設）/2026-10-21（aws-kw-db に CCNAサブネット計算の実査行を追記）／2026-10-06（aws-kw-db に P3/P2/P4 実査行を追記）／2026-09-27（P10「資格名×AI」横断リサーチ → [p10-ai-query-research-2026-09.md](./p10-ai-query-research-2026-09.md)。boki/takken/aws/fp/denkenのDBにP10行を追記）
 **次回リサーチ候補**: 消防設備士スポーク2本（鑑別×AI／落ちた原因）、金融IT検定 第1弾trend記事、TOEIC Hub 新設（ユーザー判断待ち）、GSCクエリCSVとの突合

@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-107 | 2026-12-24 | 施策 | IPA, 2027年新制度, 高度情報技術試験, シラバス案, 再開日, トレンドKW | `/trend/syllabus-ai-knowledge-introduction/`・`/method/cbt-2026-syllabus-complete-guide/`・`/method/ipa-2027-new-exam-hub/`・`/method/advanced-ipa-hub/` ほか計32ページ | 12/22・12/23 の IPA の公表に合わせて、開始時期・試験名・再開日・版を直した | trend-kw-research-2026-12.md | [2026-12-24-T-107-ipa-2027-official.md](2026-12-24-T-107-ipa-2027-official.md) |
 | T-104 | 2026-12-24 | 施策 | G検定, 模擬試験, 入口の例題, EntryCheck, 20時間コース, 計算問題, 時間配分, 会場試験 | `/method/g-kentei-study-start/`・`/method/g-kentei-calculation-problems/`・`/method/g-kentei-time-management/`・`/method/g-kentei-online-vs-onsite/`・`/app/g-kentei-mock-exam/`・`/course/g-kentei/` | 新規4本、模擬試験を100問・2つの形に、コース8章を補強して公開（T-102・T-105・T-106 を含む） | 測定 2027-01-21 | [2026-12-24-T-104-g-kentei-articles.md](2026-12-24-T-104-g-kentei-articles.md) |
 | T-88 | 2026-12-24 | 施策 | 応用情報, 捨て問, EntryCheck, 入口の例題 | `/method/ap-discard-strategy/`、子の記事4本 | 捨てたくなる型の5問を置き、子の記事4本からリンク | 測定 2027-01-21 | [2026-12-24-T-88-ap-entry-check.md](2026-12-24-T-88-ap-entry-check.md) |
 | T-103 | 2026-12-24 | 施策 | 生成AIパスポート, 入口の例題, EntryCheck, 用語集, 合格率 | `/method/genai-passport-study-start/`・`/trend/genai-passport-nanido/`・`/method/genai-passport-ochita/`・`/theory/genai-passport-yougo/`・`/method/genai-input-check-practice/` | 新規5本を公開し、コース・既存記事と相互にリンク。T-35 の用語解説8本は用語集に統合 | 測定 2027-01-21 | [2026-12-24-T-103-genai-passport-articles.md](2026-12-24-T-103-genai-passport-articles.md) |
