@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-10-03T00:00:00Z
-lastmod: 2026-12-15
+lastmod: 2026-12-24
 title: 'ITパスポートの勉強ノートはNotebookLMで作る｜問題集を自作し手書きで解く'
 excerpt: 'ITパスポートの勉強ノートは、まとめをNotebookLMに任せ、手で書くのは間違えた問題と用語の言い換えに絞ります。問題集を買う余裕がなくても、公式シラバスと公開の過去問があれば、NotebookLMで自分専用の問題集を無料で作れます。印刷して手書きで解く方法と、テキストから出題アプリを作る方法を、ITパスポートで試します。'
 image: '~/data/post/method/notebooklm-ip-study-hack/cover.jpg'
@@ -109,7 +109,7 @@ ITパスポートは、総合で600点以上に加えて、各分野の評価点
 
 PDFが読み込みにくいときは、[シラバスPDFを使いやすいテキストにする方法](/method/notebooklm-features-guide/)を使うと、読み込み精度が上がります。
 
-2026年度の現行Ver.6.5と2027年度向けの案Ver.0.1は、ノートブックを分けます。同じ用語でも分類が変わるため、資料名・版・該当ページをメモし、案を現行の確定範囲と混ぜないでください。[IPAのシラバス案](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20260630.html)
+2026年度の現行Ver.6.5と2027年4月からの新制度向けの案Ver.2.0.2は、ノートブックを分けます。同じ用語でも分類が変わるため、資料名・版・該当ページをメモし、案を現行の確定範囲と混ぜないでください。[IPAのシラバス案](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20260630.html)
 
 ```mermaid
 flowchart TD

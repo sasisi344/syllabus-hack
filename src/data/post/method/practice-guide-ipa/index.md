@@ -2,7 +2,7 @@
 title: 'IPA試験のAI勉強法まとめ｜学習の段階と試験区分から、読む記事を選ぶ'
 image: ~/data/post/method/common-cover.png
 publishDate: 2026-03-10T00:00:00Z
-lastmod: 2026-11-26
+lastmod: 2026-12-24
 category: method
 toc: true
 tags: ['学習法', 'ChatGPT', 'Claude', 'Gemini', 'NotebookLM']
@@ -94,7 +94,7 @@ flowchart TD
 | 応用情報・高度試験 | [IPA資格の高難易度対策](/method/advanced-ipa-hub/) | [応用情報の科目B（旧午後）・記述式をAIで対策するプロンプト集](/method/ap-pm-descriptive-ai-prompts/) |
 | 2027年からの新試験 | [新IPA試験の勉強法](/method/new-ipa-exam-study-strategy/) | 上の各区分の記事を併用 |
 
-2026年11月時点の[IPAの案内](https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html)では、ITパスポート・情報セキュリティマネジメント・基本情報は2026年12月28日から一時休止し、2027年1月下旬に再開予定です。年内に受ける場合は12月27日までに受験してください。
+2026年12月23日の[IPAの案内](https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html)では、ITパスポート・情報セキュリティマネジメント・基本情報は2026年12月28日から一時休止し、2027年1月19日に再開する予定です。申込の受付はITパスポートが1月12日、情報セキュリティマネジメントと基本情報が1月15日に始まります。年内に受ける場合は12月27日までに受験してください。
 
 生成AIの使い方を試験別のプロンプトで知りたい人は、[GeminiでIT資格試験を勉強する方法](/method/gemini-cert-complete/)も参考になります。
 

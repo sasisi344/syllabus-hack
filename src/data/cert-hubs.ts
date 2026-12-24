@@ -74,7 +74,7 @@ export const certGroups: CertGroup[] = [
         description: '新設予定の試験。既存の新試験対策一覧で区分と教材を確認',
       },
       {
-        name: 'データマネジメント試験（仮称）',
+        name: 'データマネジメント試験',
         href: '/method/ipa-2027-new-exam-hub/',
         description: '新設予定の試験。既存の新試験対策一覧で区分と教材を確認',
         courseHref: '/course/dm/',

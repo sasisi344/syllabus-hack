@@ -1,7 +1,7 @@
 ---
 draft: false
 publishDate: 2026-04-11T00:00:00Z
-lastmod: 2026-12-23
+lastmod: 2026-12-24
 title: IPA試験2027年度の新制度｜8区分の変更点と受ける試験の選び方
 excerpt: IPA試験2027年度の新制度で何が変わるか、2026年12月22日公表の試験要綱に基づき8区分の試験時間・出題数を整理。DMの100分・50問への変更と高度情報技術試験の正式名称、学習の入口を紹介します。
 persona: IT資格の全貌を把握したい将来志向のビジネスパーソン・学生
@@ -62,7 +62,11 @@ IPAはDMについて、2026年3月公表の案からの変更を明記してい�
 
 DMの時間・問題数は変更されましたが、SGは120分・60問のままです。DMの模擬演習を組む場合は、科目A・B合わせて100分を目安にしましょう。
 
-新制度の開始時期はIP・SG・FEが2027年4月予定、DM・MG・DA・SY・SCは2027年秋以降の見込みです。具体的な実施日・申込方法は未公表です。これは2027年1月の現行CBT再開とは別の話です。[IPAの開始時期と今後の予定](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html)
+新制度の開始時期はIP・SG・FEが2027年4月予定、DM・MG・DA・SY・SCは2027年秋以降の見込みです。具体的な実施日・申込方法は未公表です。
+
+今の制度のIP・SG・FEは、2026年12月28日から休止し、2027年1月19日に再開する予定です。1月の受付では4月の日も選べますが、4月以降は新制度の問題になります。今の範囲で受けたい人は、3月までの日を選んでください。[IPA・2027年1月以降の実施予定](https://www.ipa.go.jp/shiken/2026/cbt-202701-yotei.html)
+
+[IPAの開始時期と今後の予定](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html)
 
 なお、<strong>FEの20時間コースは準備中</strong>です。高度情報技術試験・SCの<strong>科目A-1（共通知識）は各コースの範囲外</strong>なので、専門分野のコースを終えても試験全体の対策が済むわけではありません。
 
@@ -104,9 +108,9 @@ FEとの違いは、学ぶ目的です。DMがデータ・AIの利活用に必�
 
 SG・FEでは、科目Aの出題範囲体系と科目Bの出題範囲の一部を変更します。ただしIPAの注釈では、技術動向などに合わせた表記の変更等であり、<strong>試験で問う知識・技能の範囲そのものは変わらない</strong>とされています。[IPAの注釈1](https://www.ipa.go.jp/shiken/syllabus/henkou/2025/20260331.html)
 
-SGのシラバス案Ver.0.1は2026年9月30日に掲載されました。試験時間は科目A・B合わせて120分、出題数は科目A48問・科目B12問で、現行のSG（120分・60問）と同じ組み立てです。[IPAの新試験制度の出題構成](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html)・[IPA「SGの試験時間・出題数」](https://www.ipa.go.jp/shiken/kubun/sg.html)
+SGのシラバス案は2026年9月30日に掲載され、12月22日にVer.2.0.2へ更新されました。試験時間は科目A・B合わせて120分、出題数は科目A48問・科目B12問で、現行のSG（120分・60問）と同じ組み立てです。[IPAの新試験制度の出題構成](https://www.ipa.go.jp/shiken/syllabus/henkou/2026/20261222.html)・[IPA「SGの試験時間・出題数」](https://www.ipa.go.jp/shiken/kubun/sg.html)
 
-SGのシラバスの変更点を細かく知りたいときは、現行Ver.4.1と案Ver.0.1の違い、生成AIに関わる項目の増え方を[SGシラバスの変更点](/trend/sg-syllabus-latest-change-guide/)で確認できます。
+SGのシラバスの変更点を細かく知りたいときは、現行Ver.4.1と新しい案の違い、生成AIに関わる項目の増え方を[SGシラバスの変更点](/trend/sg-syllabus-latest-change-guide/)で確認できます。
 
 SCも科目Aの出題範囲体系を変更し、その変更には同趣旨の注釈があります。一方、科目Bはマネジメント分野の強化などを含む範囲変更に加え、出題形式も変更し、試験時間も見直す予定です。[IPAのSC変更内容・注釈2](https://www.ipa.go.jp/shiken/syllabus/henkou/2025/20260331.html)
 
@@ -122,7 +126,7 @@ CBTへの移行と、2027年度の区分再編は別の変更です。また、C
 
 今年受けるか新制度を待つかは[CBT化と2027年度新制度の判断ガイド](/method/cbt-2026-syllabus-complete-guide/)、2026年度の申込みは[CBT日程・申込ガイド](/trend/ipa-2026-cbt-schedule-guide/)で確認できます。
 
-生成AIについては、DA（旧PD-D）のシラバス案にRAG（外部情報を参照して生成する仕組み）やプロンプトエンジニアリングなどが記載されています。従来の試験名だけで教材を選ばず、受けたい区分の案で扱う内容を確かめましょう。[IPAのPD-Dシラバス案 Ver.0.1](https://www.ipa.go.jp/shiken/syllabus/minaoshi/rqr7mi000000e2t4-att/syllabus_pd-d_ver0_1.pdf)
+生成AIについては、DA（旧PD-D）のシラバス案にRAG（外部情報を参照して生成する仕組み）やプロンプトエンジニアリングなどが記載されています。従来の試験名だけで教材を選ばず、受けたい区分の案で扱う内容を確かめましょう。[IPAのDAシラバス案 Ver.2.0.2](https://www.ipa.go.jp/shiken/syllabus/dbu78f00000060d7-att/syllabus_da_ver2_0_2.pdf)
 
 ## 立場別に、どの区分から受けるか
 
