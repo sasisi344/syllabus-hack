@@ -3,23 +3,23 @@
     "id": "sc-course-ch6-1",
     "text": "脅威情報を組織間で機械可読な形式で自動的にやり取りするための代表的な手順はどれか。",
     "choices": [
-      { "label": "ア", "text": "TAXII" },
+      { "label": "ア", "text": "IoC" },
       { "label": "イ", "text": "OSINT" },
-      { "label": "ウ", "text": "IoC" },
+      { "label": "ウ", "text": "TAXII" },
       { "label": "エ", "text": "TLP" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch6-2",
     "text": "どれだけの時間・どれだけのデータ損失まで許容するかを定め、復旧設計の基準とする指標の組み合わせはどれか。",
     "choices": [
-      { "label": "ア", "text": "RTO・RPO" },
+      { "label": "ア", "text": "FRR・FAR" },
       { "label": "イ", "text": "ALE・SLE" },
-      { "label": "ウ", "text": "FRR・FAR" },
+      { "label": "ウ", "text": "RTO・RPO" },
       { "label": "エ", "text": "MTTR・MTBF" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch6-3",
@@ -36,12 +36,12 @@
     "id": "sc-course-ch6-4",
     "text": "3つのデータコピーを2種類の媒体に保存し、うち1つを遠隔地に保管するバックアップの基本原則はどれか。",
     "choices": [
-      { "label": "ア", "text": "3-2-1ルール" },
+      { "label": "ア", "text": "カナリアファイル" },
       { "label": "イ", "text": "WORM機能" },
-      { "label": "ウ", "text": "カナリアファイル" },
+      { "label": "ウ", "text": "3-2-1ルール" },
       { "label": "エ", "text": "暗号化挙動検知" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch6-5",
@@ -58,44 +58,44 @@
     "id": "sc-course-ch6-6",
     "text": "端末（エンドポイント）の異常を検知し、対応（隔離・調査）まで行うセキュリティ製品はどれか。",
     "choices": [
-      { "label": "ア", "text": "EDR（Endpoint Detection and Response）" },
+      { "label": "ア", "text": "WAF（Web Application Firewall）" },
       { "label": "イ", "text": "SIEM（Security Information and Event Management）" },
       { "label": "ウ", "text": "SOAR（Security Orchestration, Automation and Response）" },
-      { "label": "エ", "text": "WAF（Web Application Firewall）" }
+      { "label": "エ", "text": "EDR（Endpoint Detection and Response）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch6-7",
     "text": "社内外を問わず、すべての通信を都度検証することを前提にした、境界防御に代わるネットワークセキュリティの考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "ゼロトラストの実装技術" },
-      { "label": "イ", "text": "検疫ネットワーク" },
+      { "label": "ア", "text": "検疫ネットワーク" },
+      { "label": "イ", "text": "ゼロトラストの実装技術" },
       { "label": "ウ", "text": "MACアドレスフィルタリング" },
       { "label": "エ", "text": "DHCPスヌーピング" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch6-8",
     "text": "送信元メールアドレスのなりすましを防ぐための送信ドメイン認証の技術に該当しないものはどれか。",
     "choices": [
-      { "label": "ア", "text": "S/MIME" },
+      { "label": "ア", "text": "DMARC" },
       { "label": "イ", "text": "SPF" },
       { "label": "ウ", "text": "DKIM" },
-      { "label": "エ", "text": "DMARC" }
+      { "label": "エ", "text": "S/MIME" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch6-9",
     "text": "クラウドサービスの利用状況を可視化し、シャドーITの検出やアクセス制御を行う仕組みはどれか。",
     "choices": [
-      { "label": "ア", "text": "CASB（Cloud Access Security Broker）" },
-      { "label": "イ", "text": "CSPM（Cloud Security Posture Management）" },
+      { "label": "ア", "text": "CSPM（Cloud Security Posture Management）" },
+      { "label": "イ", "text": "CASB（Cloud Access Security Broker）" },
       { "label": "ウ", "text": "CWPP（Cloud Workload Protection Platform）" },
       { "label": "エ", "text": "SASE（Secure Access Service Edge）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   }
 ]

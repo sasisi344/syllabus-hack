@@ -14,34 +14,34 @@
     "id": "sc-course-ch11-2",
     "text": "トランザクションが満たすべき原子性・一貫性・独立性・永続性という4つの性質の総称はどれか。",
     "choices": [
-      { "label": "ア", "text": "ACID特性" },
+      { "label": "ア", "text": "SOLID" },
       { "label": "イ", "text": "CIA（機密性・完全性・可用性）" },
-      { "label": "ウ", "text": "SOLID" },
+      { "label": "ウ", "text": "ACID特性" },
       { "label": "エ", "text": "結果整合性" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch11-3",
     "text": "分散システムにおいて、更新が即座に全拠点へ反映されなくても、最終的に一致すればよいとする考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "結果整合性" },
+      { "label": "ア", "text": "ACID特性" },
       { "label": "イ", "text": "2相コミットメント" },
       { "label": "ウ", "text": "デッドロック" },
-      { "label": "エ", "text": "ACID特性" }
+      { "label": "エ", "text": "結果整合性" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch11-4",
     "text": "システム開発の共通フレームにおいて、機能を独立したサービスに分割し、それぞれを個別にデプロイできるようにするアーキテクチャはどれか。",
     "choices": [
-      { "label": "ア", "text": "マイクロサービスアーキテクチャ" },
-      { "label": "イ", "text": "レイヤードアーキテクチャ" },
+      { "label": "ア", "text": "レイヤードアーキテクチャ" },
+      { "label": "イ", "text": "マイクロサービスアーキテクチャ" },
       { "label": "ウ", "text": "MVC" },
       { "label": "エ", "text": "クリーンアーキテクチャ" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch11-5",
@@ -58,22 +58,22 @@
     "id": "sc-course-ch11-6",
     "text": "許容できる障害の余地をあらかじめ数値化しておき、その範囲内でリリース頻度を判断する、SREの考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "エラーバジェット" },
+      { "label": "ア", "text": "継続的デリバリー（CD）" },
       { "label": "イ", "text": "カオスエンジニアリング" },
       { "label": "ウ", "text": "オブザーバビリティ" },
-      { "label": "エ", "text": "継続的デリバリー（CD）" }
+      { "label": "エ", "text": "エラーバジェット" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch11-7",
     "text": "環境の変化（OSやミドルウェアのバージョンアップなど）に対応するために行う保守の種類はどれか。",
     "choices": [
-      { "label": "ア", "text": "適応保守" },
+      { "label": "ア", "text": "改良保守" },
       { "label": "イ", "text": "是正保守" },
-      { "label": "ウ", "text": "改良保守" },
+      { "label": "ウ", "text": "適応保守" },
       { "label": "エ", "text": "予防保守" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   }
 ]

@@ -14,66 +14,66 @@
     "id": "sc-course-ch3-2",
     "text": "1つの対策が破られても、次の対策で防御できるように何重にも防御層を重ねる設計思想はどれか。",
     "choices": [
-      { "label": "ア", "text": "多層防御（Defense in Depth）" },
-      { "label": "イ", "text": "セキュア・バイ・デフォルト" },
+      { "label": "ア", "text": "セキュア・バイ・デフォルト" },
+      { "label": "イ", "text": "多層防御（Defense in Depth）" },
       { "label": "ウ", "text": "最小権限の原則" },
       { "label": "エ", "text": "フェイルセーフ／フェイルセキュア" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch3-3",
     "text": "クラウドサービスの利用において、どこまでを事業者が守り、どこからを利用者が守るのかを明確にする考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "クラウドサービスの責任共有モデル" },
+      { "label": "ア", "text": "情報資産台帳" },
       { "label": "イ", "text": "利用者アクセス権の管理" },
-      { "label": "ウ", "text": "情報資産台帳" },
+      { "label": "ウ", "text": "クラウドサービスの責任共有モデル" },
       { "label": "エ", "text": "リスクマネジメント（JIS Q 31000）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch3-4",
     "text": "単一損失予想額（SLE）が100万円、年間発生率（ARO）が0.5（2年に1回発生）のとき、年間予想損失額（ALE）はどれか。",
     "choices": [
-      { "label": "ア", "text": "50万円" },
+      { "label": "ア", "text": "150万円" },
       { "label": "イ", "text": "100万円" },
-      { "label": "ウ", "text": "150万円" },
+      { "label": "ウ", "text": "50万円" },
       { "label": "エ", "text": "200万円" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch3-5",
     "text": "発生可能性と影響度の2軸でリスクの大きさを可視化する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "リスクマトリックス" },
+      { "label": "ア", "text": "リスク対応計画" },
       { "label": "イ", "text": "リスク登録簿" },
       { "label": "ウ", "text": "リスクコミュニケーション" },
-      { "label": "エ", "text": "リスク対応計画" }
+      { "label": "エ", "text": "リスクマトリックス" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch3-6",
     "text": "対策コストが見合わないと判断し、リスクをそのまま受け入れるリスク対応の選択肢はどれか。",
     "choices": [
-      { "label": "ア", "text": "リスク保有（受容）" },
-      { "label": "イ", "text": "リスク回避" },
+      { "label": "ア", "text": "リスク回避" },
+      { "label": "イ", "text": "リスク保有（受容）" },
       { "label": "ウ", "text": "リスク低減（軽減）" },
       { "label": "エ", "text": "リスク移転（共有）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch3-7",
     "text": "対策を講じた後も組織に残り続けるリスクを何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "残留リスク" },
+      { "label": "ア", "text": "地政学的リスク" },
       { "label": "イ", "text": "リスク源" },
       { "label": "ウ", "text": "オペレーショナルリスク" },
-      { "label": "エ", "text": "地政学的リスク" }
+      { "label": "エ", "text": "残留リスク" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   }
 ]

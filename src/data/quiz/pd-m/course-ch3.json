@@ -3,34 +3,34 @@
     "id": "pd-m-ch3-1",
     "text": "顧客を最終購買日・購買頻度・購買金額の3軸で分類し、優良顧客の特定に用いる分析手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "RFM分析" },
+      { "label": "ア", "text": "STP分析" },
       { "label": "イ", "text": "PEST分析" },
-      { "label": "ウ", "text": "STP分析" },
+      { "label": "ウ", "text": "RFM分析" },
       { "label": "エ", "text": "コンジョイント分析" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "pd-m-ch3-2",
     "text": "「解決すべき課題と解決策が噛み合っているか」を検証する概念と、「製品が市場に受け入れられているか」を検証する概念の組み合わせとして正しいものはどれか。",
     "choices": [
-      { "label": "ア", "text": "プロブレムソリューションフィット（PSF）とプロダクトマーケットフィット（PMF）" },
+      { "label": "ア", "text": "MRDとPRD" },
       { "label": "イ", "text": "プロダクトマーケットフィット（PMF）とプロブレムソリューションフィット（PSF）" },
-      { "label": "ウ", "text": "MRDとPRD" },
+      { "label": "ウ", "text": "プロブレムソリューションフィット（PSF）とプロダクトマーケットフィット（PMF）" },
       { "label": "エ", "text": "RICEとICE" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "pd-m-ch3-3",
     "text": "システム全体の生産性を制約している工程（ボトルネック）に着目して改善する考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "制約条件理論（TOC）" },
-      { "label": "イ", "text": "ECRSの原則" },
+      { "label": "ア", "text": "ECRSの原則" },
+      { "label": "イ", "text": "制約条件理論（TOC）" },
       { "label": "ウ", "text": "SECIモデル" },
       { "label": "エ", "text": "リーンキャンバス" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "pd-m-ch3-4",
@@ -47,11 +47,11 @@
     "id": "pd-m-ch3-5",
     "text": "広告が実際に人の目に触れる適切な場所・状況で配信されたかを第三者が検証する仕組みはどれか。",
     "choices": [
-      { "label": "ア", "text": "アドベリフィケーション" },
+      { "label": "ア", "text": "カテゴリーエントリーポイント" },
       { "label": "イ", "text": "ブランドセーフティ" },
       { "label": "ウ", "text": "ソーシャルリスニング" },
-      { "label": "エ", "text": "カテゴリーエントリーポイント" }
+      { "label": "エ", "text": "アドベリフィケーション" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   }
 ]

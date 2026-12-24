@@ -14,67 +14,67 @@
     "id": "sc-course-ch5-2",
     "text": "問題の発生前に防ぐ、発生を見つける、発生後に是正するという3つに分類される考え方はどれか。",
     "choices": [
-      { "label": "ア", "text": "管理策タイプ（予防・検知・是正）" },
-      { "label": "イ", "text": "リスク対応の選択肢" },
+      { "label": "ア", "text": "リスク対応の選択肢" },
+      { "label": "イ", "text": "管理策タイプ（予防・検知・是正）" },
       { "label": "ウ", "text": "管理策タイプ（組織的・人的・物理的・技術的）" },
       { "label": "エ", "text": "情報セキュリティガバナンス" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch5-3",
     "text": "1人の担当者に権限が集中しないよう、業務のプロセスを複数人・複数部門に分担させる管理策はどれか。",
     "choices": [
-      { "label": "ア", "text": "職務の分離" },
+      { "label": "ア", "text": "特権的アクセス権" },
       { "label": "イ", "text": "管理層の責任" },
       { "label": "ウ", "text": "アクセス制御" },
-      { "label": "エ", "text": "特権的アクセス権" }
+      { "label": "エ", "text": "職務の分離" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch5-4",
     "text": "委託先や取引先との契約段階からセキュリティ要件を盛り込む考え方に最も関連が深い管理策はどれか。",
     "choices": [
-      { "label": "ア", "text": "供給者との合意における情報セキュリティの取扱い" },
-      { "label": "イ", "text": "職務の分離" },
+      { "label": "ア", "text": "職務の分離" },
+      { "label": "イ", "text": "供給者との合意における情報セキュリティの取扱い" },
       { "label": "ウ", "text": "情報の分類" },
       { "label": "エ", "text": "資産の返却" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch5-5",
     "text": "入社時のセキュリティ教育や退職時の情報管理など、人に起因するリスクへの対策を何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "人的管理策" },
+      { "label": "ア", "text": "技術的管理策" },
       { "label": "イ", "text": "物理的管理策" },
-      { "label": "ウ", "text": "技術的管理策" },
+      { "label": "ウ", "text": "人的管理策" },
       { "label": "エ", "text": "組織的管理策" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch5-6",
     "text": "離席時に書類やPC画面を放置せず、机上や画面をクリアな状態に保つ物理的管理策はどれか。",
     "choices": [
-      { "label": "ア", "text": "クリアデスク・クリアスクリーン" },
+      { "label": "ア", "text": "サポートユーティリティ" },
       { "label": "イ", "text": "物理的セキュリティ境界" },
-      { "label": "ウ", "text": "サポートユーティリティ" },
+      { "label": "ウ", "text": "クリアデスク・クリアスクリーン" },
       { "label": "エ", "text": "ケーブル配線のセキュリティ" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch5-7",
     "text": "複数システムのログを正しく突き合わせて分析するために必要な、技術的管理策の1つはどれか。",
     "choices": [
-      { "label": "ア", "text": "クロックの同期" },
+      { "label": "ア", "text": "データマスキング" },
       { "label": "イ", "text": "構成管理" },
       { "label": "ウ", "text": "容量・能力の管理" },
-      { "label": "エ", "text": "データマスキング" }
+      { "label": "エ", "text": "クロックの同期" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch5-8",

@@ -3,34 +3,34 @@
     "id": "sc-course-ch2-1",
     "text": "データを暗号化するだけでなく、支払いに応じなければ漏えいさせると脅す、近年主流のランサムウェア攻撃の手口はどれか。",
     "choices": [
-      { "label": "ア", "text": "二重恐喝（多重恐喝）" },
+      { "label": "ア", "text": "RaaS（Ransomware as a Service）" },
       { "label": "イ", "text": "イニシャルアクセスブローカー" },
       { "label": "ウ", "text": "ハクティビズム" },
-      { "label": "エ", "text": "RaaS（Ransomware as a Service）" }
+      { "label": "エ", "text": "二重恐喝（多重恐喝）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "sc-course-ch2-2",
     "text": "攻撃者の行動を「偵察→初期侵入→権限昇格→永続化→ラテラルムーブメント→C2→持ち出し」という時系列で捉える代表的なモデルはどれか。",
     "choices": [
-      { "label": "ア", "text": "サイバーキルチェーン" },
-      { "label": "イ", "text": "STRIDE" },
+      { "label": "ア", "text": "STRIDE" },
+      { "label": "イ", "text": "サイバーキルチェーン" },
       { "label": "ウ", "text": "不正のトライアングル" },
       { "label": "エ", "text": "OWASP Top 10" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch2-3",
     "text": "侵入後、社内ネットワークの他の端末へ横方向に移動しながら侵害範囲を広げていく段階を何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "ラテラルムーブメント" },
-      { "label": "イ", "text": "初期侵入" },
+      { "label": "ア", "text": "初期侵入" },
+      { "label": "イ", "text": "ラテラルムーブメント" },
       { "label": "ウ", "text": "偵察" },
       { "label": "エ", "text": "持ち出し（Exfiltration）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "sc-course-ch2-4",
@@ -47,12 +47,12 @@
     "id": "sc-course-ch2-5",
     "text": "Webアプリケーションにおいて、データベースへの命令文を不正に注入し、想定外の操作を行わせる攻撃はどれか。",
     "choices": [
-      { "label": "ア", "text": "SQLインジェクション" },
+      { "label": "ア", "text": "ディレクトリトラバーサル" },
       { "label": "イ", "text": "クロスサイトスクリプティング" },
-      { "label": "ウ", "text": "ディレクトリトラバーサル" },
+      { "label": "ウ", "text": "SQLインジェクション" },
       { "label": "エ", "text": "クリックジャッキング" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch2-6",
@@ -67,24 +67,24 @@
   },
   {
     "id": "sc-course-ch2-7",
-    "text": "正規のライブラリ名に酷似した偽パッケージを公開リポジトリに送り込み、開発者に誤ってインストールさせる攻撃はどれか。",
+    "text": "企業が社内だけで使っているパッケージと同じ名前の偽パッケージを公開リポジトリに登録し、社内用の代わりに取り込ませる攻撃はどれか。",
     "choices": [
-      { "label": "ア", "text": "依存関係混同（Dependency Confusion）" },
+      { "label": "ア", "text": "ダウングレード攻撃" },
       { "label": "イ", "text": "サイドチャネル攻撃" },
-      { "label": "ウ", "text": "ダウングレード攻撃" },
+      { "label": "ウ", "text": "依存関係混同（Dependency Confusion）" },
       { "label": "エ", "text": "エアギャップに対する攻撃" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   },
   {
     "id": "sc-course-ch2-8",
     "text": "処理時間や消費電力のわずかな違いを観測することで、暗号鍵などの内部情報を推定しようとする攻撃はどれか。",
     "choices": [
-      { "label": "ア", "text": "サイドチャネル攻撃" },
+      { "label": "ア", "text": "IPスプーフィング" },
       { "label": "イ", "text": "リプレイ攻撃" },
       { "label": "ウ", "text": "セッションハイジャック" },
-      { "label": "エ", "text": "IPスプーフィング" }
+      { "label": "エ", "text": "サイドチャネル攻撃" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   }
 ]

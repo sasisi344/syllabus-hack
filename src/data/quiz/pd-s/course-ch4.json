@@ -25,33 +25,33 @@
     "id": "pd-s-ch4-3",
     "text": "コミット前のデータを他のトランザクションが読んでしまう異常事象はどれか。",
     "choices": [
-      { "label": "ア", "text": "ダーティリード" },
-      { "label": "イ", "text": "ノンリピータブルリード" },
+      { "label": "ア", "text": "ノンリピータブルリード" },
+      { "label": "イ", "text": "ダーティリード" },
       { "label": "ウ", "text": "ファントムリード" },
       { "label": "エ", "text": "デッドロック" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "イ"
   },
   {
     "id": "pd-s-ch4-4",
     "text": "外部サービスに自分のパスワードなどの認証情報を渡すことなく、必要な権限だけを付与する仕組みはどれか。",
     "choices": [
-      { "label": "ア", "text": "OAuth" },
+      { "label": "ア", "text": "HSTS" },
       { "label": "イ", "text": "IPsec" },
       { "label": "ウ", "text": "DNSSEC" },
-      { "label": "エ", "text": "HSTS" }
+      { "label": "エ", "text": "OAuth" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "エ"
   },
   {
     "id": "pd-s-ch4-5",
     "text": "脆弱性の深刻度を数値で評価する仕組みはどれか。",
     "choices": [
-      { "label": "ア", "text": "共通脆弱性評価システム（CVSS）" },
+      { "label": "ア", "text": "共通脆弱性タイプ一覧（CWE）" },
       { "label": "イ", "text": "共通脆弱性識別子（CVE）" },
-      { "label": "ウ", "text": "共通脆弱性タイプ一覧（CWE）" },
+      { "label": "ウ", "text": "共通脆弱性評価システム（CVSS）" },
       { "label": "エ", "text": "セキュリティ設定共通化手順（SCAP）" }
     ],
-    "correctLabel": "ア"
+    "correctLabel": "ウ"
   }
 ]
