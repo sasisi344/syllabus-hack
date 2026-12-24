@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-109 | 2026-12-24 | 施策 | 基本情報, 2027年新制度, なくなる, QFO, トレンドKW | `/trend/fe-2027-changes/` | 新規1本を公開し、既存3記事からリンク | 測定 2027-01-21 | [2026-12-24-T-109-fe-2027-changes.md](2026-12-24-T-109-fe-2027-changes.md) |
 | T-110 | 2026-12-24 | 施策 | Claude 資格, 認定試験, 個人, Claude Academy, 生成AIパスポート, G検定, QFO | `/trend/claude-certification-personal/` | 新規1本。受けられない人の行き先を目的別に示した。既存2記事からリンク | 測定 2027-01-21、claude-cert-kw-db.md | [2026-12-24-T-110-claude-certification-personal.md](2026-12-24-T-110-claude-certification-personal.md) |
 | T-107 | 2026-12-24 | 施策 | IPA, 2027年新制度, 高度情報技術試験, シラバス案, 再開日, トレンドKW | `/trend/syllabus-ai-knowledge-introduction/`・`/method/cbt-2026-syllabus-complete-guide/`・`/method/ipa-2027-new-exam-hub/`・`/method/advanced-ipa-hub/` ほか計32ページ | 12/22・12/23 の IPA の公表に合わせて、開始時期・試験名・再開日・版を直した | trend-kw-research-2026-12.md | [2026-12-24-T-107-ipa-2027-official.md](2026-12-24-T-107-ipa-2027-official.md) |
 | T-104 | 2026-12-24 | 施策 | G検定, 模擬試験, 入口の例題, EntryCheck, 20時間コース, 計算問題, 時間配分, 会場試験 | `/method/g-kentei-study-start/`・`/method/g-kentei-calculation-problems/`・`/method/g-kentei-time-management/`・`/method/g-kentei-online-vs-onsite/`・`/app/g-kentei-mock-exam/`・`/course/g-kentei/` | 新規4本、模擬試験を100問・2つの形に、コース8章を補強して公開（T-102・T-105・T-106 を含む） | 測定 2027-01-21 | [2026-12-24-T-104-g-kentei-articles.md](2026-12-24-T-104-g-kentei-articles.md) |
