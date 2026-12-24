@@ -1,10 +1,16 @@
 # Syllabus Hack Article Index
 
-Generated on: 2026/12/23 16:55:20
+Generated on: 2026/12/24 8:34:30
 
 | Publish Date | Category | Title | Tags | Path |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | method | 生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける | 生成AI, 生成AIパスポート, シャドーAI, 個人情報, 業務効率化 | `src/data/post/method/genai-input-check-practice/index.md` |
+| 2026-12-24 | method | 生成AIパスポートに落ちたら？次の2月試験までに見直す順番 | 生成AIパスポート, 再受験, 生成AI, 勉強法 | `src/data/post/method/genai-passport-ochita/index.md` |
+| 2026-12-24 | method | 生成AIパスポートの勉強方法｜何から始めるかを例題5問で決める | 生成AIパスポート, 生成AI, 練習問題, AIリスク | `src/data/post/method/genai-passport-study-start/index.mdx` |
+| 2026-12-24 | theory | 生成AIパスポートの用語集｜新シラバスで混同しやすい言葉を組で覚える | 生成AIパスポート, 用語集, 生成AI, AI倫理, AIエージェント | `src/data/post/theory/genai-passport-yougo/index.md` |
+| 2026-12-24 | trend | 生成AIパスポートの難易度は？合格率は直近8割、合格ラインは非公表 | 生成AIパスポート, 難易度, 合格率, 生成AI | `src/data/post/trend/genai-passport-nanido/index.md` |
 | 2026-12-23 | method | 高度情報技術データ・AI試験の勉強法｜例題5問でSQL・統計・AIの始点を選ぶ | 高度情報技術データ・AI試験, IPA, 練習問題, SQL | `src/data/post/method/da-exam-study-start/index.mdx` |
+| 2026-12-23 | method | G検定は何から始める？例題5問で最初に読む章を決める | G検定, JDLA, 練習問題, ディープラーニング | `src/data/post/method/g-kentei-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術マネジメント試験の勉強は何から？例題5問で最初の章を決める | 高度情報技術マネジメント試験, IPA, 練習問題, 勉強法 | `src/data/post/method/mg-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 情報処理安全確保支援士は何から始める？例題5問で最初に読む章を決める | 情報処理安全確保支援士, IPA, 練習問題, セキュリティ | `src/data/post/method/sc-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術システム試験は何から始める？例題5問で苦手な層を見つける | 高度情報技術システム試験, IPA, 練習問題, システム開発 | `src/data/post/method/sy-exam-study-start/index.mdx` |
@@ -32,7 +38,6 @@ Generated on: 2026/12/23 16:55:20
 | 2026-12-12 | method | 応用情報のプログラミングは捨てていい？科目Bで選ばない判断とアルゴリズムの扱い | 応用情報技術者, 科目B, アルゴリズム, 捨て問 | `src/data/post/method/ap-programming-suteru/index.md` |
 | 2026-12-12 | method | 電験三種の難易度は？合格率13%前後と、科目合格で分けて取る計画 | 電験三種, 合格率, 学習計画 | `src/data/post/method/denken3-nanido/index.md` |
 | 2026-12-05 | career | リスキリングの必要なスキルが示されないとき｜何を学ぶか決める3つの質問 | リスキリング, 社会人, 学習計画, ITパスポート, シラバス | `src/data/post/career/skill-goal-questions/index.md` |
-| 2026-12-05 | method | 生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける | 生成AI, 生成AIパスポート, シャドーAI, 個人情報, 業務効率化 | `src/data/post/method/genai-input-check-practice/index.md` |
 | 2026-12-05 | method | 資格試験に不合格だったら何を見直す？誤答を3つに分け、7日後に別の問題で確かめる | ITパスポート, 不合格, 誤答分析, 再受験, 学習計画 | `src/data/post/method/shikaku-fugoukaku-minaoshi/index.md` |
 | 2026-11-28 | career | Google Prompting Essentialsは履歴書に書ける？修了証と成果物の見せ方 | 生成AI, プロンプト, 就活, ポートフォリオ | `src/data/post/career/google-prompting-essentials-resume/index.md` |
 | 2026-11-28 | method | 資格勉強の目的と目標はどう違う？今週の行動まで決める方法 | ITパスポート, 学習法, 目標設定, 生成AI | `src/data/post/method/qualification-study-purpose-goal/index.md` |
