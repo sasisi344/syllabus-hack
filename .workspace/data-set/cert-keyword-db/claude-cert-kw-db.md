@@ -49,7 +49,7 @@
 
 | KW | 方向性パターン | 検索意図 | 記事タイプ | 占拠度（実査） | 上位の顔ぶれ | 優先度 | 状態 | 差別化角度 | 既存記事slug |
 |---|---|---|---|---|---|---|---|---|---|
-| Claude 資格 | P8×P4 | どんな資格で、自分も取れるか | trend（**主KW**） | 中〜高 | Anthropic 公式、サーバーワークス、DX/AI研究所、Qiita、smartscope | 中 | 下書き済み（`.workspace/draft/trend-claude-certification-personal.md`） | 受けられない人の次の行き先を、目的別に1つ選べる | — |
+| Claude 資格 | P8×P4 | どんな資格で、自分も取れるか | trend（**主KW**） | 中〜高 | Anthropic 公式、サーバーワークス、DX/AI研究所、Qiita、smartscope | 中 | 公開済み（`/trend/claude-certification-personal/`、2026-12-24） | 受けられない人の次の行き先を、目的別に1つ選べる | — |
 | Claude 資格 個人 | P4 | 個人で申し込めるか | 副KW（冒頭の答え） | 中 | note 個人、re-study、ainformation、Shift Forward、ai-heartland | 中 | × | 同上 | — |
 | Claude 資格 無料 | P4 | 無料で取れるか | 副KW（節） | 中 | 同上 | 中 | × | 修了証と認定資格の違いを先に示す | — |
 | Claude 資格 日本語 | P4 | 日本語で受けられるか | 副KW（表の1行） | 中 | re-study、ai-heartland、smartscope、個人ブログ | 低 | × | 公式FAQの確認日つきで示す | — |

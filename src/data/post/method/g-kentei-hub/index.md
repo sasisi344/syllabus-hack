@@ -261,6 +261,7 @@ G検定はAIの技術概念と活用・倫理に強く、DS検定は統計・デ
 | [G検定は何から始める？例題5問で最初に読む章を決める](/method/g-kentei-study-start/) | method | 例題の正答率から、コースの節・模擬試験・関連記事へ進む |
 | [DS検定 合格ロードマップ](/method/ds-kentei-hub/) | method | 統計・データ分析の資格の学習法 |
 | [機械学習の3種類とディープラーニングの基礎理論](/theory/ml-supervised-unsupervised/) | theory | 教師あり・教師なし・強化学習の概念、ニューラルネット・活性化関数・バックプロパゲーション |
+| [Claudeの資格は個人で受けられる？](/trend/claude-certification-personal/) | trend | 受験の条件と、受けられないときの選び方 |
 | [G検定・DS検定・E資格の違いと取る順番](/career/ai-data-career/) | career | AI・データ系の仕事につなげる資格の選び方 |
 | [G検定 模擬試験シミュレーター](/app/g-kentei-mock-exam/) | app | 30問・20分と100問・69分の2つの形で解ける演習アプリ |
 | [G検定の計算問題は捨てていい？](/method/g-kentei-calculation-problems/) | method | 解く・意味だけ覚える・後回しの分け方と例題3問 |
