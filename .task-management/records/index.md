@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-88 | 2026-12-24 | 施策 | 応用情報, 捨て問, EntryCheck, 入口の例題 | `/method/ap-discard-strategy/`、子の記事4本 | 捨てたくなる型の5問を置き、子の記事4本からリンク | 測定 2027-01-21 | [2026-12-24-T-88-ap-entry-check.md](2026-12-24-T-88-ap-entry-check.md) |
 | T-103 | 2026-12-24 | 施策 | 生成AIパスポート, 入口の例題, EntryCheck, 用語集, 合格率 | `/method/genai-passport-study-start/`・`/trend/genai-passport-nanido/`・`/method/genai-passport-ochita/`・`/theory/genai-passport-yougo/`・`/method/genai-input-check-practice/` | 新規5本を公開し、コース・既存記事と相互にリンク。T-35 の用語解説8本は用語集に統合 | 測定 2027-01-21 | [2026-12-24-T-103-genai-passport-articles.md](2026-12-24-T-103-genai-passport-articles.md) |
 | T-35 | 2026-12-24 | 見送り | 生成AIパスポート, 用語解説 | 用語解説8本 | 資格名と組んだサジェストが0なので1本ずつは作らず、`/theory/genai-passport-yougo/` に統合 | genai-pass-kw-db.md | [2026-12-24-T-103-genai-passport-articles.md](2026-12-24-T-103-genai-passport-articles.md) |
 | T-36 | 2026-12-24 | 施策 | 日商PC検定, 意味ない | `/career/nissho-pc-kentei-imi-nai/` | 事実確認2か所を解消して新規公開 | 測定 2027-01-21 | [2026-12-24-T-36-nissho-pc-imi-nai.md](2026-12-24-T-36-nissho-pc-imi-nai.md) |
