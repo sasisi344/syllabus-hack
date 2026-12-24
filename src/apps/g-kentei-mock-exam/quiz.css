@@ -39,6 +39,27 @@
   color: #94a3b8;
 }
 
+.ex-formats {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr));
+  gap: 1rem;
+}
+
+.ex-format {
+  padding: 1rem;
+  border: 1px solid #cbd5e1;
+  border-radius: 0.75rem;
+}
+
+.dark .ex-format {
+  border-color: #475569;
+}
+
+.ex-format .ex-start-btn {
+  width: 100%;
+  padding-inline: 0.75rem;
+}
+
 .ex-stats {
   display: flex;
   justify-content: center;

@@ -1,5 +1,7 @@
 export type GKenteiField = 'ai-history' | 'ml-basics' | 'deep-learning' | 'ai-application' | 'ai-ethics-law';
 
+export type ExamFormat = 'short' | 'full';
+
 export const FIELD_LABELS: Record<GKenteiField, string> = {
   'ai-history': 'AIの歴史',
   'ml-basics': '機械学習の基礎',

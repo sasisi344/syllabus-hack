@@ -3,16 +3,16 @@
     "id": "gk-01",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
-    "text": "1956年に開催され、「人工知能（Artificial Intelligence）」という言葉が初めて使われた会議はどれか。",
+    "subField": "人工知能分野で議論される問題",
+    "text": "1956年に開催され、「人工知能（Artificial Intelligence）」という言葉が研究分野の名前として広まるきっかけになった会議はどれか。",
     "choices": [
-      { "label": "ア", "text": "ダートマス会議" },
-      { "label": "イ", "text": "エルジンボロ会議" },
-      { "label": "ウ", "text": "パシフィコ横浜会議" },
+      { "label": "ア", "text": "パシフィコ横浜会議" },
+      { "label": "イ", "text": "ダートマス会議" },
+      { "label": "ウ", "text": "エルジンボロ会議" },
       { "label": "エ", "text": "ジュネーブ会議" }
     ],
-    "correctLabel": "ア",
-    "explanation": "1956年、ジョン・マッカーシーらが主催したダートマス会議で「人工知能」という用語が初めて公式に使用された。これが第1次AIブームの出発点とされる。",
+    "correctLabel": "イ",
+    "explanation": "1956年、ジョン・マッカーシーらがダートマス会議を開いた。「人工知能」という用語は前年の提案書ですでに使われており、この会議を機に研究分野の名前として広まった。これが第1次AIブームの出発点とされる。",
     "keywords": ["ダートマス会議", "ジョン・マッカーシー", "第1次AIブーム"],
     "difficulty": "beginner"
   },
@@ -20,15 +20,15 @@
     "id": "gk-02",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
+    "subField": "知識表現とエキスパートシステム",
     "text": "第2次AIブーム（1980年代）を牽引した、専門家の知識をルールとしてコンピュータに与える手法の名称はどれか。",
     "choices": [
-      { "label": "ア", "text": "エキスパートシステム" },
-      { "label": "イ", "text": "強化学習" },
-      { "label": "ウ", "text": "畳み込みニューラルネットワーク" },
+      { "label": "ア", "text": "畳み込みニューラルネットワーク" },
+      { "label": "イ", "text": "エキスパートシステム" },
+      { "label": "ウ", "text": "強化学習" },
       { "label": "エ", "text": "遺伝的アルゴリズム" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "第2次AIブームでは、専門家の知識をif-thenルールの形で蓄積・推論するエキスパートシステムが実用化された。しかし知識の記述・保守コストの高さから限界を迎え、冬の時代に入った。",
     "keywords": ["エキスパートシステム", "第2次AIブーム", "知識ベース"],
     "difficulty": "beginner"
@@ -37,15 +37,15 @@
     "id": "gk-03",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
+    "subField": "ディープラーニング",
     "text": "2012年の画像認識コンペティション（ILSVRC）で圧倒的な精度で優勝し、第3次AIブームの契機となったモデルはどれか。",
     "choices": [
-      { "label": "ア", "text": "AlexNet" },
+      { "label": "ア", "text": "ELIZA" },
       { "label": "イ", "text": "ENIAC" },
-      { "label": "ウ", "text": "ELIZA" },
-      { "label": "エ", "text": "Perceptron" }
+      { "label": "ウ", "text": "Perceptron" },
+      { "label": "エ", "text": "AlexNet" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "トロント大学のヒントン教授らのチームが開発したAlexNetは、ILSVRC 2012で従来手法を大きく上回る精度を達成し、ディープラーニングブーム（第3次AIブーム）の火付け役となった。",
     "keywords": ["AlexNet", "ILSVRC", "ディープラーニング", "第3次AIブーム"],
     "difficulty": "intermediate"
@@ -54,13 +54,13 @@
     "id": "gk-04",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
+    "subField": "人工知能分野で議論される問題",
     "text": "「シンギュラリティ（技術的特異点）」を提唱したことで知られる人物はどれか。",
     "choices": [
       { "label": "ア", "text": "レイ・カーツワイル" },
-      { "label": "イ", "text": "アラン・チューリング" },
-      { "label": "ウ", "text": "マービン・ミンスキー" },
-      { "label": "エ", "text": "ジェフリー・ヒントン" }
+      { "label": "イ", "text": "マービン・ミンスキー" },
+      { "label": "ウ", "text": "ジェフリー・ヒントン" },
+      { "label": "エ", "text": "アラン・チューリング" }
     ],
     "correctLabel": "ア",
     "explanation": "レイ・カーツワイルは著書の中で、AIが人間の知能を超える転換点「シンギュラリティ」が2045年頃に到来すると提唱したことで広く知られている。",
@@ -71,15 +71,15 @@
     "id": "gk-05",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
+    "subField": "人工知能分野で議論される問題",
     "text": "「強いAI」と「弱いAI」の区別を提唱した哲学者はどれか。",
     "choices": [
-      { "label": "ア", "text": "ジョン・サール" },
+      { "label": "ア", "text": "ノーバート・ウィーナー" },
       { "label": "イ", "text": "アラン・チューリング" },
-      { "label": "ウ", "text": "ノーバート・ウィーナー" },
-      { "label": "エ", "text": "マーヴィン・ミンスキー" }
+      { "label": "ウ", "text": "ジョン・サール" },
+      { "label": "エ", "text": "マービン・ミンスキー" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "哲学者ジョン・サールは「中国語の部屋」という思考実験を通じて、人間のように思考する「強いAI」と、あたかも知的に振る舞うだけの「弱いAI」を区別する概念を提示した。",
     "keywords": ["強いAI", "弱いAI", "ジョン・サール", "中国語の部屋"],
     "difficulty": "intermediate"
@@ -88,15 +88,15 @@
     "id": "gk-06",
     "examId": "g-kentei",
     "field": "ai-history",
-    "subField": "AIの歴史",
+    "subField": "探索・推論",
     "text": "第1次AIブームが冬の時代を迎えた最大の要因として適切なものはどれか。",
     "choices": [
-      { "label": "ア", "text": "迷路やパズルのような「トイ・プロブレム」しか解けず、現実の複雑な問題に対応できなかったこと" },
-      { "label": "イ", "text": "計算資源が過剰であったこと" },
-      { "label": "ウ", "text": "インターネットが普及しすぎたこと" },
-      { "label": "エ", "text": "ディープラーニングが登場したこと" }
+      { "label": "ア", "text": "計算資源が過剰であったこと" },
+      { "label": "イ", "text": "迷路やパズルのような「トイ・プロブレム」しか解けず、現実の複雑な問題に対応できなかったこと" },
+      { "label": "ウ", "text": "ディープラーニングが登場したこと" },
+      { "label": "エ", "text": "インターネットが普及しすぎたこと" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "第1次AIブームの探索・推論技術は、迷路やチェスのような限定的なルールの「トイ・プロブレム」は解けたが、現実世界の複雑さ・曖昧さに対応できず、実用化の壁にぶつかって冬の時代を迎えた。",
     "keywords": ["トイ・プロブレム", "第1次AIブーム", "探索・推論"],
     "difficulty": "intermediate"
@@ -105,15 +105,15 @@
     "id": "gk-07",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
+    "subField": "教師あり学習",
     "text": "正解ラベルが付与されたデータを用いて、入力と出力の関係を学習する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "教師あり学習" },
-      { "label": "イ", "text": "教師なし学習" },
-      { "label": "ウ", "text": "強化学習" },
-      { "label": "エ", "text": "半教師あり学習" }
+      { "label": "ア", "text": "教師なし学習" },
+      { "label": "イ", "text": "教師あり学習" },
+      { "label": "ウ", "text": "半教師あり学習" },
+      { "label": "エ", "text": "強化学習" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "教師あり学習は、正解ラベル（教師データ）付きのデータセットを使って、入力から出力を予測するモデルを学習する手法。分類問題や回帰問題に用いられる。",
     "keywords": ["教師あり学習", "ラベル", "分類", "回帰"],
     "difficulty": "beginner"
@@ -122,13 +122,13 @@
     "id": "gk-08",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
+    "subField": "教師なし学習",
     "text": "正解ラベルのないデータから、データ内に潜む構造やグループを見つけ出す学習手法はどれか。",
     "choices": [
       { "label": "ア", "text": "教師なし学習" },
       { "label": "イ", "text": "教師あり学習" },
-      { "label": "ウ", "text": "強化学習" },
-      { "label": "エ", "text": "転移学習" }
+      { "label": "ウ", "text": "転移学習" },
+      { "label": "エ", "text": "強化学習" }
     ],
     "correctLabel": "ア",
     "explanation": "教師なし学習はラベルのないデータを対象に、クラスタリング（グループ分け）や次元削減などによってデータの構造を見つけ出す手法。k-means法や主成分分析（PCA）が代表例。",
@@ -139,15 +139,15 @@
     "id": "gk-09",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
+    "subField": "強化学習",
     "text": "エージェントが環境と相互作用しながら、報酬を最大化する行動方針を学習する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "強化学習" },
+      { "label": "ア", "text": "アンサンブル学習" },
       { "label": "イ", "text": "教師あり学習" },
       { "label": "ウ", "text": "教師なし学習" },
-      { "label": "エ", "text": "アンサンブル学習" }
+      { "label": "エ", "text": "強化学習" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "強化学習では、エージェントが試行錯誤を通じて環境から報酬（またはペナルティ）を受け取り、将来の累積報酬を最大化する行動方針（方策）を学習する。AlphaGoなどに応用された。",
     "keywords": ["強化学習", "エージェント", "報酬", "方策"],
     "difficulty": "beginner"
@@ -156,15 +156,15 @@
     "id": "gk-10",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
+    "subField": "モデルの選択・評価",
     "text": "学習データに対して精度が高い一方、未知のデータ（テストデータ）に対する精度が著しく低下する現象を何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "過学習（オーバーフィッティング）" },
+      { "label": "ア", "text": "次元の呪い" },
       { "label": "イ", "text": "未学習（アンダーフィッティング）" },
-      { "label": "ウ", "text": "勾配消失" },
-      { "label": "エ", "text": "次元の呪い" }
+      { "label": "ウ", "text": "過学習（オーバーフィッティング）" },
+      { "label": "エ", "text": "勾配消失" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "過学習は、モデルが学習データの細部（ノイズ含む）まで過剰に適合してしまい、汎化性能（未知データへの対応力）が低下する現象。正則化やドロップアウト、データ拡張などで対策する。",
     "keywords": ["過学習", "オーバーフィッティング", "汎化性能", "正則化"],
     "difficulty": "intermediate"
@@ -173,15 +173,15 @@
     "id": "gk-11",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
-    "text": "分類問題の評価指標のうち、正解と予測した中で実際に正解だった割合を示す指標はどれか。",
+    "subField": "モデルの選択・評価",
+    "text": "分類問題の評価指標のうち、陽性と予測した中で、実際に陽性だった割合を示す指標はどれか。",
     "choices": [
-      { "label": "ア", "text": "適合率（Precision）" },
-      { "label": "イ", "text": "再現率（Recall）" },
-      { "label": "ウ", "text": "正解率（Accuracy）" },
+      { "label": "ア", "text": "再現率（Recall）" },
+      { "label": "イ", "text": "正解率（Accuracy）" },
+      { "label": "ウ", "text": "適合率（Precision）" },
       { "label": "エ", "text": "分散" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "適合率（Precision）は「陽性と予測したもの」のうち実際に陽性だった割合。一方、再現率（Recall）は「実際の陽性」のうち正しく陽性と予測できた割合を示す、対をなす指標。",
     "keywords": ["適合率", "Precision", "再現率", "Recall", "混同行列"],
     "difficulty": "intermediate"
@@ -190,15 +190,15 @@
     "id": "gk-12",
     "examId": "g-kentei",
     "field": "ml-basics",
-    "subField": "機械学習の基礎",
+    "subField": "モデルの選択・評価",
     "text": "手元のデータを複数のグループに分割し、それぞれを順番にテストデータとして使うことでモデルの汎化性能を評価する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "交差検証（クロスバリデーション）" },
-      { "label": "イ", "text": "アンサンブル学習" },
-      { "label": "ウ", "text": "転移学習" },
+      { "label": "ア", "text": "転移学習" },
+      { "label": "イ", "text": "交差検証（クロスバリデーション）" },
+      { "label": "ウ", "text": "アンサンブル学習" },
       { "label": "エ", "text": "ファインチューニング" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "交差検証（クロスバリデーション）は、データをk個に分割し、そのうち1つをテスト用、残りを学習用として使う手続きをk回繰り返して評価を平均化する手法。データが少ない場合でも安定した評価ができる。",
     "keywords": ["交差検証", "クロスバリデーション", "汎化性能", "k分割"],
     "difficulty": "intermediate"
@@ -207,15 +207,15 @@
     "id": "gk-13",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "活性化関数",
     "text": "ニューラルネットワークにおいて、入力の重み付き和を非線形な出力に変換する関数を何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "活性化関数" },
-      { "label": "イ", "text": "損失関数" },
-      { "label": "ウ", "text": "誤差逆伝播" },
-      { "label": "エ", "text": "正則化関数" }
+      { "label": "ア", "text": "損失関数" },
+      { "label": "イ", "text": "活性化関数" },
+      { "label": "ウ", "text": "正則化関数" },
+      { "label": "エ", "text": "誤差逆伝播" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "活性化関数は、各ニューロンの重み付き和に非線形性を与える関数。シグモイド関数、ReLU、tanhなどがあり、非線形性がなければ多層構造にしても線形変換と等価になってしまう。",
     "keywords": ["活性化関数", "シグモイド", "ReLU", "非線形性"],
     "difficulty": "beginner"
@@ -224,15 +224,15 @@
     "id": "gk-14",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "活性化関数",
     "text": "現在のディープラーニングで最も広く使われている活性化関数で、入力が0以下なら0、0より大きければそのまま出力する関数はどれか。",
     "choices": [
-      { "label": "ア", "text": "ReLU（Rectified Linear Unit）" },
-      { "label": "イ", "text": "シグモイド関数" },
-      { "label": "ウ", "text": "ソフトマックス関数" },
-      { "label": "エ", "text": "恒等関数" }
+      { "label": "ア", "text": "シグモイド関数" },
+      { "label": "イ", "text": "恒等関数" },
+      { "label": "ウ", "text": "ReLU（Rectified Linear Unit）" },
+      { "label": "エ", "text": "ソフトマックス関数" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "ReLUは負の入力を0に、正の入力はそのまま出力するシンプルな関数。シグモイド関数で問題になる勾配消失が起きにくく、計算コストも低いため、中間層で広く使われる。",
     "keywords": ["ReLU", "活性化関数", "勾配消失"],
     "difficulty": "beginner"
@@ -241,16 +241,16 @@
     "id": "gk-15",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
-    "text": "ニューラルネットワークの学習において、出力層の誤差を入力層に向かって伝播させ、各層の重みを更新する手法はどれか。",
+    "subField": "誤差逆伝播法",
+    "text": "ニューラルネットワークの学習において、出力層の誤差を入力層に向かって伝播させ、各層の重みの勾配を求める手法はどれか。",
     "choices": [
       { "label": "ア", "text": "誤差逆伝播法（バックプロパゲーション）" },
-      { "label": "イ", "text": "順伝播" },
+      { "label": "イ", "text": "主成分分析" },
       { "label": "ウ", "text": "k-means法" },
-      { "label": "エ", "text": "主成分分析" }
+      { "label": "エ", "text": "順伝播" }
     ],
     "correctLabel": "ア",
-    "explanation": "誤差逆伝播法は、出力層で計算した誤差（損失）を連鎖律に基づいて逆方向に伝播させ、各層の重みパラメータを勾配降下法で更新していく学習アルゴリズム。ディープラーニングの学習の基盤技術。",
+    "explanation": "誤差逆伝播法は、出力層で計算した誤差（損失）を連鎖律に基づいて逆方向に伝播させ、各層の重みの勾配を求める方法。求めた勾配を使って重みを更新するのは、勾配降下法などの最適化手法である。",
     "keywords": ["誤差逆伝播法", "バックプロパゲーション", "勾配降下法", "連鎖律"],
     "difficulty": "intermediate"
   },
@@ -258,13 +258,13 @@
     "id": "gk-16",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "誤差逆伝播法",
     "text": "層が深くなるにつれて、逆伝播の際に勾配が極端に小さくなり、学習が進まなくなる問題を何と呼ぶか。",
     "choices": [
       { "label": "ア", "text": "勾配消失問題" },
-      { "label": "イ", "text": "過学習" },
+      { "label": "イ", "text": "モード崩壊" },
       { "label": "ウ", "text": "次元の呪い" },
-      { "label": "エ", "text": "モード崩壊" }
+      { "label": "エ", "text": "過学習" }
     ],
     "correctLabel": "ア",
     "explanation": "勾配消失問題は、シグモイド関数のように微分値が小さい活性化関数を多層に重ねると、逆伝播時に勾配が層を遡るごとに小さくなり、入力側の層の重みがほとんど更新されなくなる現象。ReLUの採用や残差接続（ResNet）で緩和される。",
@@ -275,15 +275,15 @@
     "id": "gk-17",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "正則化",
     "text": "学習中にランダムに一部のニューロンを無効化することで過学習を抑制する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "ドロップアウト" },
-      { "label": "イ", "text": "バッチ正規化" },
+      { "label": "ア", "text": "バッチ正規化" },
+      { "label": "イ", "text": "早期終了" },
       { "label": "ウ", "text": "データ拡張" },
-      { "label": "エ", "text": "早期終了" }
+      { "label": "エ", "text": "ドロップアウト" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "ドロップアウトは、学習の各ステップでランダムに一定割合のニューロンを無効化（出力を0に）する正則化手法。特定のニューロンへの過度な依存を防ぎ、汎化性能を高める効果がある。",
     "keywords": ["ドロップアウト", "正則化", "過学習対策"],
     "difficulty": "intermediate"
@@ -292,15 +292,15 @@
     "id": "gk-18",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "畳み込み層",
     "text": "画像データの局所的な特徴（エッジや模様など）を検出するフィルタを用いる、画像認識に強いニューラルネットワークの種類はどれか。",
     "choices": [
-      { "label": "ア", "text": "畳み込みニューラルネットワーク（CNN）" },
-      { "label": "イ", "text": "再帰型ニューラルネットワーク（RNN）" },
-      { "label": "ウ", "text": "敵対的生成ネットワーク（GAN）" },
-      { "label": "エ", "text": "オートエンコーダ" }
+      { "label": "ア", "text": "再帰型ニューラルネットワーク（RNN）" },
+      { "label": "イ", "text": "オートエンコーダ" },
+      { "label": "ウ", "text": "畳み込みニューラルネットワーク（CNN）" },
+      { "label": "エ", "text": "敵対的生成ネットワーク（GAN）" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "CNN（畳み込みニューラルネットワーク）は、畳み込み層でフィルタを画像に適用し局所特徴を抽出、プーリング層で情報を圧縮する構造を持つ。画像分類・物体検出など画像認識タスクの基盤技術。",
     "keywords": ["CNN", "畳み込み", "プーリング", "画像認識"],
     "difficulty": "beginner"
@@ -309,13 +309,13 @@
     "id": "gk-19",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "回帰結合層",
     "text": "時系列データや自然言語のような、順序を持つデータの処理に適したニューラルネットワークの種類はどれか。",
     "choices": [
       { "label": "ア", "text": "再帰型ニューラルネットワーク（RNN）" },
       { "label": "イ", "text": "畳み込みニューラルネットワーク（CNN）" },
-      { "label": "ウ", "text": "自己組織化マップ" },
-      { "label": "エ", "text": "サポートベクターマシン" }
+      { "label": "ウ", "text": "サポートベクターマシン" },
+      { "label": "エ", "text": "自己組織化マップ" }
     ],
     "correctLabel": "ア",
     "explanation": "RNN（再帰型ニューラルネットワーク）は、過去の内部状態を次のステップに引き継ぐ再帰構造を持ち、時系列データや文章のような順序依存のあるデータの処理に適する。長期依存の学習が苦手な弱点をLSTMやGRUが補う。",
@@ -326,15 +326,15 @@
     "id": "gk-20",
     "examId": "g-kentei",
     "field": "deep-learning",
-    "subField": "ディープラーニングの基礎",
+    "subField": "Attention",
     "text": "「Attention（注意機構）」を全面的に採用し、現在の大規模言語モデル（GPT等）の基盤となっているアーキテクチャはどれか。",
     "choices": [
-      { "label": "ア", "text": "Transformer" },
+      { "label": "ア", "text": "サポートベクターマシン" },
       { "label": "イ", "text": "LSTM" },
       { "label": "ウ", "text": "オートエンコーダ" },
-      { "label": "エ", "text": "サポートベクターマシン" }
+      { "label": "エ", "text": "Transformer" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "Transformerは2017年の論文「Attention Is All You Need」で提案された、再帰構造を使わずAttention機構のみで系列データを処理するアーキテクチャ。並列計算がしやすく長期依存も捉えやすいため、GPTやBERTなど現在の大規模言語モデルの基盤となっている。",
     "keywords": ["Transformer", "Attention", "自己注意機構", "GPT", "BERT"],
     "difficulty": "advanced"
@@ -343,15 +343,15 @@
     "id": "gk-21",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "データ生成",
     "text": "生成器（Generator）と識別器（Discriminator）を競わせながら学習させ、本物らしいデータを生成する手法はどれか。",
     "choices": [
-      { "label": "ア", "text": "敵対的生成ネットワーク（GAN）" },
+      { "label": "ア", "text": "k近傍法" },
       { "label": "イ", "text": "畳み込みニューラルネットワーク（CNN）" },
-      { "label": "ウ", "text": "k近傍法" },
-      { "label": "エ", "text": "決定木" }
+      { "label": "ウ", "text": "決定木" },
+      { "label": "エ", "text": "敵対的生成ネットワーク（GAN）" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "GAN（敵対的生成ネットワーク）は、偽データを作る生成器と、本物か偽物かを見分ける識別器を敵対的に学習させることで、本物と見分けがつかないデータ生成を可能にする手法。画像生成AIの基盤技術の一つ。",
     "keywords": ["GAN", "生成器", "識別器", "画像生成"],
     "difficulty": "intermediate"
@@ -360,15 +360,15 @@
     "id": "gk-22",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "画像認識",
     "text": "画像内の物体の位置とクラスの両方を検出するタスクの名称として適切なものはどれか。",
     "choices": [
-      { "label": "ア", "text": "物体検出（object detection）" },
-      { "label": "イ", "text": "画像分類（image classification）" },
-      { "label": "ウ", "text": "セマンティックセグメンテーション" },
-      { "label": "エ", "text": "異常検知" }
+      { "label": "ア", "text": "セマンティックセグメンテーション" },
+      { "label": "イ", "text": "異常検知" },
+      { "label": "ウ", "text": "画像分類（image classification）" },
+      { "label": "エ", "text": "物体検出（object detection）" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "物体検出は、画像内の対象物の「どこに」「何が」あるかをバウンディングボックスとクラスラベルの両方で出力するタスク。YOLOやFaster R-CNNなどが代表的なモデル。画像1枚全体に1つのラベルを付ける画像分類とは異なる。",
     "keywords": ["物体検出", "バウンディングボックス", "YOLO", "画像分類との違い"],
     "difficulty": "intermediate"
@@ -377,15 +377,15 @@
     "id": "gk-23",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "自然言語処理",
     "text": "単語や文章を、意味的な関係性を保ったまま数値ベクトルに変換する技術を何と呼ぶか。",
     "choices": [
-      { "label": "ア", "text": "単語埋め込み（Word Embedding）" },
-      { "label": "イ", "text": "プーリング" },
-      { "label": "ウ", "text": "バッチ正規化" },
-      { "label": "エ", "text": "エポック" }
+      { "label": "ア", "text": "プーリング" },
+      { "label": "イ", "text": "単語埋め込み（Word Embedding）" },
+      { "label": "ウ", "text": "エポック" },
+      { "label": "エ", "text": "バッチ正規化" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "単語埋め込み（Word Embedding）は、単語を高次元の実数値ベクトルとして表現する技術。意味が近い単語同士はベクトル空間上でも近い位置に配置され、「王 - 男 + 女 ≈ 女王」のような演算も可能になる。Word2VecやBERTの分散表現が代表例。",
     "keywords": ["単語埋め込み", "Word Embedding", "分散表現", "Word2Vec"],
     "difficulty": "intermediate"
@@ -394,16 +394,16 @@
     "id": "gk-24",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "転移学習・ファインチューニング",
     "text": "既に大規模データで学習済みのモデルを、少量の別データで再調整して特定タスクに適応させる手法はどれか。",
     "choices": [
       { "label": "ア", "text": "転移学習（ファインチューニング）" },
       { "label": "イ", "text": "強化学習" },
-      { "label": "ウ", "text": "教師なし学習" },
-      { "label": "エ", "text": "アンサンブル学習" }
+      { "label": "ウ", "text": "アンサンブル学習" },
+      { "label": "エ", "text": "教師なし学習" }
     ],
     "correctLabel": "ア",
-    "explanation": "転移学習は、大規模データで事前学習（Pre-training）した汎用モデルの重みを流用し、少量の目的タスク用データで再学習（ファインチューニング）することで、少ないデータ・計算コストで高精度なモデルを構築する手法。",
+    "explanation": "転移学習は、大規模データで事前学習（Pre-training）したモデルを別のタスクに活用する考え方。元の重みを固定して新しい出力層だけを学習する方法と、元の重みも少し調整するファインチューニングがある。この問題の「再調整」は後者にあたる。",
     "keywords": ["転移学習", "ファインチューニング", "事前学習", "Pre-training"],
     "difficulty": "intermediate"
   },
@@ -411,15 +411,15 @@
     "id": "gk-25",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "自然言語処理",
     "text": "自動運転車が周囲の状況を認識するために組み合わせて用いる技術として、最も関連性が低いものはどれか。",
     "choices": [
-      { "label": "ア", "text": "形態素解析" },
-      { "label": "イ", "text": "物体検出" },
-      { "label": "ウ", "text": "セマンティックセグメンテーション" },
-      { "label": "エ", "text": "センサフュージョン" }
+      { "label": "ア", "text": "物体検出" },
+      { "label": "イ", "text": "センサフュージョン" },
+      { "label": "ウ", "text": "形態素解析" },
+      { "label": "エ", "text": "セマンティックセグメンテーション" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "ウ",
     "explanation": "形態素解析は自然言語（文章）を単語単位に分割・品詞分類する自然言語処理の技術であり、画像・センサ情報を扱う自動運転の周囲認識とは直接の関連性が低い。自動運転では物体検出・セグメンテーション・複数センサの統合（センサフュージョン）が中心となる。",
     "keywords": ["自動運転", "センサフュージョン", "形態素解析", "自然言語処理との違い"],
     "difficulty": "advanced"
@@ -428,15 +428,15 @@
     "id": "gk-26",
     "examId": "g-kentei",
     "field": "ai-application",
-    "subField": "ディープラーニングの応用",
+    "subField": "音声処理",
     "text": "音声データを文字列に変換する技術の名称はどれか。",
     "choices": [
-      { "label": "ア", "text": "音声認識（Speech Recognition）" },
-      { "label": "イ", "text": "音声合成（Text-to-Speech）" },
+      { "label": "ア", "text": "音声合成（Text-to-Speech）" },
+      { "label": "イ", "text": "音声認識（Speech Recognition）" },
       { "label": "ウ", "text": "画像生成" },
       { "label": "エ", "text": "異常検知" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "イ",
     "explanation": "音声認識（Speech Recognition, ASR）は、音声波形データをテキストに変換する技術。逆に、テキストを音声に変換する技術は音声合成（Text-to-Speech, TTS）と呼ばれ、両者は対をなす概念として区別される。",
     "keywords": ["音声認識", "Speech Recognition", "音声合成との違い"],
     "difficulty": "beginner"
@@ -445,7 +445,7 @@
     "id": "gk-27",
     "examId": "g-kentei",
     "field": "ai-ethics-law",
-    "subField": "法律・倫理・社会実装",
+    "subField": "モデルの解釈性",
     "text": "AIの判断根拠を人間が理解できる形で説明可能にする技術・概念を何と呼ぶか。",
     "choices": [
       { "label": "ア", "text": "説明可能なAI（XAI）" },
@@ -462,7 +462,7 @@
     "id": "gk-28",
     "examId": "g-kentei",
     "field": "ai-ethics-law",
-    "subField": "法律・倫理・社会実装",
+    "subField": "著作権法",
     "text": "日本の著作権法において、AI開発のための機械学習を目的としたデータ利用（情報解析）に関する規定が置かれている条文はどれか。",
     "choices": [
       { "label": "ア", "text": "著作権法第30条の4" },
@@ -471,7 +471,7 @@
       { "label": "エ", "text": "特許法第29条" }
     ],
     "correctLabel": "ア",
-    "explanation": "著作権法第30条の4は、AI学習のような「情報解析」を目的とする場合、著作権者の利益を不当に害しない限り、原則として著作権者の許諾なく著作物を利用できる旨を定めた規定。日本のAI開発を法的に後押しする条文として知られる。",
+    "explanation": "著作権法第30条の4は、AI学習のような「情報解析」など、表現を味わうこと（享受）を目的としない利用について、必要と認められる限度で、著作権者の許諾なく著作物を利用できると定めた規定。著作権者の利益を不当に害する場合は対象外になる。",
     "keywords": ["著作権法第30条の4", "情報解析", "AI学習データ"],
     "difficulty": "advanced"
   },
@@ -479,12 +479,12 @@
     "id": "gk-29",
     "examId": "g-kentei",
     "field": "ai-ethics-law",
-    "subField": "法律・倫理・社会実装",
+    "subField": "公平性",
     "text": "AIの学習データに社会的な偏りが含まれることで、予測・判断結果にも偏りが生じてしまう問題を何と呼ぶか。",
     "choices": [
       { "label": "ア", "text": "AIバイアス（アルゴリズムバイアス）" },
-      { "label": "イ", "text": "過学習" },
-      { "label": "ウ", "text": "勾配消失" },
+      { "label": "イ", "text": "勾配消失" },
+      { "label": "ウ", "text": "過学習" },
       { "label": "エ", "text": "次元の呪い" }
     ],
     "correctLabel": "ア",
@@ -496,17 +496,1207 @@
     "id": "gk-30",
     "examId": "g-kentei",
     "field": "ai-ethics-law",
-    "subField": "法律・倫理・社会実装",
+    "subField": "国内外のガイドライン",
     "text": "経済産業省・総務省が公表している、AI開発・利活用にあたって事業者が留意すべき事項をまとめた指針はどれか。",
     "choices": [
-      { "label": "ア", "text": "AI事業者ガイドライン" },
-      { "label": "イ", "text": "個人情報保護法" },
-      { "label": "ウ", "text": "不正アクセス禁止法" },
-      { "label": "エ", "text": "特定商取引法" }
+      { "label": "ア", "text": "特定商取引法" },
+      { "label": "イ", "text": "不正アクセス禁止法" },
+      { "label": "ウ", "text": "個人情報保護法" },
+      { "label": "エ", "text": "AI事業者ガイドライン" }
     ],
-    "correctLabel": "ア",
+    "correctLabel": "エ",
     "explanation": "AI事業者ガイドラインは、経済産業省・総務省が公表した、AI開発者・提供者・利用者それぞれの立場で留意すべき事項をまとめた指針。法的拘束力はないが、日本におけるAIガバナンスの基本的な考え方を示すソフトローとして位置づけられる。",
     "keywords": ["AI事業者ガイドライン", "AIガバナンス", "経済産業省", "ソフトロー"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-31",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "人工知能の定義",
+    "text": "モーター付きの装置が一定間隔で弁を開きます。予定表で決めた間隔を変えない装置について言えることはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "人が操作しなければ、入力の変化から規則を獲得している" },
+      { "label": "イ", "text": "装置の動きだけから、データで学習したとは言えない" },
+      { "label": "ウ", "text": "間隔が一定なら、学習済みの画像分類器を備えている" },
+      { "label": "エ", "text": "装置が動けば、報酬で動作を学習したと判断できる" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "一定の間隔で弁を開く処理はタイマーによる制御で実現できる。自動で動くことと、報酬から行動を学習することは別である。",
+    "keywords": ["人工知能", "ロボット", "自動制御"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-32",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "知識表現とエキスパートシステム",
+    "text": "施設案内のルールベースシステムで「祝日は平日と異なる」を追加したい。ルールベースらしい変更はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "過去の来館時刻を集めて回帰モデルを学習する" },
+      { "label": "イ", "text": "案内の正誤を報酬として行動方策を更新する" },
+      { "label": "ウ", "text": "日付を画像にして畳み込み層の重みを更新する" },
+      { "label": "エ", "text": "祝日かどうかで営業時間を分ける条件を記述する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "祝日の条件を明示して推論の規則に加える。回帰モデルを学習する方法なら、条件をそのまま記述する代わりにデータから関係を推定する。",
+    "keywords": ["知識表現", "ルールベース", "推論"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-33",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "探索・推論",
+    "text": "相手がこちらに最も不利な手を選ぶと仮定し、交互に手を打つゲームの次の一手を決めたい。どの評価が合いますか？",
+    "choices": [
+      { "label": "ア", "text": "相手の候補手を除き、自分が連続して打つと仮定する" },
+      { "label": "イ", "text": "相手の手番で、評価を選べる全手の平均にする" },
+      { "label": "ウ", "text": "自分の手番で評価を最大化し、相手の手番で最小化する" },
+      { "label": "エ", "text": "自分と相手の手番で、どちらも評価を最大化する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "ミニマックス法は自分側から見た評価を、自分の手番で最大、相手の手番で最小にする。相手の全手の平均は、相手が最悪の手を選ぶという前提を満たさない。",
+    "keywords": ["ミニマックス法", "探索木", "ゲーム"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-34",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "探索・推論",
+    "text": "倉庫内の通路をグラフで表します。まずどこか一つ出口に到達できる経路を見つけるため、未訪問の分岐を一方向にたどれるだけたどり、行き止まりから戻ります。この選び方はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "最後に見つけた未探索の地点から先に調べる" },
+      { "label": "イ", "text": "出口までの推定距離だけで各地点を順位づけする" },
+      { "label": "ウ", "text": "各辺の費用を加え、費用の小さい経路から調べる" },
+      { "label": "エ", "text": "最初に見つけた未探索の地点から先に調べる" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "深さ優先探索では最後に積んだ候補を先に取り出し、一本の枝を深くたどる。先に見つけた候補を先に処理するのは幅優先探索で、近い階層から調べる。",
+    "keywords": ["深さ優先探索", "幅優先探索", "スタック"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-35",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "機械学習",
+    "text": "部品の寸法から故障を予測する仕組みを、人が決めたしきい値方式から学習方式へ変えます。変更後の開発を表すのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "寸法の許容範囲を担当者が決め、条件式として登録する" },
+      { "label": "イ", "text": "故障しなかった部品を捨てて、固定の基準で分類する" },
+      { "label": "ウ", "text": "計測担当者を増やし、既存のしきい値は維持する" },
+      { "label": "エ", "text": "記録した寸法と故障の組から、判定に使う関係を推定する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "学習方式では事例の組から判定に必要な関係を推定する。人が固定の許容範囲を条件式にする方式では、その判定規則をデータから学習しない。",
+    "keywords": ["機械学習", "ルールベース", "特徴量"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-36",
+    "examId": "g-kentei",
+    "field": "ai-history",
+    "subField": "人工知能分野で議論される問題",
+    "text": "屋内ロボットが物を移動した後、あり得る影響を一つずつ点検して次の動作に進めません。今回の目的に必要な影響を選び出し、変化しない事柄も整理する課題はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "フレーム問題" },
+      { "label": "イ", "text": "チューリングテスト" },
+      { "label": "ウ", "text": "シンボルグラウンディング問題" },
+      { "label": "エ", "text": "中国語の部屋" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "行動後の影響のうち何が関係し、何が変化しないかを扱うのがフレーム問題である。シンボルグラウンディング問題は記号に実世界での意味をどう結び付けるかを問う。",
+    "keywords": ["フレーム問題", "行動", "推論"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-37",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "教師あり学習",
+    "text": "店舗の来客データから、翌日に来る人数を数値で見積もります。予測結果を「多い」「少ない」に丸めない場合、どの課題として扱いますか？",
+    "choices": [
+      { "label": "ア", "text": "分類" },
+      { "label": "イ", "text": "回帰" },
+      { "label": "ウ", "text": "クラスタリング" },
+      { "label": "エ", "text": "次元削減" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "人数を数値として予測するので回帰である。「多い」「少ない」のような区分を予測する場合は分類になる。",
+    "keywords": ["回帰", "分類", "教師あり学習"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-38",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "教師なし学習",
+    "text": "商品の購入履歴から、顧客同士の買い方の似かよりを調べてグループを作ります。既存の顧客区分はありません。何を行いますか？",
+    "choices": [
+      { "label": "ア", "text": "顧客を特徴量に基づいてクラスタリングする" },
+      { "label": "イ", "text": "グループに分けず顧客の特徴量の数を削減する" },
+      { "label": "ウ", "text": "全顧客の翌月の売上を回帰で予測する" },
+      { "label": "エ", "text": "顧客を既存の等級に割り当てる分類器を学習する" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "クラスタリングはラベルのない顧客を特徴の近さなどに基づいてまとめる。分類では通常、学習用の正解となる既存の区分が必要になる。",
+    "keywords": ["クラスタリング", "顧客分析", "教師なし学習"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-39",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "AIに必要な数理・統計知識",
+    "text": "同じアンケートの回答値すべてに5を加えます。元の値と比べて平均と標準偏差はどうなりますか？",
+    "choices": [
+      { "label": "ア", "text": "平均は5増え、標準偏差は5倍になる" },
+      { "label": "イ", "text": "平均は変わらず、標準偏差だけ5増える" },
+      { "label": "ウ", "text": "平均は5増え、標準偏差は変わらない" },
+      { "label": "エ", "text": "平均も標準偏差も5増える" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "すべての値と平均が同じだけ移動するため、平均からの各値の差は変わらない。標準偏差は散らばりを表すので位置の変化には影響されない。",
+    "keywords": ["平均", "標準偏差", "平行移動"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-40",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "教師あり学習",
+    "text": "決定木で、ある候補の分割を試すと二つの子ノードのどちらにも正常品と不良品が同じ比率で残りました。分割前と比べたジニ不純度の減少はどうなりますか？",
+    "choices": [
+      { "label": "ア", "text": "サンプル数が減るため、不純度は必ず上がる" },
+      { "label": "イ", "text": "各子の比率は親と同じなので、減少しない" },
+      { "label": "ウ", "text": "子ノードが増える分だけ、不純度は必ず下がる" },
+      { "label": "エ", "text": "子ノードのサイズが同じ場合に限り、不純度は下がる" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "両方の子ノードのクラス比率が同じなら親の比率も同じで、重み付き不純度は変わらない。分割したという事実だけではラベルの混ざり具合は改善しない。",
+    "keywords": ["決定木", "ジニ不純度", "分割"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-41",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "アンサンブル学習",
+    "text": "複数の決定木を別々に学習し、予測を集約して個々の木のばらつきを抑えます。各木の学習用に元の行を復元抽出します。どの方式ですか？",
+    "choices": [
+      { "label": "ア", "text": "単一の木の枝刈り" },
+      { "label": "イ", "text": "ブースティング" },
+      { "label": "ウ", "text": "バギング" },
+      { "label": "エ", "text": "ホールドアウト" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "バギングは復元抽出したデータで複数のモデルを個別に学習し、予測を集約する。ブースティングでは前段の誤りなどを後段の学習に反映する。",
+    "keywords": ["バギング", "ブースティング", "復元抽出"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-42",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "教師なし学習",
+    "text": "k-means法で二つのクラスタができました。調べると、1つの特徴だけ値の桁が大きく、距離の計算に強く効いていました。各特徴を同程度の尺度で距離に反映したいとき、どの再実験が適切ですか？",
+    "choices": [
+      { "label": "ア", "text": "すべての列に同じ定数を足してから再学習する" },
+      { "label": "イ", "text": "各特徴の尺度を揃え、距離を計算して再学習する" },
+      { "label": "ウ", "text": "特徴をそのままにして、割り当て済みの番号だけ入れ替える" },
+      { "label": "エ", "text": "各クラスタに入った顧客の順を無作為に変更する" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "標準化などで特徴の尺度を揃えると、数値の大きな単位だけが距離を支配しにくくなる。全行に同じ定数を加えても、点同士の距離は変わらない。",
+    "keywords": ["k-means", "標準化", "距離"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-43",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "強化学習",
+    "text": "荷物運搬エージェントが分岐に来ます。現時点で最良と評価した経路を普段は選び、一定確率で候補から無作為に選びます。後者の役割はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "将来の報酬を無視し、今の報酬を無効化する" },
+      { "label": "イ", "text": "まだ評価の低い経路についても報酬の情報を得る" },
+      { "label": "ウ", "text": "すでに最高値の経路だけに試行を集中させる" },
+      { "label": "エ", "text": "訪問済みかどうかにかかわらず報酬の値を固定する" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "無作為な選択は探索にあたり、現在の評価で選ばれにくい経路も試せる。最良と評価した経路に集中するのは活用である。",
+    "keywords": ["イプシロン貪欲法", "探索", "活用"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-44",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "AIに必要な数理・統計知識",
+    "text": "100人の利用者のうち60人がアプリを使い、その60人のうち15人が通知を許可しました。アプリ利用者に限ったとき、通知を許可した割合はいくつですか？",
+    "choices": [
+      { "label": "ア", "text": "25％" },
+      { "label": "イ", "text": "60％" },
+      { "label": "ウ", "text": "40％" },
+      { "label": "エ", "text": "15％" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "条件であるアプリ利用者60人を分母にするので15÷60＝25％。15％は全体100人を分母にした割合である。",
+    "keywords": ["条件付き確率", "母集団", "割合"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-45",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "モデルの選択・評価",
+    "text": "分類器の適合率が0.75、再現率が0.50でした。この両方を等しく扱うF1値はいくつですか？",
+    "choices": [
+      { "label": "ア", "text": "0.375" },
+      { "label": "イ", "text": "0.75" },
+      { "label": "ウ", "text": "0.60" },
+      { "label": "エ", "text": "0.625" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "F1値は適合率と再現率の調和平均で、2×0.75×0.50÷(0.75＋0.50)＝0.60。0.625は二つの指標の算術平均である。",
+    "keywords": ["F1値", "適合率", "再現率"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-46",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "AIに必要な数理・統計知識",
+    "text": "利用時間と解約率の相関係数がほぼ0でした。散布図では利用時間が短すぎても長すぎても解約率が高く、中央で低くなっています。妥当な判断はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "直線的な関連は弱くても、非線形の関連はあり得る" },
+      { "label": "イ", "text": "相関係数がほぼ0なので、二つの変数は独立である" },
+      { "label": "ウ", "text": "相関係数がほぼ0なので、利用時間が解約率を下げる" },
+      { "label": "エ", "text": "両端で値が高ければ、強い正の直線関係がある" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "ピアソンの相関係数は直線的な関連を測る。U字型では増減が相殺されることがあり、係数が0に近いだけでは独立とは判断できない。",
+    "keywords": ["相関係数", "散布図", "非線形"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-47",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "強化学習",
+    "text": "ある状態で、方策が実際に選んだ次の行動の価値を目標に使って更新します。次の状態で取り得る行動の最大価値を使う方法との違いはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "最大価値を使う方法では、次状態の価値を使わず更新する" },
+      { "label": "イ", "text": "実際の選択を使う方法は、探索を含む現在の方策に沿って学ぶ" },
+      { "label": "ウ", "text": "実際の選択を使う方法は、常に最大価値の行動だけを評価する" },
+      { "label": "エ", "text": "最大価値を使う方法では、環境から受け取る報酬は不要になる" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "SARSAは次状態で実際に選んだ行動の価値を使うため、探索を含む行動方策に沿って学習する。Q学習は実際の次行動にかかわらず次状態の最大行動価値を使う。",
+    "keywords": ["SARSA", "Q学習", "方策"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-48",
+    "examId": "g-kentei",
+    "field": "ml-basics",
+    "subField": "教師あり学習",
+    "text": "クラス分けのため、少数の特徴を組み合わせた複雑な境界を描ける分類器を使います。訓練例のごく近くでのみガウスカーネルの値が大きい設定に変えると、何が起きやすくなりますか？",
+    "choices": [
+      { "label": "ア", "text": "個々の訓練例の近くに局所的な境界ができ、過学習しやすくなる" },
+      { "label": "イ", "text": "カーネルの幅しか変えていないので、境界の形は保たれる" },
+      { "label": "ウ", "text": "離れた訓練例同士も似ていると扱われ、境界が滑らかになる" },
+      { "label": "エ", "text": "訓練例の位置が無関係になり、境界が必ず直線になる" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "ガウスカーネルの幅が小さいと類似性が急減し、個々の例に合わせた細かな境界を作りやすい。離れた例も似て見えるのは幅を広げる方向の変化である。",
+    "keywords": ["ガウスカーネル", "サポートベクターマシン", "過学習"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-49",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "全結合層",
+    "text": "入力が3次元、出力が2次元の全結合層があります。各出力にバイアスを一つ置くと、学習するパラメータ数はいくつですか？",
+    "choices": [
+      { "label": "ア", "text": "12" },
+      { "label": "イ", "text": "6" },
+      { "label": "ウ", "text": "5" },
+      { "label": "エ", "text": "8" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "出力2個のそれぞれに入力3個分の重みとバイアス1個が必要なので2×(3＋1)＝8。6は重みだけを数えた値である。",
+    "keywords": ["全結合層", "重み", "バイアス"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-50",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "プーリング層",
+    "text": "特徴マップを区画に分けます。区画内で特徴への反応が一箇所でも強ければ、区画の出力を大きくしたい場合はどれが適していますか？",
+    "choices": [
+      { "label": "ア", "text": "最小値の取り出し" },
+      { "label": "イ", "text": "特徴マップ全体へのソフトマックス" },
+      { "label": "ウ", "text": "最大値プーリング" },
+      { "label": "エ", "text": "平均値プーリング" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "最大値プーリングは区画の最大反応をそのまま残す。平均値プーリングでは、他の反応が弱いと一箇所の強い反応は薄まる。",
+    "keywords": ["プーリング", "特徴マップ", "最大値"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-51",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "畳み込み層",
+    "text": "画像の一部分だけに見える細い傷を、画像内の別の位置でも探します。畳み込み層のフィルタが持つ性質はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "画像上の位置ごとに独立した重みだけを使う" },
+      { "label": "イ", "text": "画像の位置情報を入力前にすべて除く" },
+      { "label": "ウ", "text": "各位置で画像全体の平均値だけを出す" },
+      { "label": "エ", "text": "同じフィルタの重みを異なる位置で使う" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "畳み込みでは同じフィルタを移動させて各位置を調べるため、異なる位置でも同じ局所的な特徴を検出できる。位置ごとに独立した重みを持つ方式はその共有を行わない。",
+    "keywords": ["畳み込み層", "フィルタ", "重み共有"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-52",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "データ拡張",
+    "text": "速さの異なる読み上げ音声も文字起こしできるようにしたい。正解の文字列を保ったまま、訓練例を増やす方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "音声は維持し、正解の文字列の単語を無作為に入れ替える" },
+      { "label": "イ", "text": "評価音声を複製し、訓練用にもそのまま加える" },
+      { "label": "ウ", "text": "文字列と対応しない無音区間だけを訓練例に置き換える" },
+      { "label": "エ", "text": "発話の内容を変えずに、音声の再生速度を少し変えた例を足す" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "発話内容が維持される範囲で速度を変えれば、同じ正解の異なる音声例が得られる。正解の単語を入れ替えると音声と文字列の対応が崩れる。",
+    "keywords": ["データ拡張", "音声", "ラベル"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-53",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "正規化層",
+    "text": "バッチ正規化を含むモデルで、運用時にデータを1件ずつ判定します。標準的な推論モードで使う平均と分散はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "出力ラベルごとに求めた正解件数の統計量" },
+      { "label": "イ", "text": "推論中の1件から各チャネルで計算した統計量" },
+      { "label": "ウ", "text": "学習中に蓄積した統計量" },
+      { "label": "エ", "text": "評価データ全件を先に再学習して得た統計量" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "一般的なバッチ正規化は推論時に学習中の移動統計量を使用する。その場のバッチ統計を使う訓練時の動作を1件ずつ適用する方法とは異なる。",
+    "keywords": ["バッチ正規化", "移動平均", "推論"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-54",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "正規化層",
+    "text": "入力文が1件ずつ到着するモデルで、他の文を待たずに、各トークンの特徴ベクトルの成分をまとめて正規化したい。適切な方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "バッチごとの統計量を使うバッチ正規化" },
+      { "label": "イ", "text": "レイヤー正規化" },
+      { "label": "ウ", "text": "L2正則化" },
+      { "label": "エ", "text": "重みの初期化" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "レイヤー正規化はこの例ではトークンごとの特徴軸に統計量を求める。他のサンプルを含むミニバッチの統計量に依存する方式とは、統計を取る軸が異なる。",
+    "keywords": ["レイヤー正規化", "特徴軸", "バッチ正規化"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-55",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "誤差関数",
+    "text": "配送時間を予測します。まれに極端な遅延があります。大きい誤差を二乗で強く扱わず、誤差の大きさに比例した損失にしたい場合はどれを選びますか？",
+    "choices": [
+      { "label": "ア", "text": "平均二乗誤差（MSE）" },
+      { "label": "イ", "text": "平均絶対誤差（MAE）" },
+      { "label": "ウ", "text": "二乗平均平方根誤差（RMSE）" },
+      { "label": "エ", "text": "多クラス交差エントロピー" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "MAEは各誤差の絶対値を平均し、個々の誤差に比例する。RMSEは最後に平方根を取るが、その前に誤差を二乗するので、大きい誤差が相対的に強く効く。",
+    "keywords": ["MAE", "MSE", "RMSE"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-56",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "最適化手法",
+    "text": "損失の下り坂の方向は分かっていますが、更新のたびに谷を行き過ぎて反対側に振れます。まず試す調整として合うのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "学習率を上げ、重みを一度に遠くへ動かす" },
+      { "label": "イ", "text": "評価用データの順番だけを学習のたびに変える" },
+      { "label": "ウ", "text": "学習率を下げ、重みの一回の移動量を抑える" },
+      { "label": "エ", "text": "すべての重みの勾配の符号を反転する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "学習率を下げると同じ勾配でも更新幅が小さくなり、谷を飛び越えにくくなる。学習率を上げると移動量が増すので、振動を悪化させ得る。",
+    "keywords": ["学習率", "勾配降下法", "振動"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-57",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "正則化",
+    "text": "予測モデルの重みは多くを残しながら、極端に大きな値を取りにくくしたい。重みへの罰則として適したものはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "重みの二乗和を損失に足す" },
+      { "label": "イ", "text": "損失から重みの二乗和を引く" },
+      { "label": "ウ", "text": "訓練例の誤差を損失から除く" },
+      { "label": "エ", "text": "重みの絶対値の和を損失に足す" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "L2正則化では重みの二乗和を罰則にして、大きな値を抑える。絶対値の和を足すL1正則化は重みがちょうど0になりやすく、疎な構造を作るときに用いられる。",
+    "keywords": ["L2正則化", "L1正則化", "重み"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-58",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "正則化",
+    "text": "訓練損失は下がり続け、検証損失はある時点で底を打って上がりました。早期終了を採用する場合、どの記録を残しますか？",
+    "choices": [
+      { "label": "ア", "text": "訓練損失が最小だった最後の時点の重み" },
+      { "label": "イ", "text": "検証損失が最小だった時点の重み" },
+      { "label": "ウ", "text": "検証損失が最大だった時点の重み" },
+      { "label": "エ", "text": "最初に訓練損失が上がった時点の重み" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "未学習の検証データで損失が最小だった重みを使うことで、訓練データへの当てはまりが強まりすぎる前のモデルを選べる。訓練損失だけで選ぶと過学習を捉えにくい。",
+    "keywords": ["早期終了", "検証損失", "過学習"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-59",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "Attention",
+    "text": "文章を生成するモデルで、訓練中も各位置から右側の正解トークンが見えないようにします。自己注意にどんな処理をしますか？",
+    "choices": [
+      { "label": "ア", "text": "直前までの位置に向けた注意スコアをマスクする" },
+      { "label": "イ", "text": "未来位置への注意の重みを一律に増やす" },
+      { "label": "ウ", "text": "未来位置に向けた注意スコアをマスクする" },
+      { "label": "エ", "text": "各トークンが同じ位置だけを参照するようにする" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "因果マスクは未来位置の注意重みを0にし、左側の文脈を使う。自分の位置以外をすべて遮ると、過去のトークンからも文脈を得られない。",
+    "keywords": ["因果マスク", "自己注意", "自己回帰"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-60",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "畳み込み層",
+    "text": "畳み込みの前に入力の周囲をゼロで埋めます。周囲を埋めない場合に比べて、この操作から得られる効果はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "フィルタの中心を入力の端に近い位置まで移せる" },
+      { "label": "イ", "text": "処理後の各位置が画像の全画素を参照する" },
+      { "label": "ウ", "text": "フィルタの重みを位置ごとに変更できる" },
+      { "label": "エ", "text": "フィルタが走査する間隔を広げられる" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "パディングは入力の外側に値を置いて、端付近でもフィルタを適用できるようにする。走査の間隔を決めるのはストライドである。",
+    "keywords": ["パディング", "ストライド", "畳み込み"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-61",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "ニューラルネットワークとディープラーニング",
+    "text": "全結合層を何段も重ねられますが、層の間に非線形な処理が一切ありません。このネットワークが表現できる写像について正しい説明はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "層を重ねるだけで曲線の分類境界を表せる" },
+      { "label": "イ", "text": "バイアスがあるので入力の符号ごとに異なる傾きを持てる" },
+      { "label": "ウ", "text": "全体を一つのアフィン写像にまとめられる" },
+      { "label": "エ", "text": "十分な層を重ねれば入力を二乗する写像になる" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "線形変換と定数の加算からなるアフィン写像は、合成してもアフィン写像である。バイアスだけでは入力の領域ごとに傾きを変えられない。",
+    "keywords": ["全結合層", "アフィン写像", "非線形性"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-62",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "回帰結合層",
+    "text": "文の最初に登場した主語を後半まで保持したい場合、LSTMのセルで望ましいゲートの動きはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "保持中は忘却ゲートで既存のセル状態を残す" },
+      { "label": "イ", "text": "主語を読み終えたら入力ゲートで既存の状態を直接増幅する" },
+      { "label": "ウ", "text": "保持中は忘却ゲートで既存のセル状態を消す" },
+      { "label": "エ", "text": "出力ゲートを閉じるたびに既存のセル状態を消す" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "忘却ゲートが1に近いと、前のセル状態が次に残りやすい。出力ゲートはセル状態を隠れ状態としてどれだけ出すかを制御し、セル状態の消去を直接行う役割ではない。",
+    "keywords": ["LSTM", "忘却ゲート", "セル状態"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-63",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "オートエンコーダ",
+    "text": "センサーの正常時データだけでオートエンコーダを学習し、予測時は入力と復元値を比較します。異常候補の拾い方として合うのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "復元誤差が小さい入力だけを異常候補にする" },
+      { "label": "イ", "text": "復元値が入力と等しい入力を候補から優先的に拾う" },
+      { "label": "ウ", "text": "正常データよりも復元誤差が大きい入力を候補にする" },
+      { "label": "エ", "text": "出力を故障クラスの確率とみなし、最大のクラスを選ぶ" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "正常時のパターンを再構成するよう学習すると、異なるパターンは復元誤差が大きくなることがある。出力は再構成した入力で、故障ラベルを学習した分類確率ではない。",
+    "keywords": ["オートエンコーダ", "復元誤差", "異常検知"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-64",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "誤差逆伝播法",
+    "text": "損失に向かう二つの枝が、同じ中間表現を参照しています。その中間表現に関する損失の勾配を逆伝播で求めるとき、どう扱いますか？",
+    "choices": [
+      { "label": "ア", "text": "二つの枝から来た勾配の寄与を掛け合わせる" },
+      { "label": "イ", "text": "演算の順に関係なく、最初の枝の勾配を採用する" },
+      { "label": "ウ", "text": "絶対値が大きい枝の寄与だけを採用する" },
+      { "label": "エ", "text": "二つの枝から来た勾配の寄与を足し合わせる" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "複数の経路を経由して損失へ影響する場合、連鎖律で求めた各経路の寄与を加える。一つの経路の途中では局所勾配を掛けるが、枝ごとの寄与同士は掛けない。",
+    "keywords": ["誤差逆伝播法", "連鎖律", "計算グラフ"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-65",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "活性化関数",
+    "text": "ReLUを使う層で、一つのユニットへの総入力がすべての訓練例で負になり、そのユニットに流れる勾配が0です。負の領域にも勾配を残す変更はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "負の領域を一定の負値に置き換える関数を使う" },
+      { "label": "イ", "text": "負の入力で常に0を返すReLUを同じ設定で使い続ける" },
+      { "label": "ウ", "text": "ReLUの出力に一定の値を足し、全体を上に移す" },
+      { "label": "エ", "text": "負の領域に小さな正の傾きを持つLeaky ReLUへ替える" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "Leaky ReLUでは負の入力に対しても傾きが0にならない。ReLUの出力を定数だけ持ち上げても、負の入力領域の傾きは0のままである。",
+    "keywords": ["Leaky ReLU", "勾配", "活性化関数"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-66",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "Attention",
+    "text": "ある文で、クエリと各キーの内積がすべて等しくなりました。マスクがなく、標準的なソフトマックス注意を使うと、このクエリの出力はどうなりますか？",
+    "choices": [
+      { "label": "ア", "text": "各キーの単純和になる" },
+      { "label": "イ", "text": "各バリューの等重み平均になる" },
+      { "label": "ウ", "text": "各バリューの要素ごとの最大値になる" },
+      { "label": "エ", "text": "最後のトークンのバリューだけになる" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "同じスコアのソフトマックスは一様な重みを返し、出力はバリューの等重み平均になる。類似度を計算するキーそのものを集約する処理ではない。",
+    "keywords": ["Attention", "ソフトマックス", "バリュー"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-67",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "スキップ結合",
+    "text": "同じ次元の入力xに残差分岐の出力F(x)を足します。ある例でFの入力に対する勾配が0に近いとき、入力への逆伝播についてどの説明が合いますか？",
+    "choices": [
+      { "label": "ア", "text": "入力勾配は恒等経路と残差分岐の勾配の積になる" },
+      { "label": "イ", "text": "残差分岐の勾配が0に近ければ、入力勾配は同じく0になる" },
+      { "label": "ウ", "text": "恒等経路を通る勾配が残り得る" },
+      { "label": "エ", "text": "恒等経路の勾配は残差分岐の勾配と常に相殺する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "xをそのまま足す経路の微分は恒等写像なので、残差分岐の微分が小さくてもその経路から勾配が伝わる。分岐の勾配を掛けるのではなく、それぞれの寄与を加える。",
+    "keywords": ["スキップ結合", "恒等写像", "勾配"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-68",
+    "examId": "g-kentei",
+    "field": "deep-learning",
+    "subField": "誤差関数",
+    "text": "異なる写真でも同じ型の部品なら表現を近づけ、別の型なら離す埋め込みを訓練したい。目的に合う損失はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "各写真の全画素を複製するための再構成誤差" },
+      { "label": "イ", "text": "全サンプルの表現を一つの点に集める中心への距離" },
+      { "label": "ウ", "text": "入力画像の明るさだけを当てる回帰損失" },
+      { "label": "エ", "text": "正例ペアと負例ペアの距離に基づくコントラスト損失" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "コントラスト損失は同じ型のペアを近づけ、異なる型のペアを離す学習に使える。再構成誤差は元の画素を復元する目的で、型同士の距離を直接制御しない。",
+    "keywords": ["Contrastive Loss", "埋め込み", "距離学習"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-69",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "画像認識",
+    "text": "道路画像のすべての画素を「車」「道路」「歩道」などに分けます。同じ種類の車を個体別に区別する必要はありません。どの処理ですか？",
+    "choices": [
+      { "label": "ア", "text": "セマンティックセグメンテーション" },
+      { "label": "イ", "text": "バウンディングボックスによる物体検出" },
+      { "label": "ウ", "text": "画像全体のクラス分類" },
+      { "label": "エ", "text": "インスタンスセグメンテーション" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "セマンティックセグメンテーションは各画素にクラスを割り当てる。同じクラスの車を別個体として分ける場合はインスタンスセグメンテーションを用いる。",
+    "keywords": ["画像認識", "セマンティックセグメンテーション", "画素"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-70",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "音声処理",
+    "text": "通話録音から、言葉の内容を変えずに「登録された誰が話しているか」を判定したい。主に必要なのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "音声認識" },
+      { "label": "イ", "text": "音声合成" },
+      { "label": "ウ", "text": "機械翻訳" },
+      { "label": "エ", "text": "話者識別" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "話者識別は音声の特徴から話した人を特定する。音声認識は発話の内容を文字に変換する処理で、話者の特定とは目的が異なる。",
+    "keywords": ["話者識別", "音声認識", "音声特徴"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-71",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "マルチモーダル",
+    "text": "撮影した写真を「湯気が立つカップ」と入力して探したい。写真に説明文がなくても検索するための方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "写真を圧縮し、画像ファイルの容量だけで順位づけする" },
+      { "label": "イ", "text": "写真の撮影日時だけを文の埋め込みと比較する" },
+      { "label": "ウ", "text": "写真の画素配列と検索文の文字列を完全一致で比較する" },
+      { "label": "エ", "text": "画像と文を比較できる共通の埋め込み空間に写す" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "画像と文の対応を学習した共通空間では、近さから意味の合う写真を検索できる。撮影日時には被写体の意味が含まれないため、日時だけでは求める検索にならない。",
+    "keywords": ["マルチモーダル", "共通埋め込み", "画像検索"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-72",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "自然言語処理",
+    "text": "活動報告を要約するとき、原文にある文だけを選び、そのまま並べたい。条件に合う方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "抽出型要約" },
+      { "label": "イ", "text": "抽象型要約" },
+      { "label": "ウ", "text": "文書全体の感情分類" },
+      { "label": "エ", "text": "系列からの固有表現抽出" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "抽出型要約は原文から重要な文などを選んで構成する。抽象型要約は元の複数の表現を言い換えた新しい文を生成する場合がある。",
+    "keywords": ["抽出型要約", "抽象型要約", "自然言語処理"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-73",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "自然言語処理",
+    "text": "文書のトークナイザが、未知の製品名を一文字ずつ切るよりも短い系列にしつつ、単語丸ごとの未知語扱いを減らしたい。どの設計が合いますか？",
+    "choices": [
+      { "label": "ア", "text": "一文まるごとを辞書の一要素として登録する" },
+      { "label": "イ", "text": "学習時の単語だけを一語一単位にし、未登録語は共通記号にする" },
+      { "label": "ウ", "text": "頻出する文字列の断片を語彙として使い、未知の語を組み立てる" },
+      { "label": "エ", "text": "文字ごとに必ず一トークンを割り当てる" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "サブワード分割は頻出する断片を使えるので文字単位より短くしやすく、未登録の単語も分割して表現できる。単語単位で共通の未知語に置き換えると、製品名の違いを失う。",
+    "keywords": ["サブワード", "トークナイザ", "未知語"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-74",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "音声処理",
+    "text": "長さの違う音声から文字列を学習しますが、各文字が発音されたフレームのラベルはありません。入力と出力の順序が保たれる場合に使える方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "予測した文字を時刻に関係なく並べ替えて正解と比較する" },
+      { "label": "イ", "text": "各文字をあらかじめ一つのフレームに固定し、その割り当てだけを学習する" },
+      { "label": "ウ", "text": "CTCで、同じ文字列に対応する複数のアラインメントを扱う" },
+      { "label": "エ", "text": "発話の平均音量を1個のクラスに割り当てる" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "CTCは空白などを導入し、正解列に縮約できる複数の順序付き対応をまとめて扱う。各文字にフレームラベルを固定する方法は、ここで与えられていない対応情報を必要とする。",
+    "keywords": ["CTC", "音声認識", "アラインメント"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-75",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "深層強化学習",
+    "text": "ロボットアームの関節の目標角度を連続値で出したい。行動の候補を離散化して全列挙せず、行動を直接出力する方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "アクターが行動を出し、クリティックがその結果を評価する" },
+      { "label": "イ", "text": "カメラの画像分類器で、角度を使わず判定だけを返す" },
+      { "label": "ウ", "text": "標準的なDQNで全連続値に一つずつ出力ユニットを割り当てる" },
+      { "label": "エ", "text": "直前の角度を教師データとし、報酬と無関係に再現する" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "アクター・クリティックの連続制御用の方式では、アクターが連続行動を出力できる。標準的なDQNは有限個の離散行動の価値を評価する構成である。",
+    "keywords": ["アクター・クリティック", "連続制御", "DQN"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-76",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "データ生成",
+    "text": "手描きの記号画像を、二次元の潜在表現の近い点を通りながら少しずつ変化させて生成したい。用途に合う仕組みはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "物体検出器で、検出された枠の座標だけを補間する" },
+      { "label": "イ", "text": "画像分類器で、クラス名を順番に選びながら元画像を復元する" },
+      { "label": "ウ", "text": "入力画素を乱数で並べ替え、画像の変化を制御する" },
+      { "label": "エ", "text": "潜在分布を整えた変分オートエンコーダで、潜在点を補間して復号する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "変分オートエンコーダは潜在空間を連続的に扱いやすくし、補間した点から画像を復号できる。分類器はクラスを予測するため、一般に画像を復号する機能を持たない。",
+    "keywords": ["VAE", "潜在空間", "補間"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-77",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "転移学習・ファインチューニング",
+    "text": "事前学習済み画像モデルの特徴を使い、小規模な自社データで新しい分類ラベルに対応します。特徴抽出部の重みを固定する場合、何を学習しますか？",
+    "choices": [
+      { "label": "ア", "text": "元の分類層と特徴抽出部分のすべての重み" },
+      { "label": "イ", "text": "自社のラベルに対応する新しい分類層の重み" },
+      { "label": "ウ", "text": "学習用ラベルの代わりに、評価データの正解率だけ" },
+      { "label": "エ", "text": "固定している特徴抽出部分のすべての重み" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "固定した特徴抽出部の出力を入力とし、新しいラベルに対応する分類層だけを学習する。特徴抽出部も更新する全層の調整は、この固定条件から外れる。",
+    "keywords": ["転移学習", "特徴抽出", "重みの固定"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-78",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "モデルの解釈性",
+    "text": "画像分類の根拠を調べるため、一部を小さな四角で隠し、予測の変化を位置ごとに記録します。この方法で調べているのは何ですか？",
+    "choices": [
+      { "label": "ア", "text": "訓練画像のうちどの1枚が覚えられているか" },
+      { "label": "イ", "text": "領域内部での損失の勾配の正確な値" },
+      { "label": "ウ", "text": "画像の全画素に対して証明済みの因果効果" },
+      { "label": "エ", "text": "領域を隠したときに予測がどの程度変わるか" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "遮蔽を使う方法では、入力の一領域を変更した前後の予測差を見る。入力に関する勾配を直接計算しているわけではなく、遮蔽の仕方にも結果は依存する。",
+    "keywords": ["遮蔽", "モデルの解釈性", "予測感度"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-79",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "モデルの軽量化",
+    "text": "スマートフォン向けに、モデルの重みを32ビット浮動小数点から8ビット整数で近似して保存します。どの軽量化方法ですか？",
+    "choices": [
+      { "label": "ア", "text": "量子化" },
+      { "label": "イ", "text": "データ拡張" },
+      { "label": "ウ", "text": "枝刈り" },
+      { "label": "エ", "text": "知識蒸留" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "量子化は少ないビット数で数値を近似して表現する。枝刈りは不要と判断した重みやチャネルなどを除く方法で、各数値の精度を下げる操作とは異なる。",
+    "keywords": ["量子化", "枝刈り", "モデル軽量化"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-80",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "画像認識",
+    "text": "物体検出で同一クラスの候補枠が重なったため、非最大抑制をかけます。候補の信頼度と交差領域の比率（IoU）を使う標準的な方法はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "枠が重ならないものから先に、信頼度が高くても削除する" },
+      { "label": "イ", "text": "面積が小さい枠を除き、信頼度とIoUは用いない" },
+      { "label": "ウ", "text": "候補枠すべての座標を平均し、信頼度に関係なく一つにまとめる" },
+      { "label": "エ", "text": "信頼度の高い枠を残し、IoUがしきい値を超える低信頼度の枠を抑える" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "非最大抑制は選んだ高信頼度の枠と大きく重なる候補を除去し、重複検出を減らす。枠の座標を加重平均で融合する設計もあるが、標準的な非最大抑制では枠を平均しない。",
+    "keywords": ["非最大抑制", "IoU", "物体検出"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-81",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "データ生成",
+    "text": "画像の潜在表現を少数の代表ベクトルから選ぶ形式にし、後段でその選択列を学習したい。変分オートエンコーダ系のどの仕組みが合いますか？",
+    "choices": [
+      { "label": "ア", "text": "GANの識別器の最終出力だけを画像の画素にする" },
+      { "label": "イ", "text": "連続潜在変数のVAEで正規分布から値を取る" },
+      { "label": "ウ", "text": "VQ-VAEで符号帳のベクトルを選ぶ" },
+      { "label": "エ", "text": "オートエンコーダの入力画像だけを回転する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "VQ-VAEは潜在表現を符号帳のベクトルに対応づけて離散化する。通常の連続潜在変数を持つVAEから値を取るだけでは、有限個の代表ベクトルを選ぶ形式にならない。",
+    "keywords": ["VQ-VAE", "ベクトル量子化", "符号帳"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-82",
+    "examId": "g-kentei",
+    "field": "ai-application",
+    "subField": "深層強化学習",
+    "text": "過去の遷移を取り出してDQNを学習します。学習するネットワークから次状態の目標値も毎回計算すると、両方の値が同時に動きます。目標値を安定させるために行う処理はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "目標値と予測値の両方を同じ勾配で直ちに更新する" },
+      { "label": "イ", "text": "目標値用のネットワークを設け、一定間隔で学習中の重みを写す" },
+      { "label": "ウ", "text": "経験再生に保存した遷移を、必ず発生順に取り出す" },
+      { "label": "エ", "text": "モデルの出力を学習せず、行動の選択確率だけを固定する" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "ターゲットネットワークの重みを一定期間固定すると、学習側が変わるたびに目標値まで変わるのを抑えられる。経験再生は遷移を再利用し、標本間の相関を弱める仕組みである。",
+    "keywords": ["DQN", "ターゲットネットワーク", "経験再生"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-83",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "個人情報保護法",
+    "text": "学習支援アプリが集める受講履歴の使い道を書きます。利用目的を具体的に示した案はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "受講履歴を使って、未完了の講座と復習の候補を本人の画面に表示する" },
+      { "label": "イ", "text": "受講履歴を、利用者に有益になり得るさまざまな施策に使う" },
+      { "label": "ウ", "text": "受講履歴を、サービス向上を含む事業活動に活用する" },
+      { "label": "エ", "text": "受講履歴を、当社が必要と認める活動全般に利用する" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "利用目的は本人が利用の範囲を合理的に見通せる程度に具体化する。サービス向上という表現だけでは、どんな処理に使われるかを予測しにくい。",
+    "keywords": ["利用目的の特定", "個人情報保護法", "受講履歴"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-84",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "透明性",
+    "text": "施設の問い合わせ窓口で、自動応答と職員からの回答が同じ画面に現れます。利用者が自動応答だと分かり、職員へ連絡できる設計はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "応答の文字サイズだけを変え、表示の意味を説明しない" },
+      { "label": "イ", "text": "自動応答にその旨を表示し、職員につなぐ操作を案内する" },
+      { "label": "ウ", "text": "開発チーム内で利用モデルを記録し、画面の表示は区別しない" },
+      { "label": "エ", "text": "自動応答にも毎回異なる職員名を表示し、見分けにくくする" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "回答元と職員への切替方法が見えれば、利用者は相手を知って次の行動を選べる。内部の記録だけでは利用者から応答元を判断できない。",
+    "keywords": ["透明性", "自動応答", "利用者への通知"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-85",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "AIプロジェクトの進め方",
+    "text": "点検画像から部品の傷を見つける実証を始めます。最初にチームで決めると、導入に進むかどうかを判断しやすいのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "撮影件数を増やし、その件数の達成だけで導入を決める" },
+      { "label": "イ", "text": "許容する見逃しと、担当者が確認できる件数の基準を決める" },
+      { "label": "ウ", "text": "モデル名を先に決め、成功の基準は精度を見た後に決める" },
+      { "label": "エ", "text": "画面を先に完成させ、点検での使い方は導入後に決める" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "現場が許容できる見逃しや確認負荷を事前に決めておけば、実証で測る項目と判定の基準になる。モデルの種類を先に決めても、業務で受け入れられる性能は定まらない。",
+    "keywords": ["PoC", "業務要件", "評価基準"],
+    "difficulty": "beginner"
+  },
+  {
+    "id": "gk-86",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "個人情報保護法",
+    "text": "学習支援の事業者が、個人データに当たる教材配送先の一覧をシステム移行のため外部会社に預けます。委託元の対応として適切なものはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "守秘義務を契約に記載した時点で、以降の取扱確認を終える" },
+      { "label": "イ", "text": "委託先の安全管理措置を確認し、委託後も取扱状況に応じて監督する" },
+      { "label": "ウ", "text": "委託先が個人情報を扱う事業者なら、委託元の監督を省く" },
+      { "label": "エ", "text": "移行後にデータを返却させれば、移行作業中の措置は調べなくてよい" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "個人データの取扱いの委託では、安全管理が図られるよう委託先を必要かつ適切に監督する。契約内容の確認だけで、委託後の取扱状況を把握する必要がなくなるわけではない。",
+    "keywords": ["個人情報保護法", "委託先の監督", "安全管理措置"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-87",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "著作権法",
+    "text": "事業者が生成画像を広告に掲載します。既存イラストに似ていると指摘を受けたとき、検討すべき点はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "既存イラストと題材が共通する時点で、表現や経緯に関係なく侵害になる" },
+      { "label": "イ", "text": "AIで生成していれば、似ている表現や作成経緯を検討する必要はない" },
+      { "label": "ウ", "text": "既存作品の創作的な表現との類似性と、既存作品への依拠性を調べる" },
+      { "label": "エ", "text": "広告掲載は生成後の行為なので、AIの学習に関する規定だけで判断する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "生成物を利用する場合も、既存作品の表現との類似性と依拠性が著作権侵害の検討に関わる。題材やアイデアの共通だけで、創作的表現が似ているとは言えない。",
+    "keywords": ["著作権法", "類似性", "依拠性"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-88",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "データの収集・加工・分析・学習",
+    "text": "複数の計測器を使って野菜の出荷量を予測します。値が0の日の一部は、実際には機器が停止していて計測されていません。学習前にすべきことはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "0をすべて出荷なしとみなし、他の項目だけを確認する" },
+      { "label": "イ", "text": "0をすべて全期間の平均に置き換え、停止日は確認しない" },
+      { "label": "ウ", "text": "0がある日を理由を問わず除き、残った日のみを使う" },
+      { "label": "エ", "text": "停止ログと照合し、測定済みの0と欠測を区別する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "未計測と実測0は意味が異なり、ログと照合すると適切に区別できる。0を一律に平均へ変えると、正しく測れた出荷なしの日の情報まで失う。",
+    "keywords": ["欠測", "データ品質", "前処理"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-89",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "AIプロジェクトの進め方",
+    "text": "小型店舗で需要予測を試したところ良い結果でした。次は価格帯と来客の傾向が違う大型店舗に導入したい。全面展開の前に優先するのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "二つの店舗のデータを混ぜ、学習に使ったデータで再評価する" },
+      { "label": "イ", "text": "大型店舗でも限定導入し、既存の手順と比較する" },
+      { "label": "ウ", "text": "小型店舗での精度だけを根拠に全大型店舗へ展開する" },
+      { "label": "エ", "text": "大型店舗の条件を測らず、元モデルの学習時間だけを延ばす" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "導入先の条件が異なるため、その店舗で運用を小さく試し、既存手順と比較する。学習に使ったデータでの再評価では、導入先での性能を見積もれない。",
+    "keywords": ["PoC", "段階導入", "運用評価"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-90",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "公平性",
+    "text": "サービスの対象者を選ぶ分類器で、資格のある人を誤って落とす割合が属性ごとに異なるかを確認したい。何を比べますか？",
+    "choices": [
+      { "label": "ア", "text": "実際に資格がある人のうち、不適格と予測された割合を属性別に比べる" },
+      { "label": "イ", "text": "全利用者のうち、適格と予測された人の割合だけを比べる" },
+      { "label": "ウ", "text": "属性別の利用者数を比較し、判定結果は集計に入れない" },
+      { "label": "エ", "text": "適格と予測された人のうち、資格がある割合を属性別に比べる" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "実際の適格者を分母にした誤判定の割合が偽陰性率で、目的に合う。適格と予測した人を分母にすると適合率になり、誤って落とした適格者を測れない。",
+    "keywords": ["公平性", "偽陰性率", "適合率"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-91",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "プライバシー",
+    "text": "匿名の施設利用記録を公開します。氏名を消した記録にも、まれな利用時間と精密な位置の組が含まれ、別の公開記録と突合できそうです。次の対応はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "行番号を振り直し、時刻や位置の粒度は維持する" },
+      { "label": "イ", "text": "すべての時刻を同じ幅だけずらし、変換量も公開する" },
+      { "label": "ウ", "text": "公開する時刻や位置の粒度を見直し、突合リスクを評価する" },
+      { "label": "エ", "text": "氏名欄を消したことで公開可能とみなし、属性は精密なまま公開する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "複数の属性を外部情報と突合すると、名前がなくても特定につながることがある。行番号を変えても照合に使われる時刻や位置の情報は残る。",
+    "keywords": ["再識別", "プライバシー", "データの粒度"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-92",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "安全性とセキュリティ",
+    "text": "仕分け機が未知の容器に対して低い確信度を示しました。誤った行き先に送ると現場で混入を見つけにくい場合、運用でどうしますか？",
+    "choices": [
+      { "label": "ア", "text": "確信度が低い容器は自動仕分けを保留して担当者に確認を求める" },
+      { "label": "イ", "text": "確信度が低い容器は、一律で頻度が最も高い行き先に送る" },
+      { "label": "ウ", "text": "確信度のしきい値を上げ、保留した品の行き先は記録しない" },
+      { "label": "エ", "text": "最も高いクラスが低い確信度でも、他の容器と同様に自動処理する" }
+    ],
+    "correctLabel": "ア",
+    "explanation": "保留して人に渡す経路があれば、誤仕分けしたまま進むリスクを抑えられる。常に最大スコアのクラスを採れば、全候補の確信度が低い場合も自動で処理される。",
+    "keywords": ["安全性", "人の確認", "判定保留"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-93",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "悪用",
+    "text": "自治体の公式サイトをまねた偽の案内画像が出回りました。住民が案内の真偽を確認しやすい対応はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "自動検出器で偽の判定が出なければ、公式確認は省く" },
+      { "label": "イ", "text": "偽画像と同じ情報を別の画像にし、画像だけを再配布する" },
+      { "label": "ウ", "text": "画像の見た目だけで真偽判定するよう住民に案内する" },
+      { "label": "エ", "text": "公式の確認ページに正しい案内を掲示し、公式の連絡経路から周知する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "正しい情報と照合できる公式の経路を示すと、住民は真偽を独立して確認できる。検出器の判定だけでは偽画像の見逃しを補えない。",
+    "keywords": ["偽情報", "情報の出所", "公式確認"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-94",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "環境保護",
+    "text": "二つのモデルが同程度の精度です。出力1件当たりの運用時電力を比べたい場合、どの測り方が適切ですか？",
+    "choices": [
+      { "label": "ア", "text": "端末と入力長を変えた測定で得た電力量の合計だけを比べる" },
+      { "label": "イ", "text": "過去の学習時間を比べ、推論時の消費の差とみなす" },
+      { "label": "ウ", "text": "同じ端末と同等の処理条件で、消費電力量を処理件数で割る" },
+      { "label": "エ", "text": "モデルファイルが小さい方の消費電力を0として集計する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "端末と処理条件を揃えて1件当たりの電力量に換算すると、比較したい運用時の差を捉えやすい。学習時間には、実際の推論1件に必要な電力量は表れない。",
+    "keywords": ["環境負荷", "推論", "電力量"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-95",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "労働政策",
+    "text": "社内で議事録の下書きをAIに任せます。担当者の新しい業務は、事実確認と誤った発言者名の訂正です。導入時の対応として適切なものはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "操作速度だけを研修し、誤りの扱いは各担当者の判断に委ねる" },
+      { "label": "イ", "text": "確認と修正の手順を共有し、担当者に実例を使った訓練を行う" },
+      { "label": "ウ", "text": "担当者に変更後の業務は伝えず、誤りが起きてから役割を決める" },
+      { "label": "エ", "text": "下書きの量だけを評価し、訂正にかかった時間や負荷は数えない" }
+    ],
+    "correctLabel": "イ",
+    "explanation": "導入で変わる役割に合わせて確認・訂正の技能を身につけられるようにする。単に操作を速くしても、発言の照合や誤りの訂正に必要な力は育ちにくい。",
+    "keywords": ["労働政策", "リスキリング", "業務設計"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-96",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "AIガバナンス",
+    "text": "オンライン申し込みの自動判定に異議が出ました。再審査を運用に入れる場合、どの対応が適切ですか？",
+    "choices": [
+      { "label": "ア", "text": "給与のように判定と無関係な情報を集め、自動判定を繰り返す" },
+      { "label": "イ", "text": "モデル製品名のみを通知し、申し立ての扱いは決めない" },
+      { "label": "ウ", "text": "異議が出るたびに同じ入力を同じモデルに送り、出力を返す" },
+      { "label": "エ", "text": "異議申立ての窓口を示し、担当者が原判定と追加事情を検討する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "異議に対応するには受付先を明示し、もとの判断や追加で分かった事情を調べる手順が必要になる。同じモデルを同じ入力で再実行しても、異議の理由は検討できない。",
+    "keywords": ["AIガバナンス", "異議申立て", "再審査"],
+    "difficulty": "intermediate"
+  },
+  {
+    "id": "gk-97",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "公平性",
+    "text": "属性ごとに陽性の割合が異なります。現在のモデルは両群で真陽性率と偽陽性率がそれぞれ同じで、どちらも0より大きい値です。この情報からどれが言えますか？",
+    "choices": [
+      { "label": "ア", "text": "二つの率が同じなら、陽性と判定される割合は必ず等しくなる" },
+      { "label": "イ", "text": "偽陽性率が同じなら、誤判定された実人数も必ず等しくなる" },
+      { "label": "ウ", "text": "二つの率が同じなので、適合率も必ず等しくなる" },
+      { "label": "エ", "text": "陽性の割合が違えば、適合率は群間で異なる" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "適合率は真陽性件数を予測陽性件数で割る。真陽性率と偽陽性率が正で共通でも、実際の陽性割合が変わると予測陽性の中の真陽性の割合が変わる。等しい真陽性率は適合率の一致を保証しない。",
+    "keywords": ["公平性", "ベースレート", "適合率"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-98",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "安全性とセキュリティ",
+    "text": "製造工程を変更してから、入力センサーの値の分布が以前と変わりました。運用中の分類器の精度低下や、入力と正解の関係の変化を判断したいとき、必要な調査はどれですか？",
+    "choices": [
+      { "label": "ア", "text": "入力分布が変わったという事実だけで、入力と正解の関係も変化したと結論づける" },
+      { "label": "イ", "text": "学習時の損失曲線だけを見直し、変更後の判定は調べない" },
+      { "label": "ウ", "text": "変更後の入力に正解ラベルを付け、予測の誤りや条件別の関係を確認する" },
+      { "label": "エ", "text": "モデルの出力件数が同じことを確かめ、精度も維持されたと判断する" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "入力分布の変化は監視の手がかりだが、それだけでは正解との関係や実際の精度を特定できない。変更後のサンプルの正解を確かめると、運用中の誤りを評価できる。",
+    "keywords": ["データドリフト", "モデル監視", "正解ラベル"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-99",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "プライバシー",
+    "text": "複数の施設が、利用者の記録を施設外に移さずに予測モデルを共同学習します。ローカルで計算した更新値を集約するとき、判断として適切なのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "原データを移さなければ、更新値は個人情報を含む手掛かりを残し得ない" },
+      { "label": "イ", "text": "各施設がデータをまとめて中央へ送るので、運用は集中学習と同じになる" },
+      { "label": "ウ", "text": "更新値を集約すれば、学習後のモデルからの情報流出の検討は不要になる" },
+      { "label": "エ", "text": "原データを移さずに学習できるが、更新値から漏れ得る情報も評価する" }
+    ],
+    "correctLabel": "エ",
+    "explanation": "連合学習では原データを各施設に置いて更新値を共有できる。更新値から訓練に使った情報が推測される場合があるため、原データを送らないだけでプライバシー保護は完結しない。",
+    "keywords": ["連合学習", "プライバシー", "モデル更新"],
+    "difficulty": "advanced"
+  },
+  {
+    "id": "gk-100",
+    "examId": "g-kentei",
+    "field": "ai-ethics-law",
+    "subField": "AIガバナンス",
+    "text": "複数部署で使う校務支援モデルが、評価基準の一部を下回りました。部署によって継続運用の判断が割れています。事前に定めておくと対応を揃えやすいのはどれですか？",
+    "choices": [
+      { "label": "ア", "text": "部署ごとに異なる評価値を使い、同じ名前で社内に公表する" },
+      { "label": "イ", "text": "停止の操作だけを定め、停止中の業務と再開の条件は後で決める" },
+      { "label": "ウ", "text": "停止基準、決定権限、代替手順、再開条件を運用計画に明記する" },
+      { "label": "エ", "text": "評価値は集計するが、継続や停止の決定者は事案ごとに変える" }
+    ],
+    "correctLabel": "ウ",
+    "explanation": "停止の条件と判断者に加え、代替手順と再開条件を決めると、サービスの中断から再開まで一貫して対応できる。停止ボタンの操作手順だけでは、判断や安全な再開の基準を揃えられない。",
+    "keywords": ["AIガバナンス", "停止基準", "リスク管理"],
     "difficulty": "advanced"
   }
 ]

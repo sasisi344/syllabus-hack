@@ -129,7 +129,7 @@ AIの説明には誤りが混ざることがあります。資格の範囲や受
 
 学ぶ側は、利用上のリスクから始めるなら[生成AIパスポートの20時間コース](/course/genai-pass/)、AIの仕組みや導入まで学ぶなら[G検定の20時間コース](/course/g-kentei/)で扱う範囲を比べられます。
 
-生成AIパスポートに決めた人は、[例題5問で最初に読む章を決める](/method/genai-passport-study-start/)ところから始められます。
+受ける資格が決まったら、例題5問で最初に読む章を決められます。[生成AIパスポートの勉強方法](/method/genai-passport-study-start/)と、[G検定は何から始める？](/method/g-kentei-study-start/)を用意しています。
 
 ---
 

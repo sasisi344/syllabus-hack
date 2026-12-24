@@ -111,6 +111,7 @@ export const certGroups: CertGroup[] = [
         name: 'G検定',
         href: '/method/g-kentei-hub/',
         description: 'AI活用人材の定番資格を2〜3ヶ月で取る',
+        courseHref: '/course/g-kentei/',
       },
       {
         name: '生成AIパスポート',

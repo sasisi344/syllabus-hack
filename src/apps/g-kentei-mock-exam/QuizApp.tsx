@@ -1,17 +1,29 @@
 /** @jsxImportSource preact */
 import { useState, useCallback, useMemo, useEffect, useRef } from 'preact/hooks';
-import type { Question, ExamResult } from './types';
+import type { ExamFormat, ExamResult, GKenteiField, Question } from './types';
 import { FIELD_LABELS } from './types';
 import { loadProgress, recordAttempt } from './progress';
 
 type ExamMode = 'menu' | 'exam' | 'result';
 
+const EXAM_FORMATS = {
+  short: { label: '30問・20分', timeLimitSec: 1200 },
+  full: { label: '100問・69分', timeLimitSec: 4140 },
+} satisfies Record<ExamFormat, { label: string; timeLimitSec: number }>;
+const FORMAT_OPTIONS: ExamFormat[] = ['short', 'full'];
+const SHORT_FIELD_COUNTS = {
+  'ai-history': 4,
+  'ml-basics': 5,
+  'deep-learning': 8,
+  'ai-application': 6,
+  'ai-ethics-law': 7,
+} satisfies Record<GKenteiField, number>;
+const EXAM_FIELDS = Object.keys(SHORT_FIELD_COUNTS) as GKenteiField[];
+
 export interface QuizAppProps {
   questions: Question[];
   examId: string;
   examName: string;
-  /** 模擬試験の制限時間（秒）。既定 20分 */
-  timeLimitSec?: number;
 }
 
 function shuffle<T>(arr: T[]): T[] {
@@ -47,28 +59,42 @@ ${q.choices.map((c) => `${c.label}. ${c.text}`).join('\n')}
 const buildGeminiDeepDiveUrl = (examName: string, q: Question, userAnswer: string | null): string =>
   `https://gemini.google.com/app?q=${encodeURIComponent(buildDeepDiveAiPrompt(examName, q, userAnswer))}`;
 
-export default function QuizApp({ questions, examId, examName, timeLimitSec = 1200 }: QuizAppProps) {
+export default function QuizApp({ questions, examId, examName }: QuizAppProps) {
   const [mode, setMode] = useState<ExamMode>('menu');
   const [currentIndex, setCurrentIndex] = useState(0);
   const [answers, setAnswers] = useState<Record<string, string>>({});
-  const [remainingSec, setRemainingSec] = useState(timeLimitSec);
-  const [progress, setProgress] = useState(() => loadProgress(examId));
+  const [remainingSec, setRemainingSec] = useState(EXAM_FORMATS.short.timeLimitSec);
+  const [progress, setProgress] = useState(() => ({
+    short: loadProgress(examId, 'short'),
+    full: loadProgress(examId, 'full'),
+  }));
   const [lastResult, setLastResult] = useState<ExamResult | null>(null);
 
   const containerRef = useRef<HTMLDivElement>(null);
   const timerRef = useRef<number | undefined>(undefined);
   const examSetRef = useRef<Question[]>([]);
+  const formatRef = useRef<ExamFormat>('short');
+  const answersRef = useRef<Record<string, string>>({});
+  const finishedRef = useRef(true);
   const startedAtRef = useRef<number>(0);
+  const deadlineRef = useRef<number>(0);
 
-  const scrollToTop = () => containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  const scrollToTop = useCallback(() => {
+    containerRef.current?.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  }, []);
 
   const finishExam = useCallback(() => {
-    if (typeof window !== 'undefined') window.clearInterval(timerRef.current);
+    if (finishedRef.current) return;
+    finishedRef.current = true;
+    window.clearInterval(timerRef.current);
     const set = examSetRef.current;
+    const submittedAnswers = answersRef.current;
+    const format = formatRef.current;
+    const completedAt = Date.now();
     const fieldStats: Record<string, { answered: number; correct: number }> = {};
     let score = 0;
     for (const q of set) {
-      const userAnswer = answers[q.id];
+      const userAnswer = submittedAnswers[q.id];
       const isCorrect = userAnswer === q.correctLabel;
       if (isCorrect) score += 1;
       if (!fieldStats[q.field]) fieldStats[q.field] = { answered: 0, correct: 0 };
@@ -79,49 +105,57 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
       score,
       total: set.length,
       fieldStats,
-      durationSec: Math.round((Date.now() - startedAtRef.current) / 1000),
-      completedAt: Date.now(),
+      durationSec: Math.round((Math.min(completedAt, deadlineRef.current) - startedAtRef.current) / 1000),
+      completedAt,
     };
-    const updated = recordAttempt(examId, result);
-    setProgress(updated);
+    const updated = recordAttempt(examId, format, result);
+    setProgress((prev) => ({ ...prev, [format]: updated }));
+    setAnswers(submittedAnswers);
     setLastResult(result);
     setMode('result');
     scrollToTop();
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [answers, examId]);
+  }, [examId, scrollToTop]);
 
   useEffect(() => {
     if (mode !== 'exam') return;
-    if (typeof window === 'undefined') return;
-    timerRef.current = window.setInterval(() => {
-      setRemainingSec((prev) => {
-        if (prev <= 1) {
-          window.clearInterval(timerRef.current);
-          finishExam();
-          return 0;
-        }
-        return prev - 1;
-      });
+    const timer = window.setInterval(() => {
+      const secondsLeft = Math.max(0, Math.ceil((deadlineRef.current - Date.now()) / 1000));
+      setRemainingSec(secondsLeft);
+      if (secondsLeft === 0) finishExam();
     }, 1000);
-    return () => {
-      if (typeof window !== 'undefined') window.clearInterval(timerRef.current);
-    };
-    // eslint-disable-next-line react-hooks/exhaustive-deps
-  }, [mode]);
+    timerRef.current = timer;
+    return () => window.clearInterval(timer);
+  }, [mode, finishExam]);
 
-  const startExam = useCallback(() => {
-    examSetRef.current = shuffle(questions);
+  const startExam = (format: ExamFormat) => {
+    if (!finishedRef.current) return;
+    const shuffled = shuffle(questions);
+    const selected = format === 'short'
+      ? EXAM_FIELDS.flatMap((field) => shuffled.filter((q) => q.field === field).slice(0, SHORT_FIELD_COUNTS[field]))
+      : shuffled;
+    examSetRef.current = format === 'short' ? shuffle(selected) : selected;
+    formatRef.current = format;
     startedAtRef.current = Date.now();
-    setAnswers({});
+    const { timeLimitSec } = EXAM_FORMATS[format];
+    deadlineRef.current = startedAtRef.current + timeLimitSec * 1000;
+    answersRef.current = {};
+    finishedRef.current = false;
+    setAnswers(answersRef.current);
     setCurrentIndex(0);
     setRemainingSec(timeLimitSec);
     setMode('exam');
     scrollToTop();
-  }, [questions, timeLimitSec]);
+  };
 
   const selectAnswer = useCallback((questionId: string, label: string) => {
-    setAnswers((prev) => ({ ...prev, [questionId]: label }));
-  }, []);
+    if (finishedRef.current) return;
+    if (Date.now() >= deadlineRef.current) {
+      finishExam();
+      return;
+    }
+    answersRef.current = { ...answersRef.current, [questionId]: label };
+    setAnswers(answersRef.current);
+  }, [finishExam]);
 
   const goTo = useCallback(
     (index: number) => {
@@ -130,7 +164,7 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
       setCurrentIndex(index);
       scrollToTop();
     },
-    []
+    [scrollToTop]
   );
 
   const activeSet = examSetRef.current;
@@ -144,23 +178,28 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
         <div class="ex-menu">
           <h2 class="ex-title">{examName}</h2>
           <p class="ex-subtitle">
-            全{questions.length}問 / 制限時間{formatTime(timeLimitSec)}の模擬試験形式です。回答は最後まで保持され、時間切れで自動採点されます。
+            受ける形式を選ぶとタイマーが動きます。時間切れになると自動で採点します。
           </p>
 
-          <div class="ex-stats">
-            <div class="ex-stat">
-              <span class="ex-stat-num">{progress.attempts.length}</span>
-              <span class="ex-stat-label">受験回数</span>
-            </div>
-            <div class="ex-stat">
-              <span class="ex-stat-num">{progress.bestScore}</span>
-              <span class="ex-stat-label">自己ベスト正解数</span>
-            </div>
+          <div class="ex-formats">
+            {FORMAT_OPTIONS.map((format) => (
+              <div class="ex-format" key={format}>
+                <div class="ex-stats">
+                  <div class="ex-stat">
+                    <span class="ex-stat-num">{progress[format].attempts.length}</span>
+                    <span class="ex-stat-label">受験回数</span>
+                  </div>
+                  <div class="ex-stat">
+                    <span class="ex-stat-num">{progress[format].bestScore}</span>
+                    <span class="ex-stat-label">自己ベスト正解数</span>
+                  </div>
+                </div>
+                <button class="ex-start-btn" onClick={() => startExam(format)}>
+                  {EXAM_FORMATS[format].label}で開始
+                </button>
+              </div>
+            ))}
           </div>
-
-          <button class="ex-start-btn" onClick={startExam}>
-            🎯 模擬試験を開始する
-          </button>
         </div>
       </div>
     );
@@ -215,9 +254,11 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
           )}
         </div>
 
-        <button class="ex-early-submit" onClick={finishExam}>
-          全問終わったので今すぐ採点する
-        </button>
+        {!isLast && (
+          <button class="ex-early-submit" onClick={finishExam}>
+            ここまでの回答で採点する
+          </button>
+        )}
       </div>
     );
   }
@@ -275,7 +316,7 @@ export default function QuizApp({ questions, examId, examName, timeLimitSec = 12
           </div>
 
           <div class="ex-result-actions">
-            <button class="ex-start-btn" onClick={startExam}>
+            <button class="ex-start-btn" onClick={() => startExam(formatRef.current)}>
               もう一度挑戦する
             </button>
             <button class="ex-nav-btn" onClick={() => setMode('menu')}>

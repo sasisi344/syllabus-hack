@@ -365,7 +365,7 @@ export default defineConfig({
     // re-content 統合 (2026-10-25): 土木施工管理の実務経験の積み方は doboku-sekou-hub に統合
     '/career/doboku-sekou-jitsumu-keiken-hack/': '/method/doboku-sekou-hub/',
     // re-content 統合 (2026-10-25): G検定の数学・統計とシラバス動向は g-kentei-hub に統合
-    '/method/g-kentei-math-statistics-hack/': '/method/g-kentei-hub/',
+    '/method/g-kentei-math-statistics-hack/': '/method/g-kentei-calculation-problems/',
     '/trend/g-kentei-2026-syllabus-trend/': '/method/g-kentei-hub/',
     // re-content 統合 (2026-10-25): DS検定の概要は ds-kentei-hub に統合
     '/trend/ds-kentei/': '/method/ds-kentei-hub/',
