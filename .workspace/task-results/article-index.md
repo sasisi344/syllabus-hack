@@ -1,16 +1,20 @@
 # Syllabus Hack Article Index
 
-Generated on: 2026/12/24 8:34:30
+Generated on: 2026/12/24 13:38:42
 
 | Publish Date | Category | Title | Tags | Path |
 | :--- | :--- | :--- | :--- | :--- |
+| 2026-12-24 | career | 日商PC検定は意味ない？4つの批判に反論する｜履歴書で価値が出る条件 | 日商PC検定, 履歴書, 資格の価値, 生成AIパスポート, Office資格 | `src/data/post/career/nissho-pc-kentei-imi-nai/index.md` |
+| 2026-12-24 | method | G検定の計算問題は捨てていい？解く問題と後回しにする問題の分け方 | G検定, JDLA, 練習問題, 統計 | `src/data/post/method/g-kentei-calculation-problems/index.md` |
+| 2026-12-24 | method | G検定はオンラインと会場のどっちがいい？時間・合格率・申込みの違い | G検定, JDLA, 試験日程, 合格率 | `src/data/post/method/g-kentei-online-vs-onsite/index.md` |
+| 2026-12-24 | method | G検定は何から始める？例題5問で最初に読む章を決める | G検定, JDLA, 練習問題, ディープラーニング | `src/data/post/method/g-kentei-study-start/index.mdx` |
+| 2026-12-24 | method | G検定で時間が足りない人へ｜145問で止まる理由と直し方 | G検定, JDLA, 時間配分, 模擬試験 | `src/data/post/method/g-kentei-time-management/index.md` |
 | 2026-12-24 | method | 生成AIに入力してはいけない情報は？社内資料を6つの演習で仕分ける | 生成AI, 生成AIパスポート, シャドーAI, 個人情報, 業務効率化 | `src/data/post/method/genai-input-check-practice/index.md` |
 | 2026-12-24 | method | 生成AIパスポートに落ちたら？次の2月試験までに見直す順番 | 生成AIパスポート, 再受験, 生成AI, 勉強法 | `src/data/post/method/genai-passport-ochita/index.md` |
 | 2026-12-24 | method | 生成AIパスポートの勉強方法｜何から始めるかを例題5問で決める | 生成AIパスポート, 生成AI, 練習問題, AIリスク | `src/data/post/method/genai-passport-study-start/index.mdx` |
 | 2026-12-24 | theory | 生成AIパスポートの用語集｜新シラバスで混同しやすい言葉を組で覚える | 生成AIパスポート, 用語集, 生成AI, AI倫理, AIエージェント | `src/data/post/theory/genai-passport-yougo/index.md` |
 | 2026-12-24 | trend | 生成AIパスポートの難易度は？合格率は直近8割、合格ラインは非公表 | 生成AIパスポート, 難易度, 合格率, 生成AI | `src/data/post/trend/genai-passport-nanido/index.md` |
 | 2026-12-23 | method | 高度情報技術データ・AI試験の勉強法｜例題5問でSQL・統計・AIの始点を選ぶ | 高度情報技術データ・AI試験, IPA, 練習問題, SQL | `src/data/post/method/da-exam-study-start/index.mdx` |
-| 2026-12-23 | method | G検定は何から始める？例題5問で最初に読む章を決める | G検定, JDLA, 練習問題, ディープラーニング | `src/data/post/method/g-kentei-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術マネジメント試験の勉強は何から？例題5問で最初の章を決める | 高度情報技術マネジメント試験, IPA, 練習問題, 勉強法 | `src/data/post/method/mg-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 情報処理安全確保支援士は何から始める？例題5問で最初に読む章を決める | 情報処理安全確保支援士, IPA, 練習問題, セキュリティ | `src/data/post/method/sc-exam-study-start/index.mdx` |
 | 2026-12-23 | method | 高度情報技術システム試験は何から始める？例題5問で苦手な層を見つける | 高度情報技術システム試験, IPA, 練習問題, システム開発 | `src/data/post/method/sy-exam-study-start/index.mdx` |
@@ -109,7 +113,7 @@ Generated on: 2026/12/24 8:34:30
 | 2026-07-11 | app | AWS資格診断｜CLFとSAAのどちらから受けるかを3問で絞る | AWS認定, 資格診断, クラウド, 資格選び | `src/data/post/app/aws-cert-diagnosis/index.mdx` |
 | 2026-07-10 | app | 簿記3級の仕訳ドリル｜借方・貸方の迷いを5分野で確認 | 日商簿記, 仕訳, 借方貸方, 反復演習 | `src/data/post/app/boki-shiwake-drill/index.mdx` |
 | 2026-07-10 | app | FP2級の計算問題ドリル｜式を選べない原因を6分野で確認 | FP, 計算問題, 6つの係数, 反復演習 | `src/data/post/app/fp2-calc-drill/index.mdx` |
-| 2026-07-10 | app | G検定の模擬試験30問｜20分で弱点と時間配分を確認 | G検定, 模擬試験, ディープラーニング, 時間配分 | `src/data/post/app/g-kentei-mock-exam/index.mdx` |
+| 2026-07-10 | app | G検定の模擬試験｜30問・20分と100問・69分 | G検定, 模擬試験, ディープラーニング, 時間配分 | `src/data/post/app/g-kentei-mock-exam/index.mdx` |
 | 2026-07-10 | app | 宅建の権利関係一問一答｜20問の範囲と間違いの復習方法 | 宅建, 権利関係, 一問一答, 生成AI, Gemini | `src/data/post/app/takken-kenri-quiz/index.mdx` |
 | 2026-07-10 | method | ボイラー技士と冷凍機械責任者の違い｜どちらから取る？試験合格と免許は別 | ボイラー技士, 冷凍機械責任者, ビルメンテナンス, 生成AI | `src/data/post/method/boiler-refrigeration-hub/index.md` |
 | 2026-07-10 | method | 工業簿記がわからない簿記3級合格者へ｜原価計算は商業簿記と同じ「仕入れて売る」の延長で理解する | 日商簿記, 簿記2級, 工業簿記, 原価計算, AI活用 | `src/data/post/method/boki-genka-keisan-wakaranai-hack/index.md` |
@@ -281,5 +285,5 @@ Generated on: 2026/12/24 8:34:30
 | 2026-02-10 | method | バイブコーディングで資格試験の問題集アプリを自作する｜作って動かした経験をポートフォリオにする | VibeCoding, AI開発, ITパスポート, 学習メソッド | `src/data/post/method/vibe-coding/index.md` |
 | 2026-02-02 | career | 30代未経験エンジニア転職にITパスポートは武器になる？目指す職種で変わる価値とポートフォリオ | ITパスポート, 30代, 未経験転職, キャリア, ポートフォリオ | `src/data/post/career/30s-career-change/index.md` |
 | 2026-02-02 | career | 資格よりポートフォリオは本当？採用側の見方は職種と採用担当のタイプで変わる | キャリア, ポートフォリオ, 未経験転職, 採用, 資格 | `src/data/post/career/portfolio-vs-cert/index.md` |
-| 2026-02-02 | method | 応用情報の計算問題・基礎理論は捨てていい？捨て問の決め方と3ヶ月の配分 | 応用情報技術者, 学習法, 文系, 午後試験, 捨て問 | `src/data/post/method/ap-discard-strategy/index.md` |
+| 2026-02-02 | method | 応用情報の計算問題・基礎理論は捨てていい？捨て問の決め方と3ヶ月の配分 | 応用情報技術者, 学習法, 文系, 午後試験, 捨て問 | `src/data/post/method/ap-discard-strategy/index.mdx` |
 | 2026-01-31 | trend | 基本情報の科目BはPythonだけで大丈夫？擬似言語でつまずく3つの違いと、複数の言語で身につく考え方 | 基本情報技術者, アルゴリズム, 擬似言語, Python, 科目B | `src/data/post/trend/fe-pseudo-language-trap/index.md` |
