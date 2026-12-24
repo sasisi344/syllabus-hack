@@ -1,7 +1,7 @@
 [
   {
     "id": "sc-course-ch5-1",
-    "text": "ISMS認証の根拠となる要求事項を定めた国際規格はどれか。",
+    "text": "ISMS認証の根拠となる要求事項を定めた規格はどれか。",
     "choices": [
       { "label": "ア", "text": "JIS Q 27001（ISO/IEC 27001）" },
       { "label": "イ", "text": "JIS Q 27002（ISO/IEC 27002）" },

@@ -12,7 +12,7 @@
   },
   {
     "id": "sc-course-ch9-2",
-    "text": "IPアドレスから対応する物理的なMACアドレスを調べるためのプロトコルはどれか。",
+    "text": "IPv4アドレスから、対応する物理的なMACアドレスを調べるためのプロトコルはどれか。",
     "choices": [
       { "label": "ア", "text": "IGMP" },
       { "label": "イ", "text": "ICMP" },
