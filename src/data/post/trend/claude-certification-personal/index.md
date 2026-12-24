@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-12-24T00:00:00Z
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: 'Claudeの資格は個人で受けられる？受けられないときの選び方'
 excerpt: 'Claudeの認定資格を受けられるかは、知識や経験より先に、勤務先で決まります。受験の条件、無料の修了証との違いを公式情報で確かめ、個人で学ぶ人が何を選ぶかを目的別に整理します。'
 image: '~/data/post/trend/common-cover.png'
@@ -95,7 +95,7 @@ Anthropicは、[Claude Academy](https://academy.claude.com/)という無料の�
 | Claudeを仕事で使えるようになりたい | Claude Academyの講座 | Claudeの使い方そのものを無料で学べる |
 | 生成AIを安全に使う知識を、試験で確かめたい | 生成AIパスポート | 個人で申し込め、リスクや倫理まで範囲に入る |
 | AIのしくみと活用を広く学びたい | G検定 | 個人で申し込め、機械学習やディープラーニングまで扱う |
-| 勤務先でClaudeの導入に関わっている | 会社の加盟を確かめる | 加盟していれば、認定試験を受けられる |
+| 勤務先でClaudeの導入に関わっている | [会社の加盟を確かめる](/trend/claude-certification-company/) | 加盟していれば、認定試験を受けられる |
 
 生成AIパスポートとG検定は、Claudeの操作を問う試験ではありません。特定の製品に限らず、AIの知識を学ぶための試験です。
 
@@ -115,7 +115,9 @@ Anthropicは、[Claude Academy](https://academy.claude.com/)という無料の�
 
 ### 個人事業主が加盟すれば受けられますか？
 
-加盟は、組織としての申請です。人数などの条件は、公式の公開ページでは確かめられませんでした。検討する場合は、[Claude Partner Networkのページ](https://claude.com/partners)から申請の条件を確かめてください。
+難しいと考えられます。公式のFAQでは、申請できるのは、従業員10人以上の登録された事業者で、顧客にコンサルティングや導入などのサービスを提供している会社とされています。[Claude Partner NetworkのFAQ（PDF、英語）](https://resources.anthropic.com/hubfs/Claude-Partner-Network-reInvent-booth-FAQ.pdf)（2026年12月25日確認）
+
+会社で資格を取る意味や費用は、[Claudeの資格を会社で取る意味は？](/trend/claude-certification-company/)で整理しています。
 
 ---
 
