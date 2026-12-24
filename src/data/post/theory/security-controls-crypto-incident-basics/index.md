@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-09-15T00:00:00Z
-lastmod: 2026-11-16
+lastmod: 2026-12-24
 title: '共通鍵暗号・公開鍵暗号・TLS・IPsec・インシデント対応・BYOD対策とは？セキュリティ対策の基礎'
 excerpt: '「通信を暗号化で守る」「組織で備える」「働き方の穴を塞ぐ」「最後の砦を用意する」。暗号の基礎からTLS・IPsec・多要素認証まで、セキュリティ対策の4つの視点をつなぎ直し、試験の出題ポイントまで1ページで整理します。'
 image: '~/data/post/theory/common-cover.png'
@@ -114,6 +114,8 @@ flowchart LR
 ```
 
 図は学習用の整理です。封じ込めと証拠保全は並行することがあり、初期化や復元を急ぐ前に、組織の対応手順を確認します。[IPAのインシデント対応の手引き](https://www.ipa.go.jp/security/guide/sme/ug65p90000019cbk-att/sme_guideline_v4.0_app_8.pdf)
+
+ログから事実と仮説を分け、障害の報告書にまとめる練習は、[生成AI実務練習コースの第7章](/course/ai-work/07-operations-incident/)でできます。
 
 > [!think]
 > 共通鍵と公開鍵の違いは、必ずといっていいほど出題されます。混同しやすいので注意してください。

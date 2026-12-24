@@ -38,7 +38,8 @@ const { entry, examName, totalChapters, prevChapter, nextChapter } = Astro.props
 const { Content, remarkPluginFrontmatter } = await render(entry);
 
 const metadata: MetaData = {
-  title: entry.data.title,
+  // 検索結果用の題名。未設定なら章のタイトル（H1）と同じ
+  title: entry.data.metadata?.title ?? entry.data.title,
   description: entry.data.metadata?.description || entry.data.title,
 };
 ---
