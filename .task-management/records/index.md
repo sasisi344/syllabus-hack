@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-113 | 2026-12-25 | 施策 | ジュニアマイスター, 特別表彰, 工業高校 | `/career/junior-meister-tokubetsu-hyoushou/` | 新規1本。測定 2027-01-22 | article-candidates-2026-12-25.md | [記録](2026-12-25-T-113-junior-meister-tokubetsu.md) |
 | T-112 | 2026-12-25 | 施策 | SNSマーケティング検定, SNSエキスパート検定, 意味ない, QFO | `/trend/sns-marketing-kentei/` | 新規1本。入口5本がそろった。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-sns-marketing.md) |
 | T-112 | 2026-12-25 | 施策 | ビジネス著作権検定, AI検定, 資格取得支援制度, 人材開発支援助成金, QFO | `/method/business-chosakuken-kentei/`・`/trend/ai-kentei/`・`/career/shikaku-shien-joseikin/` | 3本を新規公開。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-chosakuken-ai-joseikin.md) |
 | T-112 | 2026-12-25 | 施策 | 検定と資格の違い, 履歴書, 技能検定, ネットマーケティング検定, デジタルマーケティング検定, 名称変更, QFO | `/theory/kentei-shikaku-chigai/`・`/trend/net-marketing-kentei/` | 新規2本を公開し、履歴書の記事からリンク（残り3本は T-112 で続ける） | 測定 2027-01-22、certify-kw-db.md | [2026-12-25-T-112-kentei-net-marketing.md](2026-12-25-T-112-kentei-net-marketing.md) |
