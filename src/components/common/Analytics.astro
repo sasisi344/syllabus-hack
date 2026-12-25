@@ -1,8 +1,21 @@
 ---
 import { GoogleAnalytics } from '@astrolib/analytics';
 import { ANALYTICS } from 'astrowind:config';
+
+const gaId = ANALYTICS?.vendors?.googleAnalytics?.id;
+const productionHost = Astro.site?.hostname;
 ---
 
+{
+  /* 本番のドメイン以外（localhost など）では GA4 に送らない。gtag.js より前に置く */
+  gaId && productionHost ? (
+    <script is:inline define:vars={{ gaId, productionHost }}>
+      if (location.hostname !== productionHost && location.hostname !== `www.${productionHost}`) {
+        window[`ga-disable-${gaId}`] = true;
+      }
+    </script>
+  ) : null
+}
 {
   ANALYTICS?.vendors?.googleAnalytics?.id ? (
     <GoogleAnalytics
