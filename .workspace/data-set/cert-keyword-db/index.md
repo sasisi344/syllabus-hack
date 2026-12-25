@@ -42,6 +42,7 @@
 | `common`（暫定） | Claude の認定資格（Anthropic。2026-12-24新設） | [claude-cert-kw-db.md](./claude-cert-kw-db.md) | なし（1本だけ。slug 案 `trend/claude-certification-personal`） | QFO・競合実査済み。個人は受けられないため、受けられない人の選び方に絞る。クラスター化しない |
 | `common`（暫定） | 日商PC検定（2026-10-26新設） | [nissho-pc-kw-db.md](./nissho-pc-kw-db.md) | なし（既存 `method/nissho-pc-kentei-ai-hack`） | KW実査・サジェスト確認済み。需要は「履歴書」「意味ない」「MOS比較」「何級から」に集中。「生成AI」はサジェスト0件で差別化の軸 |
 | `marketing` | マーケティング入門（非資格コース） | [marketing-kw-db.md](./marketing-kw-db.md) | コースTOPタイトル案 | 2026-11-18 最終更新。35候補すべて実査済み。主軸「マーケティング 入門 練習問題」、タイトル・description・全8章のKW案を作成 |
+| `common`（暫定） | 検定と資格の違い・サーティファイの検定（2026-12-25新設） | [certify-kw-db.md](./certify-kw-db.md) | なし | 入口5本の QFO の構成まで。記事は未着手 |
 
 ※ examId の正本は [exam-id-catalog.md](../../.task/exam-id-catalog.md) と `src/content/config.ts` の enum。
 
@@ -89,5 +90,5 @@
 
 ---
 
-**最終更新**: 2026-12-24（claude-cert-kw-db.md を新設、ipa-2027-kw-db.md に「基本情報 2027」の QFO を追記）／2026-12-24（資格をまたぐトレンドKWの需要調査 → [trend-kw-research-2026-12.md](../trend-kw-research-2026-12.md)）／2026-12-23（g-kentei-kw-db.md を新設）／2026-11-18（marketing-kw-db.md を新設）／2026-11-14（IPA 2027 横断の ipa-2027-kw-db.md を新設）/2026-10-26（日商PC検定の nissho-pc-kw-db.md を新設）/2026-10-21（aws-kw-db に CCNAサブネット計算の実査行を追記）／2026-10-06（aws-kw-db に P3/P2/P4 実査行を追記）／2026-09-27（P10「資格名×AI」横断リサーチ → [p10-ai-query-research-2026-09.md](./p10-ai-query-research-2026-09.md)。boki/takken/aws/fp/denkenのDBにP10行を追記）
+**最終更新**: 2026-12-25（certify-kw-db.md を新設）／2026-12-24（claude-cert-kw-db.md を新設、ipa-2027-kw-db.md に「基本情報 2027」の QFO を追記）／2026-12-24（資格をまたぐトレンドKWの需要調査 → [trend-kw-research-2026-12.md](../trend-kw-research-2026-12.md)）／2026-12-23（g-kentei-kw-db.md を新設）／2026-11-18（marketing-kw-db.md を新設）／2026-11-14（IPA 2027 横断の ipa-2027-kw-db.md を新設）/2026-10-26（日商PC検定の nissho-pc-kw-db.md を新設）/2026-10-21（aws-kw-db に CCNAサブネット計算の実査行を追記）／2026-10-06（aws-kw-db に P3/P2/P4 実査行を追記）／2026-09-27（P10「資格名×AI」横断リサーチ → [p10-ai-query-research-2026-09.md](./p10-ai-query-research-2026-09.md)。boki/takken/aws/fp/denkenのDBにP10行を追記）
 **次回リサーチ候補**: 消防設備士スポーク2本（鑑別×AI／落ちた原因）、金融IT検定 第1弾trend記事、TOEIC Hub 新設（ユーザー判断待ち）、GSCクエリCSVとの突合
