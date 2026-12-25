@@ -18,7 +18,7 @@
 
 - **ネットマーケティング検定は2027年5月に「デジタルマーケティング検定」へ変わる**。初回は5月30日。従来の内容を継承し、AI活用・KPI・データ基盤などを足す。出題範囲・サンプル問題は未発表（[発表 2026-12-23](https://news.infoseek.co.jp/article/prtimes_000000137_000071304/)、[公式](https://www.sikaku.gr.jp/nm/)）。公開試験の次回は5月30日なので、2月14日が今の名前で受ける最後の公開試験
 - **ビジネス著作権検定の2月14日は初級だけ**。上級の実施はない（[日程](https://www.sikaku.gr.jp/bc/individual/)）
-- ビジネス著作権検定の上級の合格者は、国家資格の知的財産管理技能検定 1級・2級の受験資格を得られる（[公式](https://www.sikaku.gr.jp/bc/introduction/)）
+- ビジネス著作権検定の上級の合格者は、国家資格の知的財産管理技能検定 1級・2級の受験資格を得られる（[公式](https://www.sikaku.gr.jp/bc/introduction/)）。使えるのは合格した年度とその次の2年度まで、申込は郵送だけ。1級の学科は実務経験1年も必要（[試験要綱](https://www.kentei-info-ip-edu.org/exam#s_range)）
 - 技能検定は、職業能力開発促進法に基づく**国家検定**。合格者は「技能士」と名乗れる（[厚生労働省](https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/koyou_roudou/jinzaikaihatsu/ability_skill/ginoukentei)）
 
 ## キーワードマップ（親＝入口）
@@ -27,8 +27,8 @@
 |---:|---|---|---|---|---|---|
 | 0 | 検定と資格の違い | 履歴書・技能検定・免許・国家資格・資格に入る・履歴書に書ける・何級から | P3 | 高〜中（キャリアチケット、タウンワークほか就職メディア） | `theory/kentei-shikaku-chigai` | 公開済み（2026-12-25）`/theory/kentei-shikaku-chigai/` |
 | 1 | ネットマーケティング検定 | 難易度・テキスト・意味ない・勉強方法・過去問・合格率・日程・勉強時間 | P5×P3 | 本体は高〜中（コエテコ、アガルートほか）／名称変更は低（発表の転載とニュースだけ） | `trend/net-marketing-kentei` | 公開済み（2026-12-25）`/trend/net-marketing-kentei/`。**申込期限の2/7より前** |
-| 2 | ビジネス著作権検定 | 意味ない・上級・初級・テキスト・難易度・勉強時間・過去問・アプリ | P3 | 中（公式、アガルート、個人） | `method/business-chosakuken-kentei` | 新規。`method/chiteki-zaisan-hub` とつなぐ |
-| 3 | AI検定 | 難易度・G検定（違い）・過去問・無料・テキスト・生成AIパスポート（違い） | P3 | 高〜中（アガルート、エンジニアファクトリー、AI専門サイト） | `trend/ai-kentei` | 新規。G検定・生成AIパスポートの記事群とつなぐ |
+| 2 | ビジネス著作権検定 | 意味ない・上級・初級・テキスト・難易度・勉強時間・過去問・アプリ | P3 | 中（公式、アガルート、個人） | `method/business-chosakuken-kentei` | 下書き済み（12/25）`.workspace/draft/method-business-chosakuken-kentei.md`。公開の承認待ち。公開時に `method/chiteki-zaisan-hub` からリンクする |
+| 3 | AI検定 | 難易度・G検定（違い）・過去問・無料・テキスト・生成AIパスポート（違い） | P3 | 高〜中（アガルート、エンジニアファクトリー、AI専門サイト） | `trend/ai-kentei` | 下書き済み（12/25）`.workspace/draft/trend-ai-kentei.md`。公開の承認待ち。公開時に G検定・生成AIパスポートの記事からリンクする |
 | 4 | SNSマーケティング検定 | 意味ない・テキスト・合格率・問題集・過去問・勉強方法・勉強時間 | P1×P3 | 中（アルクほか、マーケティング系の個人・会社） | `trend/sns-marketing-kentei` | 新規。つなぐ既存記事が少ないので最後 |
 | — | 営業力強化検定 | テキスト・過去問・難易度・合格率 | — | 未実査 | — | 見送り。サジェスト4語、つなぐ記事なし |
 | — | ホテル実務技能認定試験 | 日程・過去問・問題集・上級 | — | 未実査 | — | 見送り。同上 |
