@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-112 | 2026-12-25 | 施策 | ビジネス著作権検定, AI検定, 資格取得支援制度, 人材開発支援助成金, QFO | `/method/business-chosakuken-kentei/`・`/trend/ai-kentei/`・`/career/shikaku-shien-joseikin/` | 3本を新規公開。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-chosakuken-ai-joseikin.md) |
 | T-112 | 2026-12-25 | 施策 | 検定と資格の違い, 履歴書, 技能検定, ネットマーケティング検定, デジタルマーケティング検定, 名称変更, QFO | `/theory/kentei-shikaku-chigai/`・`/trend/net-marketing-kentei/` | 新規2本を公開し、履歴書の記事からリンク（残り3本は T-112 で続ける） | 測定 2027-01-22、certify-kw-db.md | [2026-12-25-T-112-kentei-net-marketing.md](2026-12-25-T-112-kentei-net-marketing.md) |
 | T-111 | 2026-12-25 | 施策 | Claude 資格, 会社, Claude Partner Network, 条件, 費用, 社内講師, 研修 | `/trend/claude-certification-company/`・`/trend/claude-certification-personal/` | 会社で取る意味・条件・費用の新規1本。個人向けの加盟人数の答えを直した | 測定 2027-01-22、claude-cert-kw-db.md | [2026-12-25-T-111-claude-certification-company.md](2026-12-25-T-111-claude-certification-company.md) |
 | T-109 | 2026-12-24 | 施策 | 基本情報, 2027年新制度, なくなる, QFO, トレンドKW | `/trend/fe-2027-changes/` | 新規1本を公開し、既存3記事からリンク | 測定 2027-01-21 | [2026-12-24-T-109-fe-2027-changes.md](2026-12-24-T-109-fe-2027-changes.md) |

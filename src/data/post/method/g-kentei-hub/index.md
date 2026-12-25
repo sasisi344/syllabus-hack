@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-06-09T00:00:00Z
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: 'G検定（JDLA）合格ロードマップ｜最新ニュースより公式テキストの読み込みと反復テスト'
 excerpt: 'G検定はAI・ディープラーニングの基礎知識を広く問うジェネラリスト向けの資格。深い知識は要らない一方、未経験者には難しい用語が多い。最新ニュースを追うより、テキストを読み込んでテストを繰り返す学習計画を60〜100時間で整理します。'
 image: ~/data/post/method/g-kentei-hub/cover.jpg
@@ -262,6 +262,7 @@ G検定はAIの技術概念と活用・倫理に強く、DS検定は統計・デ
 | [DS検定 合格ロードマップ](/method/ds-kentei-hub/) | method | 統計・データ分析の資格の学習法 |
 | [機械学習の3種類とディープラーニングの基礎理論](/theory/ml-supervised-unsupervised/) | theory | 教師あり・教師なし・強化学習の概念、ニューラルネット・活性化関数・バックプロパゲーション |
 | [Claudeの資格は個人で受けられる？](/trend/claude-certification-personal/) | trend | 受験の条件と、受けられないときの選び方 |
+| [AI検定とは？G検定・生成AIパスポートとの違い](/trend/ai-kentei/) | trend | 範囲・問題数・受験料の比較と、目的別の選び方 |
 | [G検定・DS検定・E資格の違いと取る順番](/career/ai-data-career/) | career | AI・データ系の仕事につなげる資格の選び方 |
 | [G検定 模擬試験シミュレーター](/app/g-kentei-mock-exam/) | app | 30問・20分と100問・69分の2つの形で解ける演習アプリ |
 | [G検定の計算問題は捨てていい？](/method/g-kentei-calculation-problems/) | method | 解く・意味だけ覚える・後回しの分け方と例題3問 |
