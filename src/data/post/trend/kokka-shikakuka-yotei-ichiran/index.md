@@ -1,6 +1,6 @@
 ---
 publishDate: 2026-07-18T00:00:00Z
-lastmod: 2026-12-24
+lastmod: 2026-12-25
 title: '今後国家資格化が予定されている資格一覧｜家事支援と制度再編の見分け方'
 excerpt: '国家資格化の検討、制度化済み、既存国家試験の再編を分け、家事支援サービス・登録日本語教員・IPA試験を一次情報で確認。予定を取得義務や既存資格の自動移行と取り違えないための判断表です。'
 image: '~/data/post/trend/kokka-shikakuka-yotei-ichiran/cover.jpg'
@@ -55,7 +55,7 @@ metadata:
 
 この先例から「国家資格化されれば必ず既存資格が優遇される」とは言えません。条件が明文化されて初めて、自分に使える経過措置かを判断できます。
 
-日本語教員については[経過措置の期限とC〜Fルート](/trend/touroku-nihongo-kyouin-keika-sochi/)で、自分の経歴から確認する順番を示しています。
+日本語教員については[経過措置の期限とC〜Fルート](/trend/touroku-nihongo-kyouin-keika-sochi/)で、自分の経歴から確認する順番を示しています。これから初めて目指す人は、[独学と養成機関のどちらを選ぶか](/trend/touroku-nihongo-kyouin-dokugaku/)から確かめられます。
 
 ## IPAの新試験は民間資格の国家資格化とは区別する
 
