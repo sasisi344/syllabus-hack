@@ -139,7 +139,7 @@ metadata:
 - 応募先に知識を伝えたい：求人票に名前があるか、仕事と結びつくかを確かめる
 - 学ぶ範囲を決めてほしい：出題範囲が、自分の知りたいことと合うかを見る
 
-たとえば、著作権を仕事で扱う人には[ビジネス著作権検定](/method/business-chosakuken-kentei/)、AIの基礎を確かめたい人には[AI検定](/trend/ai-kentei/)があります。会社で社員に受けさせる場合は、[助成金を使える条件](/career/shikaku-shien-joseikin/)も見ておきましょう。
+たとえば、著作権を仕事で扱う人には[ビジネス著作権検定](/method/business-chosakuken-kentei/)、AIの基礎を確かめたい人には[AI検定](/trend/ai-kentei/)、会社のSNSを担当する人には[SNSマーケティング検定](/trend/sns-marketing-kentei/)があります。会社で社員に受けさせる場合は、[助成金を使える条件](/career/shikaku-shien-joseikin/)も見ておきましょう。
 
 受験料を払う前に、この3つのどれかを決めておくと、合格したあとに使い道で迷いません。
 
