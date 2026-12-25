@@ -6,6 +6,9 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-114 | 2026-12-25 | 施策 | AI業務支援士, 意味ない, 口コミ, 費用, 合格率 | `/trend/ai-gyoumu-shienshi/` | 新規1本（下書きからの1本目）。測定 2027-01-22 | ai-gyoumu-shienshi-kw-db.md | [記録](2026-12-25-T-114-ai-gyoumu-shienshi.md) |
+| T-33 | 2026-12-25 | 施策 | Gemini, Gem, スキル | `/method/ai-skill-rules-setup/`・`/course/ai-work/02-support-faq/` | スキルの説明に書き換え。KW の再実査はしていない | — | [記録](2026-12-25-T-33-gemini-gem-to-skills.md) |
+| T-76 | 2026-12-25 | 施策 | 秘書の仕事, 日程調整, 来客対応 | `/method/secretary-scheduling-practice/` | 検収済みの下書きを公開。残り1本は IPA の再開後。測定 2027-01-22 | — | [記録](2026-12-25-T-76-secretary-article.md) |
 | T-59 | 2026-12-25 | 見送り | シラバス, 変更点, 応用情報, 基本情報, SG, KW | 「シラバス」を含む検索語 | 28日で58表示・1クリック。IPA が占めるので新規は作らない | 数字は本文 | [2026-12-25-T-59-syllabus-query-decision.md](2026-12-25-T-59-syllabus-query-decision.md) |
 | T-113 | 2026-12-25 | 施策 | ジュニアマイスター, 特別表彰, 工業高校 | `/career/junior-meister-tokubetsu-hyoushou/` | 新規1本。測定 2027-01-22 | article-candidates-2026-12-25.md | [記録](2026-12-25-T-113-junior-meister-tokubetsu.md) |
 | T-112 | 2026-12-25 | 施策 | SNSマーケティング検定, SNSエキスパート検定, 意味ない, QFO | `/trend/sns-marketing-kentei/` | 新規1本。入口5本がそろった。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-sns-marketing.md) |
