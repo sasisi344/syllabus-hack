@@ -3,7 +3,7 @@ publishDate: 2026-12-25T00:00:00Z
 lastmod: 2026-12-25
 title: 'AI業務支援士は意味ない？会社に勧められた研修を受けるかの決め方'
 excerpt: 'AI業務支援士を会社に勧められて、受けるか迷っている人へ。約10時間の研修で学ぶこと、39,600円の内訳、返金の条件、受講者アンケートの読み方を整理し、自分の仕事から決める方法を紹介します。'
-image: '~/data/post/trend/common-cover.png'
+image: '~/data/post/trend/ai-gyoumu-shienshi/cover.jpg'
 category: 'trend'
 tags: ['生成AI', 'AI資格', 'リスキリング']
 draft: false
