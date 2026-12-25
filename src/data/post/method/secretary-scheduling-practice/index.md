@@ -1,12 +1,12 @@
 ---
 publishDate: 2026-11-27T00:00:00Z
-lastmod: 2026-12-05
+lastmod: 2026-12-25
 title: '秘書の仕事は何をする？日程調整と来客対応から学ぶ20時間'
 excerpt: '会議が延び、来客と面談が重なったらどうするか。日程変更案、来客メモ、確認メールを一つのケースで作り、秘書検定の5領域と20時間の練習につなげます。'
 image: '~/data/post/method/secretary-scheduling-practice/cover.jpg'
 category: 'method'
 tags: ['秘書検定', 'ビジネスマナー', '日程調整', '20時間学習法']
-draft: true
+draft: false
 toc: true
 persona: '秘書の仕事を知りたい就職前・配属前の初学者'
 knowledge:
