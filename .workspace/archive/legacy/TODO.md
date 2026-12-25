@@ -158,7 +158,7 @@
 
 ## 0.12 日商PC検定「意味ない？」記事の仕上げ（2026-10-26追加）
 
-> 本文は執筆済み: [`draft/career-nissho-pc-kentei-imi-nai.md`](../../draft/career-nissho-pc-kentei-imi-nai.md)（`draft: true`）。KW・批判の収集・競合: [`cert-keyword-db/nissho-pc-kw-db.md`](../../data-set/cert-keyword-db/nissho-pc-kw-db.md)・[`draft/nissho-pc-critics-2026-10.md`](../../draft/nissho-pc-critics-2026-10.md)。生成AI出題は未確定のため記事では扱っていない。
+> 本文は執筆済み: [`draft/career-nissho-pc-kentei-imi-nai.md`](../../draft/career-nissho-pc-kentei-imi-nai.md)（`draft: true`）。KW・批判の収集・競合: [`cert-keyword-db/nissho-pc-kw-db.md`](../../data-set/cert-keyword-db/nissho-pc-kw-db.md)・[`draft/archive/2026-12-25-done/nissho-pc-critics-2026-10.md`](../../draft/archive/2026-12-25-done/nissho-pc-critics-2026-10.md)。生成AI出題は未確定のため記事では扱っていない。
 
 - [ ] 筆者が `LEARNER_NOTE` 3か所を callout で記入するか削除（未処理のまま本番移行しない）
 - [ ] `FACT_CHECK` 2か所: 職業訓練のコース案内を2〜3件取得日つきで確認／資格名の正式表記を日本商工会議所の案内で確認

@@ -1,7 +1,7 @@
 # 生成AIパスポートを持つ人に任せられる仕事は？ 採用・配属の確認表
 
-- 本文の完成稿は[生成AIパスポート保有者の採用・配属](../../src/data/post/career/genai-passport-hiring-assignment/index.md)（2026-12-05 検収・移動）。元の候補番号は01。
-- [競合記事比較の詳細](../codex/outlines/2026-11-27-inbox-competitor-review.md#01-生成aiパスポートの採用配属)
+- 本文の完成稿は[生成AIパスポート保有者の採用・配属](../../../../src/data/post/career/genai-passport-hiring-assignment/index.md)（2026-12-05 検収・移動）。元の候補番号は01。
+- [競合記事比較の詳細](../../../codex/outlines/2026-11-27-inbox-competitor-review.md#01-生成aiパスポートの採用配属)
 
 - 元メモ「生成AIパスポート採用担当向け」／ career
 - TARGET_KW「生成AIパスポート 採用 何ができる」／ READER はAIに詳しくない採用・配属担当。ANSWER は安全に使うための基礎知識を確認でき、仕事を任せる範囲は共通課題の成果物とレビュー体制で決める。TAKEAWAY は同じ質問と採点表を候補者に使えること。

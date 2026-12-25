@@ -40,4 +40,4 @@
 ## 追加依頼　先行候補3件をドラフトへ移動
 
 - 状態は完了。01・05・02のアウトラインを `.workspace/draft/` に個別ファイルとして移し、元の候補一覧と競合比較に移動先のリンクを置いた。
-- [01 採用・配属](../../draft/outline-genai-passport-hiring-assignment.md)、[05 会社の資格取得支援](../../draft/outline-company-certification-support.md)、[02 秘書の日程調整](../../draft/outline-secretary-scheduling-practice.md)。各ファイルに競合比較の執筆方針を引き継いだ。
+- [01 採用・配属](../../draft/archive/2026-12-25-done/outline-genai-passport-hiring-assignment.md)、[05 会社の資格取得支援](../../draft/archive/2026-12-25-done/outline-company-certification-support.md)、[02 秘書の日程調整](../../draft/archive/2026-12-25-done/outline-secretary-scheduling-practice.md)。各ファイルに競合比較の執筆方針を引き継いだ。

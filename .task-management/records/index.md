@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-59 | 2026-12-25 | 見送り | シラバス, 変更点, 応用情報, 基本情報, SG, KW | 「シラバス」を含む検索語 | 28日で58表示・1クリック。IPA が占めるので新規は作らない | 数字は本文 | [2026-12-25-T-59-syllabus-query-decision.md](2026-12-25-T-59-syllabus-query-decision.md) |
 | T-113 | 2026-12-25 | 施策 | ジュニアマイスター, 特別表彰, 工業高校 | `/career/junior-meister-tokubetsu-hyoushou/` | 新規1本。測定 2027-01-22 | article-candidates-2026-12-25.md | [記録](2026-12-25-T-113-junior-meister-tokubetsu.md) |
 | T-112 | 2026-12-25 | 施策 | SNSマーケティング検定, SNSエキスパート検定, 意味ない, QFO | `/trend/sns-marketing-kentei/` | 新規1本。入口5本がそろった。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-sns-marketing.md) |
 | T-112 | 2026-12-25 | 施策 | ビジネス著作権検定, AI検定, 資格取得支援制度, 人材開発支援助成金, QFO | `/method/business-chosakuken-kentei/`・`/trend/ai-kentei/`・`/career/shikaku-shien-joseikin/` | 3本を新規公開。測定 2027-01-22 | certify-kw-db.md | [記録](2026-12-25-T-112-chosakuken-ai-joseikin.md) |

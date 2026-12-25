@@ -10,11 +10,11 @@
 
 ## 01 生成AIパスポートを持つ人に任せられる仕事は？ 採用・配属の確認表
 
-ドラフトへ移動済み。 [生成AIパスポート保有者の採用・配属](../../draft/outline-genai-passport-hiring-assignment.md)
+ドラフトへ移動済み。 [生成AIパスポート保有者の採用・配属](../../draft/archive/2026-12-25-done/outline-genai-passport-hiring-assignment.md)
 
 ## 02 秘書の仕事は何をする？ 日程調整と来客対応から学ぶ20時間
 
-ドラフトへ移動済み。 [秘書の日程調整と来客対応の練習](../../draft/outline-secretary-scheduling-practice.md)
+ドラフトへ移動済み。 [秘書の日程調整と来客対応の練習](../../draft/archive/2026-12-25-done/outline-secretary-scheduling-practice.md)
 
 ## 03 生成AIに入力していい情報は？ 社内資料を使う前の確認
 
@@ -32,7 +32,7 @@
 
 ## 05 会社のリスキリング支援は何を確認する？ 費用・時間・実務の聞き方
 
-ドラフトへ移動済み。 [会社の資格取得支援を使う前に聞くこと](../../draft/outline-company-certification-support.md)
+ドラフトへ移動済み。 [会社の資格取得支援を使う前に聞くこと](../../draft/archive/2026-12-25-done/outline-company-certification-support.md)
 
 ## 06 Google Prompting Essentialsの修了証は履歴書にどう書く？
 

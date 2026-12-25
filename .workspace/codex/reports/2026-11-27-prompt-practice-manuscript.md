@@ -5,12 +5,12 @@
 
 ## やったこと
 - `.workspace/draft/method-prompt-writing-practice-problems.md` を作成。架空データの資料作成例、練習問題3題、4観点の自己点検表、AIに論理の抜けを尋ねるプロンプトを収録。
-- `.workspace/draft/outline-prompt-writing-practice.md` に完成稿へのリンクと状態を追記。
+- `.workspace/draft/archive/2026-12-25-done/outline-prompt-writing-practice.md` に完成稿へのリンクと状態を追記。
 - `src/data/post/method/prompt-writing-practice-problems/cover.jpg` を生成。ドラフトの `image` 参照を更新。
 
 ## 確認
 - `node C:/Users/sasis/344blog/.claude/skills/site-admin/scripts/admin-lint.mjs --site syllabus-hack --files .workspace/draft/method-prompt-writing-practice-problems.md` — ERROR 0、WARN 0。
-- 内容の根拠: 元メモ `.workspace/draft/プロンプトエンジニアリングの学習テキスト作成.md`、KW実査 `.workspace/data-set/prompt-practice-kw-research-2026-10.md`（2026-10-26）、対象アウトライン。リンク先は現行の業務練習コースと生成AI用語記事。
+- 内容の根拠: 元メモ `.workspace/draft/archive/2026-12-25-done/プロンプトエンジニアリングの学習テキスト作成.md`、KW実査 `.workspace/data-set/prompt-practice-kw-research-2026-10.md`（2026-10-26）、対象アウトライン。リンク先は現行の業務練習コースと生成AI用語記事。
 - アウトラインが参照していた `/theory/prompt-engineering-basics/` は現行コンテンツに存在しないため、実在を確認できた `/theory/generative-ai-terms-basics/` に変更。
 - 画像: built-in image_genで生成し、JPEGで保存。英語プロンプトは本文の `IMAGE_PROMPT` コメント。文字なしの16:9ピクトグラムを目視確認。
 

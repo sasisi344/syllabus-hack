@@ -1,7 +1,7 @@
 # プロンプト練習問題 KWリサーチ（2026-10-26）
 
 > 手順: `.agents/kw_pattern_research.md` ／ データ: `kw-pattern-library.md`。資格試験ではないため、「非資格コンテンツへの読み替え」（`{C}`→`{U}`）を適用した。先行調査: `ai-work-course-kw-research-2026-09.md`。
-> 対象: `.workspace/draft/outline-prompt-writing-practice.md`（元メモ `_draft/プロンプトエンジニアリングの学習テキスト作成.md`）
+> 対象: `.workspace/draft/archive/2026-12-25-done/outline-prompt-writing-practice.md`（元メモ `_draft/archive/2026-12-25-done/プロンプトエンジニアリングの学習テキスト作成.md`）
 > **限界**: WebSearchは米国向けで順位は参考値。検索ボリューム・サジェストは未取得。**需要は未確認**（下の「判断」参照）。
 
 ## 1. 調査した検索（9件）と占拠度
