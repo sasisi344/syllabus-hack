@@ -53,6 +53,7 @@
 | T-91 | データ待ち | 1 | S | 金融IT検定の入口（状況を聞く5問・練習問題11問・テキストのカード）の測定。HQ の測定の待ち一覧に登録済み | Claude | 2027-01-13 | 変更 12/16 | ユーザー（12/16） | T-89 |
 | T-108 | 時期待ち | 1 | M | IPA のシラバス正式版（IP・SG・FE、Ver.2.1.0）に合わせて、版の番号と範囲の記述を直す。コース・アプリ・支援士の記事に残る Ver.0.1／0.2 の表記も、新旧の差を確かめてから直す | Claude | 2027-01 | 再開 正式版の掲載後（IPA の予定は1月上旬頃） | ユーザー（12/24） | records T-107 |
 | T-112 | 着手可 | 2 | L | 検定と資格の違い、サーティファイの4検定（ネットマーケティング・ビジネス著作権・AI・SNSマーケティング）の QFO の入口5本を作る。[構成](../.workspace/data-set/cert-keyword-db/certify-kw-db.md)。公開は1本ごとにユーザーの承認をもらう。0・1の2本は公開済み（12/25、[記録](records/2026-12-25-T-112-kentei-net-marketing.md)）。2・3（ビジネス著作権・AI）も公開済み（12/25、[記録](records/2026-12-25-T-112-chosakuken-ai-joseikin.md)）。会社向けの派生記事（資格取得支援制度と助成金）も公開済み（12/25。[材料](../.workspace/data-set/kentei-company-subsidy-notes-2026-12-25.md)。期限の2027-03前後に見直す）。4（SNSマーケティング）も公開済み（12/25、[記録](records/2026-12-25-T-112-sns-marketing.md)）で、入口5本がそろった。残りは見直しだけ。デジタルマーケティング検定の範囲が発表されたら1を直す | Claude | 2027-01（申込締切 02/07 より前） | 公開日＋14日 | ユーザー（12/25） | — |
+| T-113 | 着手可 | 2 | S | ジュニアマイスター特別表彰の記事（`career/junior-meister-tensuu` の子）。下書き済み（12/25、[下書き](../.workspace/draft/career-junior-meister-tokubetsu-hyoushou.md)・[材料](../.workspace/data-set/article-candidates-2026-12-25.md)）。公開の承認待ち。公開時に `career/junior-meister-tensuu` からリンクする。申請期限は 2027-01-29 | Claude | 1月上旬 | — | ユーザー（12/25） | — |
 
 ## 本文
 
