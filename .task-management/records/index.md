@@ -6,6 +6,7 @@
 
 | ID | 完了日 | 種別 | テーマ（タグ） | 対象（URL・クエリ） | 結果（1行） | 参照できるデータ | ファイル |
 |---|---|---|---|---|---|---|---|
+| T-114 | 2026-12-26 | 施策 | カウンセラー, 資格なし, 求人, 開業, 公認心理師, 臨床心理士, 産業カウンセラー | `/career/counselor-shikaku-nashi/` | 新規1本（下書きからの3本目）。測定 2027-01-23 | counselor-kw-db.md | [記録](2026-12-26-T-114-counselor.md) |
 | T-114 | 2026-12-25 | 施策 | 登録日本語教員, 独学, 試験ルート, 養成機関ルート, 実践研修, 合格率, 費用 | `/trend/touroku-nihongo-kyouin-dokugaku/` | 新規1本（下書きからの2本目）。測定 2027-01-22 | touroku-nihongo-kyouin-kw-db.md | [記録](2026-12-25-T-114-touroku-nihongo-kyouin.md) |
 | T-114 | 2026-12-25 | 施策 | AI業務支援士, 意味ない, 口コミ, 費用, 合格率 | `/trend/ai-gyoumu-shienshi/` | 新規1本（下書きからの1本目）。測定 2027-01-22 | ai-gyoumu-shienshi-kw-db.md | [記録](2026-12-25-T-114-ai-gyoumu-shienshi.md) |
 | T-33 | 2026-12-25 | 施策 | Gemini, Gem, スキル | `/method/ai-skill-rules-setup/`・`/course/ai-work/02-support-faq/` | スキルの説明に書き換え。KW の再実査はしていない | — | [記録](2026-12-25-T-33-gemini-gem-to-skills.md) |
